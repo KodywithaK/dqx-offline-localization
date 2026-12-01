@@ -11,10 +11,10 @@ SET "${{ UE_4.27.root }}=%PROGRAMFILES%\Epic Games\UE_4.27"
 
 SETLOCAL EnableDelayedExpansion
 
-CALL :ANSI TIP: SET "${{ github.repository }}=!${{ github.repository }}!"
-CALL :ANSI TIP: SET "${{ github.workspace }}=!${{ github.workspace }}!"
-CALL :ANSI TIP: SET "${{ UE4Editor.project }}=!${{ UE4Editor.project }}!"
-CALL :ANSI TIP: SET "${{ UE_4.27.root }}=!${{ UE_4.27.root }}!"
+CALL :ANSI TIP: SET "${{ github.repository }} = !${{ github.repository }}!"
+CALL :ANSI TIP: SET "${{ github.workspace }}  = !${{ github.workspace }}!"
+CALL :ANSI TIP: SET "${{ UE4Editor.project }} = !${{ UE4Editor.project }}!"
+CALL :ANSI TIP: SET "${{ UE_4.27.root }}      = !${{ UE_4.27.root }}!"
 
 IF NOT EXIST "!${{ github.workspace }}!" (
 	MKDIR "!${{ github.workspace }}!"
@@ -108,6 +108,7 @@ FOR %%L IN (!TargetLanguage!) DO (
 			SET LANGUAGE=%%L
 			SET PLATFORM=%%P
 			SET LocResVersion=%%V
+			TITLE !PLATFORM!_!LANGUAGE!
 			: -------------------------------------------------- ps4 --------------------------------------------------
 			IF %%P == ps4				(
 				ECHO %%V
@@ -130,7 +131,6 @@ FOR %%L IN (!TargetLanguage!) DO (
 					CALL :responseFile ja
 					REM 2026.06.06 - Exclude "!${{ UE4Editor.project }}!\Holiday\Content\i18n\!LANGUAGE!\Localization\\" and "!${{ UE4Editor.project }}!\Holiday\Content\i18n\!LANGUAGE!\NonAssets\\"
 					REM CALL :RunUAT ja
-					TITLE !LANGUAGE!
 					CALL :RunUAT__TEST ja
 					REM 2026.06.06 - Exclude "!${{ UE4Editor.project }}!\Holiday\Content\i18n\!LANGUAGE!\Localization\\" and "!${{ UE4Editor.project }}!\Holiday\Content\i18n\!LANGUAGE!\NonAssets\\"
 

@@ -15,10 +15,10 @@ SET "${{ UE4Editor.project }}=R:\DEBUG\dqx-offline-localization\src\UE4Editor"
 
 SETLOCAL EnableDelayedExpansion
 
-CALL :ANSI TIP: SET "${{ github.repository }}=!${{ github.repository }}!"
-CALL :ANSI TIP: SET "${{ github.workspace }}=!${{ github.workspace }}!"
-CALL :ANSI TIP: SET "${{ Fmodel.Output_Directory }}=!${{ Fmodel.Output_Directory }}!"
-CALL :ANSI TIP: SET "${{ UE4Editor.project }}=!${{ UE4Editor.project }}!"
+CALL :ANSI TIP: SET "${{ github.repository }}       = !${{ github.repository }}!"
+CALL :ANSI TIP: SET "${{ github.workspace }}        = !${{ github.workspace }}!"
+CALL :ANSI TIP: SET "${{ Fmodel.Output_Directory }} = !${{ Fmodel.Output_Directory }}!"
+CALL :ANSI TIP: SET "${{ UE4Editor.project }}       = !${{ UE4Editor.project }}!"
 
 IF NOT EXIST "!${{ github.workspace }}!" (
 	MKDIR "!${{ github.workspace }}!"
@@ -72,19 +72,30 @@ IF NOT EXIST "!${{ github.workspace }}!\LocRes-Builder\INPUT" (
 
 :START
 IF NOT EXIST "!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\KwK\StringTables\\" (
-	CALL :ANSI TIP: "ROBOCOPY "!${{ github.repository }}:\=\\!\\src\\UE4Editor\\Holiday\\KwK\\StringTables\\\\" "!${{ github.workspace }}:\=\\!\\dqx-offline-localization\\src\\UE4Editor\\Holiday\\KwK\\StringTables\\\\" /MT:32 /NFL /NDL /S /Z"
+	REM Restore StringTables
+	CALL :ANSI TIP: "ROBOCOPY "!${{ github.repository }}:\=\\!\\src\\UE4Editor\\Holiday\\KwK\\StringTables\\\\" "!${{ github.workspace }}:\=\\!\\dqx-offline-localization\\src\\UE4Editor\\Holiday\\KwK\\StringTables\\\\" /MT:32 /NDL /NFL /R:1 /S /W:0 /Z"
 	ROBOCOPY ^
 	"!${{ github.repository }}!\src\UE4Editor\Holiday\KwK\StringTables\\" ^
 	"!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\KwK\StringTables\\" ^
-	/MT:32 /NDL /NFL /S /Z
+	/MT:32 /NDL /NFL /R:1 /S /W:0 /Z
 	CALL :DIVIDER
 )
 IF NOT EXIST "!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\\" (
-	CALL :ANSI TIP: "ROBOCOPY "!${{ github.repository }}:\=\\!\\src\\UE4Editor\\Holiday\\Content\\i18n\\\\" "!${{ github.workspace }}:\=\\!\\dqx-offline-localization\\src\\UE4Editor\\Holiday\\Content\\i18n\\\\" /MT:32 /NFL /NDL /S /XF *.uasset /Z"
+	REM Restore i18n
+	CALL :ANSI TIP: "ROBOCOPY "!${{ github.repository }}:\=\\!\\src\\UE4Editor\\Holiday\\Content\\i18n\\\\" "!${{ github.workspace }}:\=\\!\\dqx-offline-localization\\src\\UE4Editor\\Holiday\\Content\\i18n\\\\" /MT:32 /NDL /NFL /R:1 /E /W:0 /XF *.uasset /Z"
 	ROBOCOPY ^
 	"!${{ github.repository }}!\src\UE4Editor\Holiday\Content\i18n\\" ^
 	"!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\\" ^
-	/MT:32 /NDL /NFL /S /XF *.uasset /Z
+	/MT:32 /NDL /NFL /R:1 /E /W:0 /XF *.uasset /Z
+	CALL :DIVIDER
+)
+IF NOT EXIST "!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Saved\Collections\\" (
+	REM Restore Local Collections
+	CALL :ANSI TIP: "ROBOCOPY "!${{ github.repository }}:\=\\!\\src\\UE4Editor\\Holiday\\Saved\\Collections\\\\" "!${{ github.workspace }}:\=\\!\\dqx-offline-localization\\src\\UE4Editor\\Holiday\\Saved\\Collections\\\\" /MT:32 /NDL /NFL /R:1 /S /W:0 /XF *.uasset /Z"
+	ROBOCOPY ^
+	"!${{ github.repository }}!\src\UE4Editor\Holiday\Saved\Collections\\" ^
+	"!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Saved\Collections\\" ^
+	/MT:32 /NDL /NFL /R:1 /S /W:0 /XF *.uasset /Z
 	CALL :DIVIDER
 )
 FOR %%L IN (!TargetLanguage!) DO (
@@ -177,7 +188,7 @@ GOTO :EOF
 :Game.locres.yaml
 (
 	IF NOT EXIST "!${{ github.workspace }}!\JsonAsAsset\%~1" (
-		mkdir "!${{ github.workspace }}!\JsonAsAsset\%~1"
+		MKDIR "!${{ github.workspace }}!\JsonAsAsset\%~1"
 	)
 	CD /D "!${{ github.workspace }}!\JsonAsAsset\%~1\"
 	: ---------------------------- Splitting Game.locres.yaml by !LANGUAGE! ----------------------------
@@ -200,8 +211,8 @@ GOTO :EOF
 		jq "[{ StringTable: { KeysToEntries: . } }]" ^
 		"!${{ github.workspace }}!\JsonAsAsset\%~1\%%N" ^
 		> "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N.tmp"
-		REM ECHO         MOVE "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N.tmp" "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N"
-		MOVE "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N.tmp" "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N"
+		CALL :ANSI TIP: "MOVE "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N.tmp" "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N" >nul"
+		MOVE "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N.tmp" "!${{ github.workspace }}!\JsonAsAsset\%~1\%%N" >nul
 	)
 	: ----------------- %~dp0StringTables\**\*.json to i18n\%%L\StringTables\**\*.json -----------------
 	SETLOCAL EnableDelayedExpansion

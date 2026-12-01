@@ -13226,10 +13226,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: 破坏规矩的逆打赏！
     zh-Hant: 破壞規矩的逆打賞！
-  MESSAGE_NO_NANIMOSINAI2_B170_1:
-    $comments: 🔴
+  MESSAGE_NO_NANIMOSINAI2_B170_1: &STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_1
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_1
     de: ""
-    en: ""
+    en: <%sB_ACTOR> began building up poisonous gas!
     es: ""
     fr: ""
     it: ""
@@ -13238,10 +13240,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>开始储存毒气了！
     zh-Hant: <%sB_ACTOR>開始累積毒氣了！
-  MESSAGE_NO_NANIMOSINAI2_B170_2:
-    $comments: 🔴
+  MESSAGE_NO_NANIMOSINAI2_B170_2: &STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_2
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_2
     de: ""
-    en: ""
+    en: <%sB_ACTOR> is building up poisonus gas!
     es: ""
     fr: ""
     it: ""
@@ -13250,10 +13254,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>在储存毒气！
     zh-Hant: <%sB_ACTOR>正在累積毒氣！
-  MESSAGE_NO_NANIMOSINAI2_B170_3:
-    $comments: 🔴
+  MESSAGE_NO_NANIMOSINAI2_B170_3: &STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_3
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_3
     de: ""
-    en: ""
+    en: <%sB_ACTOR> built up poisonous gas!
     es: ""
     fr: ""
     it: ""
@@ -13322,10 +13328,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>完成了剧毒制作！
     zh-Hant: <%sB_ACTOR>熬製了猛毒！
-  MESSAGE_NO_NANIMOSINAI_B170_1:
-    $comments: 🔴
+  MESSAGE_NO_NANIMOSINAI_B170_1: &STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_1
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_1
     de: ""
-    en: ""
+    en: <%sB_ACTOR> began building up deadly poisonous gas!
     es: ""
     fr: ""
     it: ""
@@ -13334,10 +13342,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>开始积蓄剧毒气体了！
     zh-Hant: <%sB_ACTOR>開始累積猛毒氣體了！
-  MESSAGE_NO_NANIMOSINAI_B170_2:
-    $comments: 🔴
+  MESSAGE_NO_NANIMOSINAI_B170_2: &STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_2
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_2
     de: ""
-    en: ""
+    en: <%sB_ACTOR> is building up deadly poisonus gas!
     es: ""
     fr: ""
     it: ""
@@ -13346,10 +13356,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>在积蓄剧毒气体！
     zh-Hant: <%sB_ACTOR>正在累積猛毒氣體！
-  MESSAGE_NO_NANIMOSINAI_B170_3:
-    $comments: 🔴
+  MESSAGE_NO_NANIMOSINAI_B170_3: &STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_3
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_3
     de: ""
-    en: ""
+    en: <%sB_ACTOR> built up deadly poisonous gas!
     es: ""
     fr: ""
     it: ""
@@ -13955,10 +13967,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>分裂！
     zh-Hant: <%sB_ACTOR>分裂！
-  MESSAGE_NO_SKILL_NAKAMAYOBI_BUNSIN:
-    $comments: 🔴
+  MESSAGE_NO_SKILL_NAKAMAYOBI_BUNSIN: &STT_ActionMsg_Log1.MESSAGE_NO_SKILL_NAKAMAYOBI_BUNSIN
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_SKILL_NAKAMAYOBI_BUNSIN
     de: ""
-    en: ""
+    en: <%sB_ACTOR> clones itself!
     es: ""
     fr: ""
     it: ""
@@ -14869,10 +14883,13 @@ STT_ActionMsg_Log1:
   MESSAGE_NO_TAROT_ANGEL: *ActionMsg.Simple.Used
   MESSAGE_NO_TAROT_MAOU: *ActionMsg.Simple.Used
   MESSAGE_NO_TAROT_TRAP: *ActionMsg.Simple.Used
-  MESSAGE_NO_TENSIONUP_ACTIONSTART_ANRUSIA:
-    $comments: 🔴
+  MESSAGE_NO_TENSIONUP_ACTIONSTART_ANRUSIA: &STT_ActionMsg_Log1.MESSAGE_NO_TENSIONUP_ACTIONSTART_ANRUSIA
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_TENSIONUP_ACTIONSTART_ANRUSIA
     de: ""
-    en: ""
+    en: |-
+      Anlucia raised her tension using the Hero's power!
     es: ""
     fr: ""
     it: ""
@@ -25888,42 +25905,9 @@ STT_ActionMsg_Simple1:
     pt-BR: ""
     zh-Hans: 破坏规矩的逆打赏！
     zh-Hant: 破壞規矩的逆打賞！
-  MESSAGE_NO_NANIMOSINAI2_B170_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>は どくガスを ためはじめた！
-    ko: '{%sB_ACTOR}|hpp(은,는) 독가스를 모으기 시작했다!'
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>开始储存毒气了！
-    zh-Hant: <%sB_ACTOR>開始累積毒氣了！
-  MESSAGE_NO_NANIMOSINAI2_B170_2:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>は どくガスを ためている！
-    ko: '{%sB_ACTOR}|hpp(은,는) 독가스를 모으고 있다!'
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>在储存毒气！
-    zh-Hant: <%sB_ACTOR>正在累積毒氣！
-  MESSAGE_NO_NANIMOSINAI2_B170_3:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>の どくガスがたまった！
-    ko: <%sB_ACTOR>의 독가스가 모였다!
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>储存了毒气！
-    zh-Hant: <%sB_ACTOR>累積了毒氣！
+  MESSAGE_NO_NANIMOSINAI2_B170_1: *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_1
+  MESSAGE_NO_NANIMOSINAI2_B170_2: *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_2
+  MESSAGE_NO_NANIMOSINAI2_B170_3: *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI2_B170_3
   MESSAGE_NO_NANIMOSINAI_B0076:
     $comments: 🔴
     de: ""
@@ -25984,42 +25968,9 @@ STT_ActionMsg_Simple1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>完成了剧毒制作！
     zh-Hant: <%sB_ACTOR>熬製了猛毒！
-  MESSAGE_NO_NANIMOSINAI_B170_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>は もうどくガスを ためはじめた！
-    ko: '{%sB_ACTOR}|hpp(은,는) 맹독 가스를 모으기 시작했다!'
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>开始积蓄剧毒气体了！
-    zh-Hant: <%sB_ACTOR>開始累積猛毒氣體了！
-  MESSAGE_NO_NANIMOSINAI_B170_2:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>は もうどくガスを ためている！
-    ko: '{%sB_ACTOR}|hpp(은,는) 맹독 가스를 모으고 있다!'
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>在积蓄剧毒气体！
-    zh-Hant: <%sB_ACTOR>正在累積猛毒氣體！
-  MESSAGE_NO_NANIMOSINAI_B170_3:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>の もうどくガスがたまった！
-    ko: <%sB_ACTOR>의 맹독 가스가 모였다!
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>积蓄了剧毒气体！
-    zh-Hant: <%sB_ACTOR>累積了猛毒氣體！
+  MESSAGE_NO_NANIMOSINAI_B170_1: *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_1
+  MESSAGE_NO_NANIMOSINAI_B170_2: *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_2
+  MESSAGE_NO_NANIMOSINAI_B170_3: *STT_ActionMsg_Log1.MESSAGE_NO_NANIMOSINAI_B170_3
   MESSAGE_NO_NIGERU_SMACINE:
     $comments: 🔴
     de: ""
@@ -28419,18 +28370,7 @@ STT_ActionMsg_Simple1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>分裂！
     zh-Hant: <%sB_ACTOR>分裂！
-  MESSAGE_NO_SKILL_NAKAMAYOBI_BUNSIN:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>の 分身！
-    ko: <%sB_ACTOR>의 분신!
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>的分身！
-    zh-Hant: <%sB_ACTOR>的分身！
+  MESSAGE_NO_SKILL_NAKAMAYOBI_BUNSIN: *STT_ActionMsg_Log1.MESSAGE_NO_SKILL_NAKAMAYOBI_BUNSIN
   MESSAGE_NO_SKILL_NAKAMAYOBI_GENMASUMMON: *ActionMsg.Simple.Used
   MESSAGE_NO_SKILL_NAKAMAYOBI_KEN: *ActionMsg.Simple.Used
   MESSAGE_NO_SKILL_NAKAMAYOBI_NOCAST:
@@ -29303,18 +29243,7 @@ STT_ActionMsg_Simple1:
   MESSAGE_NO_TAROT_ANGEL: *ActionMsg.Simple.Used
   MESSAGE_NO_TAROT_MAOU: *ActionMsg.Simple.Used
   MESSAGE_NO_TAROT_TRAP: *ActionMsg.Simple.Used
-  MESSAGE_NO_TENSIONUP_ACTIONSTART_ANRUSIA:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: アンルシアは 勇者のチカラで テンションがあがった！
-    ko: 안루시아는 용사의 힘으로 텐션이 올랐다!
-    pt-BR: ""
-    zh-Hans: 安露西雅的斗志因勇者的力量而上升了！
-    zh-Hant: 安露西亞以勇者力量提升了鬥志！
+  MESSAGE_NO_TENSIONUP_ACTIONSTART_ANRUSIA: *STT_ActionMsg_Log1.MESSAGE_NO_TENSIONUP_ACTIONSTART_ANRUSIA
   MESSAGE_NO_TOKUGI_HPMPHEAL: *ActionMsg.Simple.Used
   MESSAGE_NO_WORLDCHANGE_1:
     $comments: 🔴
@@ -59456,7 +59385,7 @@ STT_BattleMonsterName:
     zh-Hant: 殭屍鬼魂
   ID_MONSTER_NAME_01407: &STT_BattleMonsterName.ID_MONSTER_NAME_01407
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_01407]`
       *STT_BattleMonsterName.ID_MONSTER_NAME_01407
@@ -59472,7 +59401,7 @@ STT_BattleMonsterName:
     zh-Hant: 麻痺水母老師
   ID_MONSTER_NAME_01408:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_01408]`
     de: ""
@@ -61663,10 +61592,13 @@ STT_BattleMonsterName:
     pt-BR: Iéti do Deserto
     zh-Hans: 沙漠幽灵
     zh-Hant: 沙漠鬼魂
-  ID_MONSTER_NAME_06104: &ID_MONSTER_NAME_06104
+  ID_MONSTER_NAME_06104: &STT_BattleMonsterName.ID_MONSTER_NAME_06104
     $comments: |-
-      🟡
+      🟢
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_06104]`
       see `Steam\steamapps\common\DRAGON QUEST XI S\Game\Content\Paks\pakchunk0-WindowsNoEditor.pak\Game\Content\TripleData_Multi\language\{LANGUAGE}\db\Localize.db:TXT_ENEMY_NAME.TXT_ENEMY_NAME_411`
+      *STT_BattleMonsterName.ID_MONSTER_NAME_06104
     de: El Lutschador
     en: Abominable Showman
     es: Abominable Hombre de las Series
@@ -61674,7 +61606,7 @@ STT_BattleMonsterName:
     it: Lingualonga
     ja: ベロリンマン
     ko: 메롱맨
-    pt-BR: ""
+    pt-BR: "Map'língua'ri"
     zh-Hans: 长舌男
     zh-Hant: 長舌男
   ID_MONSTER_NAME_06105:
@@ -61689,9 +61621,9 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 万人迷
     zh-Hant: 萬人迷
-  ID_MONSTER_NAME_06106: *ID_MONSTER_NAME_06104
-  ID_MONSTER_NAME_06107: *ID_MONSTER_NAME_06104
-  ID_MONSTER_NAME_06108: *ID_MONSTER_NAME_06104
+  ID_MONSTER_NAME_06106: *STT_BattleMonsterName.ID_MONSTER_NAME_06104
+  ID_MONSTER_NAME_06107: *STT_BattleMonsterName.ID_MONSTER_NAME_06104
+  ID_MONSTER_NAME_06108: *STT_BattleMonsterName.ID_MONSTER_NAME_06104
   ID_MONSTER_NAME_06200: &ID_MONSTER_NAME_06200
     $comments: 🟢, see `DQ11S-Game-Content-TripleData_Multi-language-{LANGUAGE}-db-Localize.db:TXT_ENEMY_NAME_034
     de: Ork
@@ -63366,7 +63298,10 @@ STT_BattleMonsterName:
     zh-Hans: 史莱姆女王
     zh-Hant: 史萊姆女王
   ID_MONSTER_NAME_09200: &ID_MONSTER_NAME_09200
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_09200]`
     de: Killermaschine
     en: Killing Machine
     es: Máquina de Matar
@@ -64140,10 +64075,14 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 小丑头
     zh-Hant: 小丑頭
-  ID_MONSTER_NAME_10203:
-    $comments: 🔴
+  ID_MONSTER_NAME_10203: &STT_BattleMonsterName.ID_MONSTER_NAME_10203
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_10203]`
+      *STT_BattleMonsterName.ID_MONSTER_NAME_10203
     de: ""
-    en: Lord Magmoai
+    en: Kūmākena Magmoai
     es: ""
     fr: ""
     it: ""
@@ -66196,7 +66135,11 @@ STT_BattleMonsterName:
     zh-Hans: 残暴鬼魂
     zh-Hant: 恐怖鬼魂
   ID_MONSTER_NAME_13700:
-    $comments: 🟢, DQ07_romfs_MENULIST_{LANGUAGE}_monster_menu.txt:029
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700]`
+      DQ07_romfs_MENULIST_{LANGUAGE}_monster_menu.txt:029
     de: Morastmarionette
     en: Mud Mannequin
     es: Marioneta Animada
@@ -66984,7 +66927,7 @@ STT_BattleMonsterName:
     zh-Hant: 卷卷尾
   ID_MONSTER_NAME_15203:
     $comments: |-
-      🟡
+      🟢
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_020, STT_BattleMonsterName.ID_MONSTER_NAME_15203]`
       Der,El,Le,Il,O
@@ -68221,10 +68164,15 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 污浊漩涡
     zh-Hant: 汙穢漩渦
-  ID_MONSTER_NAME_BOSS_0172: &NAME_NPC_02337
-    $comments: 🔴
+  ID_MONSTER_NAME_BOSS_0172: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172]`
+      pollutant + balloon
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172
     de: ""
-    en: Toxic Loon
+    en: Pallootant
     es: ""
     fr: ""
     it: ""
@@ -68233,7 +68181,7 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 毒毒气球
     zh-Hant: 毒毒氣球
-  ID_MONSTER_NAME_BOSS_0177: *NAME_NPC_02337
+  ID_MONSTER_NAME_BOSS_0177: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172
   ID_MONSTER_NAME_BOSS_0180: &NAME_NPC_00437
     $comments: |-
       🟡, N
@@ -68757,6 +68705,8 @@ STT_BattleMonsterName:
     $comments: |-
       🟢, M
       see `[STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0411, STT_EventMonsterName_2nd.MS_2_4_1, STT_NpcInfo.NAME_NPC_02050]`
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030]`
       \*STT_NpcInfo.NAME_NPC_02050
     de: Prinz Toma
     en: Prince Toma
@@ -68797,7 +68747,9 @@ STT_BattleMonsterName:
       🟢, F
       (27/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_036, STT_NpcInfo.NAME_NPC_?????]`
-      see `STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0422, STT_EventMonsterName_2nd.MS_2_0_8, STT_NpcInfo.NAME_NPC_02167`
+      see `[STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0422, STT_EventMonsterName_2nd.MS_2_0_8, STT_NpcInfo.NAME_NPC_02167]`
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030]`
       Die,La,L',L',A
       \*STT_NpcInfo.NAME_NPC_02167
     de: Dämonische Heldin Anlucia
@@ -68909,30 +68861,23 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 黄飞龙
     zh-Hant: 黃飛龍
-  ID_MONSTER_NAME_BOSS_0460:
-    $comments: 🟡
+  ID_MONSTER_NAME_BOSS_0460: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_???, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460]`
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460
     de: ""
-    en: Beast General Gullray
+    en: Beast Demon General Galrei
     es: ""
-    fr: Galley le Seigneur Bestial
+    fr: Galrei, le Seigneur Bestial
     it: ""
     ja: 獣魔将ガルレイ
     ko: 수마장 갈레이
     pt-BR: ""
     zh-Hans: 兽魔将迦尔雷
     zh-Hant: 獸魔將迦爾雷
-  ID_MONSTER_NAME_BOSS_0461:
-    $comments: 🟡
-    de: ""
-    en: Beast General Gullray
-    es: ""
-    fr: Galley le Seigneur Bestial
-    it: ""
-    ja: 獣魔将ガルレイ
-    ko: 수마장 갈레이
-    pt-BR: ""
-    zh-Hans: 兽魔将迦尔雷
-    zh-Hant: 獸魔將迦爾雷
+  ID_MONSTER_NAME_BOSS_0461: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460
   ID_MONSTER_NAME_BOSS_0462:
     $comments: 🟡
     de: ""
@@ -70185,7 +70130,7 @@ STT_BattleMonsterName:
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_01407:
     $comments: |-
-      🟡
+      🟢
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_01407]`
     de: ""
@@ -72287,7 +72232,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_06104:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_06104]`
     de: ""
     en: ""
     es: ""
@@ -73966,7 +73914,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_09200:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_09200]`
     de: ""
     en: ""
     es: ""
@@ -74698,7 +74649,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_10203:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_10203]`
     de: ""
     en: ""
     es: ""
@@ -76593,7 +76547,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_13700:
-    $comments: 🟡
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700]`
     de: ""
     en: ""
     es: ""
@@ -78259,7 +78216,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_BOSS_0172:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172]`
     de: ""
     en: ""
     es: ""
@@ -78696,7 +78656,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_BOSS_0411:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0411]`
     de: ""
     en: ""
     es: ""
@@ -78828,7 +78791,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_BOSS_0460:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_???, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460]`
     de: ""
     en: ""
     es: ""
@@ -160639,8 +160605,10 @@ STT_BattleSkillItem: &STT_BattleSkillItem
     zh-Hant: 撲擊
   PA_ACTION_NO_M_BODYGUARDYOBI_BEHOSLA: *PA_ACTION_NO_BODYGUARDYOBI
   PA_ACTION_NO_M_BODYPRESS_M07500: *PA_ACTION_NO_BODYPRESS
-  PA_ACTION_NO_M_BOKE2_M01500:
-    $comments: 🔴
+  PA_ACTION_NO_M_BOKE_M01500: &STT_BattleSkillItem.PA_ACTION_NO_M_BOKE_M01500
+    $comments: |-
+      🟡
+      *STT_BattleSkillItem.PA_ACTION_NO_M_BOKE_M01500
     de: ""
     en: Anti-Magic Burst
     es: ""
@@ -160651,18 +160619,7 @@ STT_BattleSkillItem: &STT_BattleSkillItem
     pt-BR: ""
     zh-Hans: 讨厌啦玛达恩特
     zh-Hant: 討厭啦瑪達恩特
-  PA_ACTION_NO_M_BOKE_M01500:
-    $comments: 🔴
-    de: ""
-    en: Anti-Magic Burst
-    es: ""
-    fr: ""
-    it: ""
-    ja: いやんマダンテ
-    ko: 아앙 마단테
-    pt-BR: ""
-    zh-Hans: 讨厌啦玛达恩特
-    zh-Hant: 討厭啦瑪達恩特
+  PA_ACTION_NO_M_BOKE2_M01500: *STT_BattleSkillItem.PA_ACTION_NO_M_BOKE_M01500
   PA_ACTION_NO_M_BOOMERANG_ATTACK_M01300:
     $comments: 🔴
     de: ""
@@ -163024,9 +162981,12 @@ STT_BattleSkillItem: &STT_BattleSkillItem
     zh-Hant: 魔人災禍
   PA_ACTION_NO_M_MUSINKOUGEKI: *PA_ACTION_NO_MUSINKOUGEKI
   PA_ACTION_NO_M_NAGEKINOSAKEBI2_M10200: &PA_ACTION_NO_NAGEKI_NO_SAKEBI
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020see `[STT_BattleMonsterName.ID_MONSTER_NAME_10203]`
     de: ""
-    en: Cry of Pain
+    en: Scream of Grief
     es: ""
     fr: ""
     it: ""
@@ -201613,16 +201573,17 @@ STT_CareerStoryVer2:
       向賢者露仙妲報告吧。
   SYSTXT_CAREER_STORY_SIN1_009: &SYSTXT_CAREER_STORY_SIN1_009
     $comments: |-
-      🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_200, STT_NpcInfo.NAME_NPC_02042]`
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_009]`
     de: ""
     en: |-
       With the Pendulum of Fate's guidance, We met Toma, whom has become the
-      Hero of Darkness. The Scarlet Stone of God is destroyed by his hands.
-      In order to prevent the erosion of the False World, 3 things remain.
-      It seems we need to pour the power of the hero into the God's scarlet
-      stone. Let's gather the power into the Pendulum of Fate once again!
+      Hero of Darkness. The Divine Crimsonite is destroyed by his hands.
+      To prevent the False World's incursion, we must protect the remaining 3.
+      It seems we need to pour the Hero's power into the Divine Crimsonite.
+      Let's gather the power into the Pendulum of Fate once again!
     es: ""
     fr: ""
     it: ""
@@ -202158,7 +202119,7 @@ STT_CareerStoryVer2:
       Arriving at the throne room of the Phantom Palace that appeared in the
       twisted, strange land, {PC} and Hero Princess Anlucia
       were confronted by Demon Marshal Zeldrad. Together with Princess Anlucia,
-      we challenged Demon Marshal Zeldorado to a battle, but lost.
+      we challenged Demon Marshal Zeldrad to a battle, but lost.
     es: ""
     fr: ""
     it: ""
@@ -202203,10 +202164,10 @@ STT_CareerStoryVer2:
     de: ""
     en: |-
       {PC} along with Hero Princess Anlucia defeated
-      Demon Marshal Zeldorado.
+      Demon Marshal Zeldrad.
       Great Demon King Madesagora left in search of the Spiritual Core of Creation
       taking someone with the power of the hero
-      with him. With that, Demon Marshal Zeldorado disappeared while laughing.
+      with him. With that, Demon Marshal Zeldrad disappeared while laughing.
       Hero Princess Anlucia has a bad feeling, so she says she should leave the palace.
     es: ""
     fr: ""
@@ -243599,24 +243560,31 @@ STT_DaijinamonoItem:
     zh-Hans: heiandashudeshuye
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN:
-    $comments: 🟡
-    de: ""
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN]`
+      Das,La,La,La,A
+    de: Anlucias Foto
     en: Anlucia's Photo
-    es: ""
-    fr: ""
-    it: ""
+    es: Foto de la Anlucia
+    fr: photo de l'Anlucia
+    it: Foto dell'Anlucia
     ja: アンルシアの写真
     ko: 안루시아의 사진
-    pt-BR: ""
+    pt-BR: Foto da Anlucia
     zh-Hans: 安露西雅的照片
     zh-Hant: 安露西亞的照片
   EXPLANATION_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN]`
     de: ""
     en: |-
       A photo of Anlucia
       with a message for
-      Raska on the back.
+      Raska on the back
     es: ""
     fr: ""
     it: ""
@@ -243638,7 +243606,10 @@ STT_DaijinamonoItem:
       背面寫著給
       拉斯卡的留言
   RUBY_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN]`
     de: ""
     en: ""
     es: ""
@@ -252736,7 +252707,10 @@ STT_DaijinamonoItem:
     zh-Hans: moshoudehanmao
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_MAKOURENZU:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
     de: ""
     en: Magic Mirror Lens
     es: ""
@@ -252748,12 +252722,15 @@ STT_DaijinamonoItem:
     zh-Hans: 魔光透镜
     zh-Hant: 魔光透鏡
   EXPLANATION_ID_ITEM_DAIJINAMONO_MAKOURENZU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
     de: ""
     en: |-
       A part used to repair
       Gran Zedora Castle's
-      secret meeting room.
+      Secret Meeting Room
     es: ""
     fr: ""
     it: ""
@@ -252775,7 +252752,10 @@ STT_DaijinamonoItem:
       祕密會議室
       所需的零件
   RUBY_ID_ITEM_DAIJINAMONO_MAKOURENZU:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
     de: ""
     en: ""
     es: ""
@@ -253788,7 +253768,10 @@ STT_DaijinamonoItem:
     zh-Hans: panmingzhishi
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_MISHUANOFUKU:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MISHUANOFUKU]`
     de: ""
     en: Mishua's Outfit
     es: ""
@@ -253800,7 +253783,10 @@ STT_DaijinamonoItem:
     zh-Hans: 米修娅服装套装
     zh-Hant: 蜜雪雅衣服套組
   EXPLANATION_ID_ITEM_DAIJINAMONO_MISHUANOFUKU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MISHUANOFUKU]`
     de: ""
     en: |-
       To look like a
@@ -253827,7 +253813,10 @@ STT_DaijinamonoItem:
       惹人憐愛的村姑
       安露西亞專用
   RUBY_ID_ITEM_DAIJINAMONO_MISHUANOFUKU:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MISHUANOFUKU]`
     de: ""
     en: ""
     es: ""
@@ -259251,7 +259240,7 @@ STT_DaijinamonoItem:
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU: &STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU, STT_NpcInfo.NAME_NPC_06715]`
       *STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU
@@ -259267,7 +259256,7 @@ STT_DaijinamonoItem:
     zh-Hant: 深奧的啪敷啪敷
   EXPLANATION_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU]`
     de: ""
@@ -259295,7 +259284,7 @@ STT_DaijinamonoItem:
       可疑書本
   RUBY_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU:
     $comments: |-
-      🔴
+      🟢
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU]`
     de: ""
@@ -263098,7 +263087,10 @@ STT_DaijinamonoItem:
     zh-Hans: anningxiangliao
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_YAWARAKANENDO:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
     de: ""
     en: Soft Clay
     es: ""
@@ -263110,11 +263102,14 @@ STT_DaijinamonoItem:
     zh-Hans: 柔软粘土
     zh-Hant: 柔軟黏土
   EXPLANATION_ID_ITEM_DAIJINAMONO_YAWARAKANENDO:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
     de: ""
     en: |-
-      Soft, easily molded
-      clay.
+      Soft, easily molded,
+      natural clay
     es: ""
     fr: ""
     it: ""
@@ -263134,7 +263129,10 @@ STT_DaijinamonoItem:
       柔軟而易於加工的
       天然黏土
   RUBY_ID_ITEM_DAIJINAMONO_YAWARAKANENDO:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
     de: ""
     en: ""
     es: ""
@@ -272215,54 +272213,10 @@ STT_EventMonsterName_2nd: #pakchunk2-{PLATFORM}.utoc/Game/Content/DLC/Ver2/Strin
     zh-Hans: ""
     zh-Hant: ""
   MQ_009_1: *STT_BattleMonsterName.ID_MONSTER_NAME_08709
-  MQ_010_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 獣魔将ガルレイ
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  MQ_020_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: ベロリンマン
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  MQ_021_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: どくどくバルーン
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  MQ_022_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: なげきの魔像
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  MQ_010_1: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460
+  MQ_020_1: *STT_BattleMonsterName.ID_MONSTER_NAME_06104
+  MQ_021_1: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172
+  MQ_022_1: *STT_BattleMonsterName.ID_MONSTER_NAME_10203
   MQ_017_1:
     $comments: 🔴
     de: ""
@@ -328592,15 +328546,15 @@ STT_LoadingTips:
       封印了過往的記憶，以「蜜雪雅」這個名字
       度過了一段時日。
   SYSTXT_TIPS_MESSAGE_ZINBUTSUSYOKAI_00960:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
     en: |-
-      Prince of
-      True Gran Zedora Kingdom, who is both gentle and gorgeous.
-      When he was young, he learned that his sister Anlucia was a hero.
-      In order to protect her sister, he hid the fact and
-      acted as if he were a hero. Ta.
-      He received the attack that Demon Marshal Zeldorado fired at his girlfriend, Anlucia, and lost his life.
+      The kind and splendid Prince of T. Gran Zedora Kingdom.
+      When he was young, he learned that his sister Anlucia was
+      the Hero. In order to protect her, he hid that fact and
+      acted as if he were the Hero. He threw himself in front of
+      Demon Marshal Zeldrad's attack fired at Anlucia, and lost
+      his life.
     es: ""
     fr: ""
     it: ""
@@ -360966,13 +360920,18 @@ STT_Monster_Tips1_ver1:
       笑容溫文爾雅，
       心卻像冰一樣冷酷。
       非常喜歡使用瑪夏德。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_09200:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_09200: &STT_Monster_Tips1_ver1.SYSTXT_MONSTER_TIPS1_MONSTER_NO_09200
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_09200]`
+      *STT_Monster_Tips1_ver1.SYSTXT_MONSTER_TIPS1_MONSTER_NO_09200
     de: ""
     en: |-
-      A cruel killing machine that keeps moving forever in search of prey.
-      Designed specifically for destruction,
-      attacks twice quickly.
+      A cruel killing machine that keeps
+      moving forever in search of prey.
+      Designed for destruction, it can
+      attack twice quickly.
     es: ""
     fr: ""
     it: ""
@@ -377541,12 +377500,18 @@ STT_Monster_Tips2_ver1:
       而是隱藏在史萊姆王的身後
       暗中主宰史萊姆界的實權者。
       現在終於光彩登場了。
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_09200:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_09200: &STT_Monster_Tips2_ver1.SYSTXT_MONSTER_TIPS2_MONSTER_NO_09200
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_09200]`
+      *STT_Monster_Tips2_ver1.SYSTXT_MONSTER_TIPS2_MONSTER_NO_09200
     de: ""
     en: |-
-      It has a perpetual motion machine built into its mechanical body, but its main feature, the red lamp, is replaceable.
-      The light becomes weaker as the lifespan approaches.
+      It has a perpetual motion machine
+      built into its mechanical body, but
+      its red lamp, is not replaceable.
+      The light dims as it ages.
     es: ""
     fr: ""
     it: ""
@@ -384482,15 +384447,18 @@ STT_Monster_Tips1_ver2:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_01407:
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_01407: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_01407
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_01407]`
+      *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_01407
     de: ""
     en: |-
-      A master of the comedy world who is revered as a teacher by comedians around the world.
-      He is particularly particular about the Pafupafu performance.
+      Revered as a teacher by comedians
+      around the world, it's the comedy
+      world's master. It's picky about its
+      Puff-Puff performances in particular.
     es: ""
     fr: ""
     it: ""
@@ -384635,13 +384603,16 @@ STT_Monster_Tips1_ver2:
       加以折磨。其實是種
       非常靈巧的樹木怪物。
   SYSTXT_MONSTER_TIPS1_MONSTER_NO_06104:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_06104]`
     de: ""
     en: |-
-      A trial prepared by the sage Broggen to learn the
-      secret technique of destroying evil.
-      It will be difficult for him to defeat the
-      main body unless he sees through the illusion that has appeared.
+      A trial prepared by Sage Broggen to
+      teach a Secret Crushing Evil Technique.
+      If one cannot see through illusions,
+      it is difficult to defeat the true one.
     es: ""
     fr: ""
     it: ""
@@ -385480,13 +385451,16 @@ STT_Monster_Tips1_ver2:
     zh-Hans: ""
     zh-Hant: ""
   SYSTXT_MONSTER_TIPS1_MONSTER_NO_10203:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_10203]`
     de: ""
     en: |-
-      A trial prepared by the sage Hollow to learn the
-      secret technique of destroying evil.
-      With a roaring cry,
-      negates your attack.
+      A trial prepared by Sage Hollow to
+      teach a Secret Crushing Evil
+      Technique. Via screams of grief,
+      it disables one's attacks.
     es: ""
     fr: ""
     it: ""
@@ -386329,13 +386303,18 @@ STT_Monster_Tips1_ver2:
       現身於世的幽鬼。
       會詠唱死亡咒文扎拉奇，
       使周邊一帶化為死亡世界。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_13609:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_13609: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_13609
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700]`
+      *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_13609
     de: ""
     en: |-
-      A doll made from mud that gains magical power and begins to move.
-      I like to dance mysterious dances and
-      lower the enemy's MP.
+      A doll made from molded mud that
+      began to move due to magic. It loves
+      to use Weird Dance to lower its
+      opponents' MP.
     es: ""
     fr: ""
     it: ""
@@ -387929,7 +387908,7 @@ STT_Monster_Tips1_ver2:
       就會吃下一記痛恨一擊！
   SYSTXT_MONSTER_TIPS1_MONSTER_NO_15203: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15203
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_020, STT_BattleMagicItem.ACTION_NO_MEDAPANIMA, STT_BattleMonsterName.ID_MONSTER_NAME_15203]`
       *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15203
@@ -389237,10 +389216,10 @@ STT_Monster_Tips1_ver2:
     $comments: 🔴
     de: ""
     en: |-
-      A sorcerer who is one of the
-      Four Demon Generals under Demon Marshal Zeldorado.
-      Control illusions and cause
-      enemies to death within the virtual image.
+      A sorcerer who is 1 of the 4 Demon
+      Generals under Demon Marshal Zeldrad.
+      Control illusions and cause enemies
+      to death within the virtual image.
     es: ""
     fr: ""
     it: ""
@@ -389397,10 +389376,11 @@ STT_Monster_Tips1_ver2:
     $comments: 🔴
     de: ""
     en: |-
-      A female monster who is one of the
-      Four Demon Generals under Demon Marshal Zeldorado.
-      She is the older sister of
-      the rumored beauty sisters who are known for their unrivaled strength.
+      A female monster who is 1 of the 4 Demon
+      Generals under Demon Marshal Zeldrad.
+      She is the older sister of the fabled
+      beauty sisters, known for their unrivaled
+      strength.
     es: ""
     fr: ""
     it: ""
@@ -389429,10 +389409,11 @@ STT_Monster_Tips1_ver2:
     $comments: 🔴
     de: ""
     en: |-
-      A female monster who is one of the
-      Four Demon Generals under Demon Marshal Zeldorado.
-      She is the younger sister of
-      the rumored beauty sisters who are known for their unrivaled strength.
+      A female monster who is 1 of the 4 Demon
+      Generals under Demon Marshal Zeldrad.
+      She is the younger sister of the fabled
+      beauty sisters, known for their unrivaled
+      strength.
     es: ""
     fr: ""
     it: ""
@@ -389493,9 +389474,10 @@ STT_Monster_Tips1_ver2:
     $comments: 🔴
     de: ""
     en: |-
-      A large monster that is one of the
-      Four Demon Generals under Demon Marshal Zeldorado.
-      He specializes in insidious attacks such as paralyzing him with strings.
+      A large monster  who is 1 of the 4 Demon
+      Generals under Demon Marshal Zeldrad.
+      Specializes in insidious attacks such as
+      paralyzing him with strings.
     es: ""
     fr: ""
     it: ""
@@ -389521,13 +389503,16 @@ STT_Monster_Tips1_ver2:
       擅長吐絲使人麻痺
       之類的陰險攻擊。
   SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0172:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172]`
     de: ""
     en: |-
-      A trial prepared by the sage Eidos to learn the
-      secret technique of destroying evil.
-      Use the poisonous smoke surrounding your body to
-      corner surrounding enemies.
+      A trial prepared by Sage Eidos to
+      teach a Secret Crushing Evil Technique.
+      Uses its surrounding poisonous smoke
+      to corner its opponent.
     es: ""
     fr: ""
     it: ""
@@ -389826,11 +389811,16 @@ STT_Monster_Tips1_ver2:
       悲傷記憶看守。
       會在濃霧中現身。
   SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0411:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0411]`
     de: ""
     en: |-
-      A tragic prince who lived and died as a shadow warrior of the hero.
-      He was revived by the magic power of the Great Demon King and became the hero of darkness.
+      A tragic prince who lived and died
+      as a body double for the True Hero.
+      Revived by the Great Demon King's
+      magic, he became a Hero of Darkness.
     es: ""
     fr: ""
     it: ""
@@ -390121,14 +390111,18 @@ STT_Monster_Tips1_ver2:
       僅有在遠古時代與龍族
       一同失傳的神祕樂器──
       龍笛才能操控的黃色飛龍。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0460:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0460: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0460
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_???, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460]`
+      *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0460
     de: ""
     en: |-
-      A beastman who is one of the
-      Four Demon Generals under Demon Marshal Zeldrad.
-      Get close to it with quick movements
-      Cut it into pieces with your sharp claws.
+      A beastman who is 1 of the 4 Demon
+      Generals under Demon Marshal Zeldrad.
+      Quick movements are its friend, as it
+      chops one up with its sharp claws.
     es: ""
     fr: ""
     it: ""
@@ -390752,13 +390746,18 @@ STT_Monster_Tips2_Ver2:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_01407:
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_01407: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_01407
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
-      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_01407]`
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_01407, STT_BattleSkillItem.PA_ACTION_NO_M_BOKE_M01500]`
+      *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_01407
     de: ""
-    en: ""
+    en: |-
+      Its killer move, "Anti-Magic Burst!" once
+      won Pukuland's Buzzword of the Year
+      Award, and was the master's trademark
+      gag to light up the Goofball Gran Prix.
     es: ""
     fr: ""
     it: ""
@@ -390903,11 +390902,16 @@ STT_Monster_Tips2_Ver2:
       進化成人面樹。
       人們都說牠的步伐詭計多端。
   SYSTXT_MONSTER_TIPS2_MONSTER_NO_06104:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_06104]`
     de: ""
     en: |-
-      So lonely, Wow! As I was crying, I was picked up by the wise man Broggen.
-      I have become attached to him ever since.
+      "I'm so lonely, waaah!", it used to
+      cry out, until it was picked up by
+      Sage Broggen. Ever since then, it's
+      been attached to him.
     es: ""
     fr: ""
     it: ""
@@ -391748,13 +391752,16 @@ STT_Monster_Tips2_Ver2:
     zh-Hans: ""
     zh-Hant: ""
   SYSTXT_MONSTER_TIPS2_MONSTER_NO_10203:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_10203]`
     de: ""
     en: |-
-      It is said that when you hear the cries of the dragon,
-      you become so sad that you lose
-      your motivation and perseverance and become
-      lethargic.
+      It is said that when one hears its
+      screams of grief, it sends one into
+      deep despair, and those without will
+      and perseverance become apathetic.
     es: ""
     fr: ""
     it: ""
@@ -392601,13 +392608,18 @@ STT_Monster_Tips2_Ver2:
       試圖靠健身增強肌肉，
       讓身體變厚實，
       結果只撐了３天就放棄了。
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_13609:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_13609: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_13609
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700]`
+      *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_13609
     de: ""
     en: |-
-      The mud that makes up its body contains
-      moisturizing ingredients, and it seems that it is attracted to
-      monsters who are concerned about the dryness of its skin.
+      As for the mud that makes up its body,
+      it's full of moisturizing ingredients,
+      and seems to be popular with monsters
+      concerned about their dry skin.
     es: ""
     fr: ""
     it: ""
@@ -394213,7 +394225,7 @@ STT_Monster_Tips2_Ver2:
       因此被冠了卷卷之名。
   SYSTXT_MONSTER_TIPS2_MONSTER_NO_15203: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15203
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_020, STT_BattleMonsterName.ID_MONSTER_NAME_15203]`
       *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15203
@@ -395536,8 +395548,10 @@ STT_Monster_Tips2_Ver2:
     $comments: 🔴
     de: ""
     en: |-
-      He is the number one of the Four Demon Generals and considers himself to be the brainiest one, but
-      the other three generals do not think of him that way at all.
+      He is the number one of the 4 Demon
+      Generals and considers himself to be
+      the brainiest one, but the other 3 do
+      not think of him that way at all.
     es: ""
     fr: ""
     it: ""
@@ -395790,10 +395804,10 @@ STT_Monster_Tips2_Ver2:
     $comments: 🔴
     de: ""
     en: |-
-      It is a ruthless monster that
-      even betrays its own friends, but
-      Zeldorad was attracted to its nature and became one of the
-      Four Demon Lords.
+      It is a ruthless monster that even
+      betrays its own friends, but Zeldrad
+      was attracted to its nature and became
+      1 of the 4 Demon Generals.
     es: ""
     fr: ""
     it: ""
@@ -395819,13 +395833,16 @@ STT_Monster_Tips2_Ver2:
       但傑爾德萊德就是喜歡
       牠這本性，讓牠成為四魔將。
   SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0172:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172]`
     de: ""
     en: |-
-      Created during the
-      process of researching demonic miasma by the sage Eidos.
-      Therefore, it has no will and
-      only follows Eidos' orders.
+      It was given life by Sage Eidos during
+      his Demon Miasma research process.
+      As a result, it's said to have no will,
+      and only follows Eidos' orders.
     es: ""
     fr: ""
     it: ""
@@ -396126,13 +396143,16 @@ STT_Monster_Tips2_Ver2:
       重重壓在心頭的
       勇者巨像。
   SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0411:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0411]`
     de: ""
     en: |-
-      Although he is not a hero, the blood of the
-      Granzedora royal family that flows through him is said to be
-      the perfect material for making
-      hero replicas.
+      Although he is not the True Hero, the
+      blood of Gran Zedora's Royal Family
+      which flows through him is said to be
+      perfect for making Hero replicas.
     es: ""
     fr: ""
     it: ""
@@ -396436,13 +396456,18 @@ STT_Monster_Tips2_Ver2:
       雖然是初次聽到龍笛笛聲，
       卻覺得還不錯。
       性格穩重，注重平衡。
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0460:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0460: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0460
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_???, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460]`
+      *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0460
     de: ""
     en: |-
-      Actually, he is the grandson of the demon Zonggaron's
-      cousin, but neither Zonggaron nor Galray himself
-      know of such a connection.
+      In truth, he is the grandson of the
+      cousin of Demon Zongalon, but neither
+      Zongalon nor he are aware of their
+      relationship.
     es: ""
     fr: ""
     it: ""
@@ -397426,6 +397451,8 @@ STT_NpcInfo:
       🟢, M
       (01/07) Story of Glen [ Key Emblem - Black ] { Main Story }
       see `[STT_CareerStoryVer1.SYSTXT_CAREER_STORY_OGR2_002, STT_NpcInfo.NAME_NPC_00001]`
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030]`
     de: Weiser Eidos
     en: Sage Eidos
     es: Sabio Eidos
@@ -401457,7 +401484,10 @@ STT_NpcInfo:
     zh-Hans: 希姆普
     zh-Hant: 希姆普
   NAME_NPC_00325:
-    $comments: 🟢, M
+    $comments: |-
+      🟢, M
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030]`
     de: Weiser Broggen
     en: Sage Broggen
     es: Sabio Broggen
@@ -404799,7 +404829,9 @@ STT_NpcInfo:
   NAME_NPC_00600:
     $comments: |-
       🟢, N
-      Der, El, Le, Il, O,
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030]`
+      Der,El,Le,Il,O
     de: Broggens Stab
     en: Broggen's Staff
     es: Bastón de Broggen
@@ -405559,6 +405591,8 @@ STT_NpcInfo:
       🟢, M
       (241) SYSTEXT_QUESTLIST_NAME_MQ_005_1 { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_MQ_005_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_005_1_020, STT_NpcInfo.NAME_NPC_00661]`
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030]`
     de: Weiser Hollow
     en: Sage Hollow
     es: Sabio Hollow
@@ -420948,6 +420982,8 @@ STT_NpcInfo:
       🟢, F
       (01/11) Story of Melsandy [ 3 Butterflies - Silver ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS1_003, STT_NpcInfo.NAME_NPC_01959]`
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_000]`
     de: Mishua
     en: Mishua
     es: Mishua
@@ -420975,6 +421011,8 @@ STT_NpcInfo:
       🟢, M
       (01/11) Story of Melsandy [ 3 Butterflies - Silver ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS1_003, STT_NpcInfo.NAME_NPC_01961]`
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_030]`
     de: Raska
     en: Raska
     es: Raska
@@ -422122,7 +422160,7 @@ STT_NpcInfo:
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       Der,El,Le,Il,O
     de: Truppenführer Sitar
-    en: Troupe Leader Sitar
+    en: Troupe-Leader Sitar
     es: Jefe de la Trupe Sitar
     fr: Chef de Troupe Sitar
     it: Capo della Troupe Sitar
@@ -423643,6 +423681,8 @@ STT_NpcInfo:
       🟢, M
       (12/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_017, STT_NpcInfo.NAME_NPC_02162]`
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_005]`
     de: Milt
     en: Milt
     es: Milt
@@ -423988,8 +424028,10 @@ STT_NpcInfo:
   NAME_NPC_02187: *STT_NpcInfo.NAME_NPC_02187
   NAME_NPC_02188:
     $comments: |-
-      🟡, M
-      (265)
+      🟢, M
+      (265) SYSTEXT_QUESTLIST_NAME_MQ_014_1 [ The Woven Bonds of Courage ] { Main Story }
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_005]`
     de: Bajeo
     en: Bajeo
     es: Bajeo
@@ -425791,7 +425833,7 @@ STT_NpcInfo:
   NAME_NPC_02332: *STT_NpcInfo.NAME_NPC_02332
   NAME_NPC_02333: *NAME_NPC_02333
   NAME_NPC_02334: *NAME_NPC_02334
-  NAME_NPC_02335: *ID_MONSTER_NAME_06104
+  NAME_NPC_02335: *STT_BattleMonsterName.ID_MONSTER_NAME_06104
   NAME_NPC_02336:
     $comments: 🔴, N
     de: ""
@@ -425804,7 +425846,7 @@ STT_NpcInfo:
     pt-BR: ""
     zh-Hans: 真长舌男
     zh-Hant: 真長舌男
-  NAME_NPC_02337: *NAME_NPC_02337
+  NAME_NPC_02337: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172
   NAME_NPC_02338:
     $comments: 🔴, N
     de: ""
@@ -425855,18 +425897,7 @@ STT_NpcInfo:
     zh-Hant: 妖魔將蓋蛛拉
   NAME_NPC_02342: *STT_NpcInfo.NAME_NPC_02342
   NAME_NPC_02343: *STT_BattleMonsterName.ID_MONSTER_NAME_08709
-  NAME_NPC_02344:
-    $comments: 🔴, N
-    de: ""
-    en: Beast General Gullray
-    es: ""
-    fr: ""
-    it: ""
-    ja: 獣魔将ガルレイ
-    ko: 수마장 갈레이
-    pt-BR: ""
-    zh-Hans: 兽魔将迦尔雷
-    zh-Hant: 獸魔將迦爾雷
+  NAME_NPC_02344: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0460
   NAME_NPC_02345:
     $comments: |-
       🟢, M
@@ -429700,7 +429731,10 @@ STT_NpcInfo:
     zh-Hans: 吉拉露
     zh-Hant: 吉拉兒
   NAME_NPC_02653:
-    $comments: 🟢, N
+    $comments: |-
+      🟢, N
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_010, STT_NpcInfo.NAME_NPC_02653]`
     de: Der Pegasus, Falchion
     en: The Pegasus, Falchion
     es: El Pegaso, Falchion
@@ -432764,15 +432798,18 @@ STT_NpcInfo:
     zh-Hans: 大胡子马尔戈
     zh-Hant: 大鬍子馬可
   NAME_NPC_02893:
-    $comments: 🔴, M
-    de: ""
+    $comments: |-
+      🟢, M
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010, STT_NpcInfo.NAME_NPC_02893]`
+    de: Nadaf
     en: Nadaf
-    es: ""
-    fr: ""
-    it: ""
+    es: Nadaf
+    fr: Nadaf
+    it: Nadaf
     ja: ナダーフ
     ko: 나다프
-    pt-BR: ""
+    pt-BR: Nadaf
     zh-Hans: 纳达夫
     zh-Hant: 納達夫
   NAME_NPC_02894:
@@ -435195,6 +435232,8 @@ STT_NpcInfo:
   NAME_NPC_03094:
     $comments: |-
       🟢, M
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_010, STT_NpcInfo.NAME_NPC_03094]`
       see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r4320]`
     de: Orvo
     en: Orvo
@@ -438101,7 +438140,7 @@ STT_NpcInfo:
   NAME_NPC_03338:
     $comments: 🔴, N
     de: ""
-    en: Falchion
+    en: Aster
     es: ""
     fr: ""
     it: ""
@@ -461313,7 +461352,7 @@ STT_NpcInfo:
   NAME_NPC_05285:
     $comments: 🔴, M
     de: ""
-    en: Beast General Gullray
+    en: Galrei
     es: ""
     fr: ""
     it: ""
@@ -645833,7 +645872,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       Hey {pc}. Would you like to talk to
-      the dancer of the traveling entertainer troupe in the temple courtyard?
+      the dancer of the traveling entertainer troupe in the
+      temple courtyard?
     es: ""
     fr: ""
     it: ""
@@ -645860,8 +645900,8 @@ STT_PT_Talk:
       {"mapId":"r4110""QuestNo":439,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      My friend Gianna was also
-      a dancer in a traveling entertainer troupe, so I was interested in her.
+      My friend Gianna was also a dancer in a traveling
+      entertainer troupe, so I was interested in her.
     es: ""
     fr: ""
     it: ""
@@ -645884,7 +645924,7 @@ STT_PT_Talk:
       所以我一直都很好奇。
   PT_TALK_TXT_27_30_440_10_1_1:
     $comments: |-
-      🔴
+      🟡
       (267) SYSTEXT_QUESTLIST_NAME_MQ_012_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_010, STT_NpcInfo.NAME_NPC_00091]`
       see ["eventTextIeR4DarmTmplrServer.win32.json"].91935
@@ -646633,7 +646673,7 @@ STT_PT_Talk:
       就自責到離開了劇團。
   PT_TALK_TXT_27_30_441_10_1_1:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_010, STT_NpcInfo.NAME_NPC_00091]`
       {"mapId":"r4110""QuestNo":441,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_MAIYU"}
@@ -647146,14 +647186,14 @@ STT_PT_Talk:
       來對啦。
   PT_TALK_TXT_27_30_441_30_2_2:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_030, STT_NpcInfo.NAME_NPC_?????, STT_BattleMonsterName.ID_MONSTER_NAME_15203, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
       {"mapId":"r4100,r4101,r4102,r4110,r4300,r4301,r4320""QuestNo":441,"QuestCounter_Start":30,"QuestCounter_End":39,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      {pc}! Hurry up and get
-      Lydie's outfit back from the Star Lemming!
+      {pc}! Let's hurry up and get Lydie's outfit
+      back from the Star Lemming!
     es: ""
     fr: ""
     it: ""
@@ -647253,14 +647293,14 @@ STT_PT_Talk:
       好了，我們快去找偷服裝的怪物吧！
   PT_TALK_TXT_27_30_441_30_6_1:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_030, STT_NpcInfo.NAME_NPC_02034, STT_BattleMonsterName.ID_MONSTER_NAME_15203, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
       {"mapId":"r4100,r4101,r4102,r4110,r4300,r4301,r4320""QuestNo":441,"QuestCounter_Start":30,"QuestCounter_End":39,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      A Star Lemming stole the dancer's dress!
-      If we hurry, it should still have it with him.
+      A Star Lemming stole the dancer's dress! If we hurry,
+      it should still have it.
     es: ""
     fr: ""
     it: ""
@@ -650974,9 +651014,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_10_1_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_010, STT_NpcInfo.NAME_NPC_00091]`
       {"QuestNo":437,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":1135,"EventFlag_OnOff":true,"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: Hurry up and chase Anlucia!
+    en: Hurry, let's chase after Anlucia!
     es: ""
     fr: ""
     it: ""
@@ -650997,9 +651039,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      Mr. Anlucia's face looks demonic....
-      It's dangerous to let her go like that...
-      Let's hurry to Solaria Canyon.
+      Anlucia's face was like a demon's... Going like that
+      is dangerous... Let's rush to Solaria Canyon.
     es: ""
     fr: ""
     it: ""
@@ -651026,8 +651067,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":1135,"EventFlag_OnOff":true,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      Anlucia guy, don't think about the future
-      Don't jump out!
+      That Anlucia girl wasn't thinking it through, and
+      took off, didn't she!
     es: ""
     fr: ""
     it: ""
@@ -651050,8 +651091,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      Quickly, let's chase down
-      Anlucia to Solaria Canyon!
+      As soon as possible, let's go to Solaria Canyon, and
+      chase down Anlucia!
     es: ""
     fr: ""
     it: ""
@@ -651073,7 +651114,7 @@ STT_PT_Talk:
       🟡
       {"QuestNo":437,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":1135,"EventFlag_OnOff":true,"Speaker":"COMPANION_FUURA"}
     de: ""
-    en: We have to stop Anlucia!
+    en: We have to stop Lady Anlucia!
     es: ""
     fr: ""
     it: ""
@@ -651087,7 +651128,7 @@ STT_PT_Talk:
       🟡
       {"QuestNo":437,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_FUURA"}
     de: ""
-    en: Let's go to Solaria Canyon! Mr. {pc}!
+    en: Let's go to Solaria Canyon, {pc}!
     es: ""
     fr: ""
     it: ""
@@ -651102,9 +651143,9 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":1135,"EventFlag_OnOff":true,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      I can't believe you left without thinking
-      There's more to see than I expected!
-      I'm going too!
+      Ta think she totally left wit'out thinkin'---she's got
+      more good points than I was thinkin', don't she!
+      Let's all go too!
     es: ""
     fr: ""
     it: ""
@@ -651131,9 +651172,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":1135,"EventFlag_OnOff":true,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      Astoltia's hope is to be a hero...
-      No, even if she is not a hero
-      Princess Anlucia is our friend!
+      The Hero is Astoltia's hope...... No, even if she was
+      not the Hero, Princess Anlucia is our friend!
     es: ""
     fr: ""
     it: ""
@@ -651160,8 +651200,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":1135,"EventFlag_OnOff":true,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      We can't afford to lose you,
-      {pc}! Hurry!
+      We cannot at all afford to lose her.
+      {pc}, let us hasten!
     es: ""
     fr: ""
     it: ""
@@ -651181,9 +651221,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_20_1_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_020, STT_NpcInfo.NAME_NPC_00091]`
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: I hope you go back to your usual Anlucia.
+    en: I hope she goes back to the usual Anlucia, though...
     es: ""
     fr: ""
     it: ""
@@ -651206,8 +651248,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      It's dangerous to leave you alone.
-      Let's follow!
+      It's dangerous to go alone.
+      Let's follow after her!
     es: ""
     fr: ""
     it: ""
@@ -651227,12 +651269,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_20_2_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_020, STT_NpcInfo.NAME_NPC_00327]`
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      That Milt guy...
-      He seemed to hate Anlucia, but
-      He protected her from monster attacks.
+      That Milt guy... He seemed to hate Anlucia, but he
+      protected her from the monster's attack, huh.
     es: ""
     fr: ""
     it: ""
@@ -651259,7 +651302,7 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      What's wrong with my friend...
+      He said something happened to his friend......
       What happened?
     es: ""
     fr: ""
@@ -651280,12 +651323,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_20_3_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_020, STT_NpcInfo.NAME_NPC_00211]`
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      I think Lady Anlucia is preoccupied with
-      the prince's Kataki...
-      That's why we have to support her!
+      I think Lady Anlucia is preoccupied with the Prince's
+      nemesis...... That's why we have to support her!
     es: ""
     fr: ""
     it: ""
@@ -651309,11 +651353,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_20_4_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_020, STT_NpcInfo.NAME_NPC_00404]`
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      Not once, but twice!
-      Well, I can't lose either!
+      Not just once, but twice too! C'mon, I ain't losin'
+      ta her too!
     es: ""
     fr: ""
     it: ""
@@ -651333,11 +651379,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_20_5_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_020, STT_NpcInfo.NAME_NPC_00358]`
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      What exactly is that technique that {pc} used to protect
-      Princess Anlucia?
+      What in the world was that technique that {pc}
+      used to protect Princess Anlucia?
     es: ""
     fr: ""
     it: ""
@@ -651359,7 +651407,9 @@ STT_PT_Talk:
       🟡
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_RAGUASU"}
     de: ""
-    en: '...I see. {pc} doesn''t really understand either.'
+    en: |-
+      ......I see.
+      {pc}, you, too, do not quite understand.
     es: ""
     fr: ""
     it: ""
@@ -651382,9 +651432,9 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      It seems that Lushenda has noticed what that is
-      , but...
-      Right now, we should go after Princess Anlucia first.
+      It seems that Lushenda has noticed what that was,
+      however... for now, we should pursue Princess Anlucia
+      first, should we not.
     es: ""
     fr: ""
     it: ""
@@ -651408,12 +651458,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_30_1_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_NpcInfo.NAME_NPC_00091]`
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      Mr. Anlucia...
-      When you found out that your brother was the masked man,
-      you must have been very shocked...
+      Anlucia...... Finding out that her brother was the
+      masked man must've totally gave her a shock, y'know...
     es: ""
     fr: ""
     it: ""
@@ -651437,11 +651488,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_30_2_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_NpcInfo.NAME_NPC_00327]`
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      The masked man's true identity is
-      Anlucia's big brother...
+      The masked man's true identity is Anlucia's big
+      brother, huh...
     es: ""
     fr: ""
     it: ""
@@ -651464,8 +651517,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      Even though I know we are the enemy,
-      I feel heavy...
+      I know he's the enemy, but even knowing that, it makes
+      you reluctant, huh......
     es: ""
     fr: ""
     it: ""
@@ -651485,11 +651538,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_30_3_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_NpcInfo.NAME_NPC_00211]`
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      The reunion between Princess Anlucia and Prince Tomas will be
-      painful...
+      To think that Princess Anlucia and Prince Toma's
+      reunion would be so painful...
     es: ""
     fr: ""
     it: ""
@@ -651511,7 +651566,7 @@ STT_PT_Talk:
       🟡
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_FUURA"}
     de: ""
-    en: My breasts are hurting too...
+    en: My chest hurts too......
     es: ""
     fr: ""
     it: ""
@@ -651523,9 +651578,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_30_4_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_NpcInfo.NAME_NPC_00404]`
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_DASUTON"}
     de: ""
-    en: I can't forgive you for trying to use a dead person as a tool!
+    en: |-
+      Ta think they'd go so far as ta use a dead Human
+      bein' as a tool---I can't forgive 'em!
     es: ""
     fr: ""
     it: ""
@@ -651545,11 +651604,13 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_437_30_5_1:
     $comments: |-
       🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_NpcInfo.NAME_NPC_00358]`
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      To resurrect Prince Toma and use him to manipulate
-      and invade the world...
+      The fact that they resurrected Prince Toma, in order
+      to use him in manipulating and invading the world......
     es: ""
     fr: ""
     it: ""
@@ -651572,9 +651633,9 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      Let's go back to Gran Zedora Castle to think of counter-
-      measures, and meet up with Princess Anlucia and the
-      others!
+      Let us return to Gran Zedora Castle, reunite with
+      Princess Anlucia and the others, to contemplate
+      countermeasures!
     es: ""
     fr: ""
     it: ""
@@ -651833,7 +651894,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       .......{pc}.
-      I'll only confide in you, but it's me...
+      I'll only confide in you, but I, y'know...
     es: ""
     fr: ""
     it: ""
@@ -651855,7 +651916,9 @@ STT_PT_Talk:
       🟡
       {"QuestNo":437,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
-    en: When I found out that the masked man was Big Brother Toma, I was really happy...
+    en: |-
+      When I found out that the masked man was Big Brother
+      Toma, in my heart of hearts, I was happy......
     es: ""
     fr: ""
     it: ""
@@ -651878,8 +651941,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      That's not Big Brother Toma anymore.
-      I understand. But...
+      But, that's no longer Big Brother Toma, is it.
+      I understand. Even so......
     es: ""
     fr: ""
     it: ""
@@ -651902,8 +651965,9 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      ...I'm sorry. I found out that the Great Demon King's
-      target was Divine Crimsonite. I have to be strong...
+      ...I'm sorry. We found out that the Great Demon King's
+      target was Divine Crimsonite because of that.
+      I must be strong......
     es: ""
     fr: ""
     it: ""
@@ -651930,9 +651994,8 @@ STT_PT_Talk:
       {"QuestNo":437,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      'Thank you {pc}.
-      I'm glad I talked to you.
-      I'm fine now.
+      'Thank you, {pc}.
+      I'm glad that I talked to you. I'm already better.
     es: ""
     fr: ""
     it: ""
@@ -655819,12 +655882,14 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_447_0_1_1:
     $comments: |-
       🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_005, STT_NpcInfo.NAME_NPC_00091]`
       {"QuestNo":447,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":577,"EventFlag_OnOff":true,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      Gran Zedora Castle's secret underground meeting room...
-      If one searched this castle, there'd probably be lots
-      of secrets, wouldn't there.
+      Gran Zedora Castle's secret underground meeting
+      room... If one searched this castle, there'd probably be
+      lots of secrets, y'know.
     es: ""
     fr: ""
     it: ""
@@ -655851,8 +655916,8 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":577,"EventFlag_OnOff":true,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      ...Secret Crushing Evil Technique. Trials coming from the
-      sages, means it's gotta be some unbelieve technique,
+      ...Secret Crushing Evil Technique. Trials coming from
+      sages, means it's gotta be some unbelievable technique,
       huh.
     es: ""
     fr: ""
@@ -655880,8 +655945,8 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":577,"EventFlag_OnOff":true,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      Anlucia, as far as I see it, is strong enough even
-      now, although to learn that Secret Crushing Evil
+      Anlucia, as far as I see it, is strong enough even now,
+      although to learn that Secret Crushing Evil
       Technique, she has to get even stronger...
     es: ""
     fr: ""
@@ -655909,8 +655974,8 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":577,"EventFlag_OnOff":true,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      {pc}, I'll do my best to become even
-      stronger too, okay!
+      {pc}, I'll do my best to become even stronger
+      too, okay!
     es: ""
     fr: ""
     it: ""
@@ -656008,8 +656073,8 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":0,"QuestCounter_End":9,"EventFlag":577,"EventFlag_OnOff":true,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      Learning the Secret Crushing Evil Technique... To do that,
-      first, we need to repair the device in the secret
+      Learning the Secret Crushing Evil Technique... To do
+      that, first, we need to repair the devices in the secret
       meeting room, don't we. Let's see what Milt has to say.
     es: ""
     fr: ""
@@ -656038,7 +656103,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       In order for the Sages to convene, we have to quickly
-      get the secret meeting room's device fixed, y'know.
+      get the Secret Meeting Room's device fixed, y'know.
     es: ""
     fr: ""
     it: ""
@@ -656162,9 +656227,9 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      Aah... The one with the nice, broken spanner we swapped
+      Aah... The one wit' a nice, broken spanner we swapped
       wit' that gold 'n' gaudy high-tech one, 'n' he talked
-      'bout what a waste it was that one time...
+      'bout what a waste it wuz that one time...
     es: ""
     fr: ""
     it: ""
@@ -656191,8 +656256,9 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      I see. The time that we met has led here... The Pendulum
-      of Fate's guidance is an amazing thing, is it not.
+      I see. The time that we met has led here...
+      The Pendulum of Fate's guidance is an amazing thing,
+      is it not.
     es: ""
     fr: ""
     it: ""
@@ -656248,7 +656314,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       If Mr. Bajeo already knows what's broken with the
-      equipment in the secret meeting room, then say no
+      equipment in the Secret Meeting Room, then say no
       more!
     es: ""
     fr: ""
@@ -656273,6 +656339,8 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_447_20_1_2:
     $comments: |-
       🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_NpcInfo.NAME_NPC_00091, STT_BattleMonsterName.ID_MONSTER_NAME_09200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
       {"QuestNo":447,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
@@ -656622,7 +656690,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       We got the Magic Mirror Lens, so let's quickly deliver
-      it to the secret meeting room, got it.
+      it to the Secret Meeting Room, got it.
     es: ""
     fr: ""
     it: ""
@@ -656661,7 +656729,7 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      Hurry, let's go to the secret meeting room,
+      Hurry, let's go to the Secret Meeting Room,
       {pc}!
     es: ""
     fr: ""
@@ -656715,7 +656783,7 @@ STT_PT_Talk:
     en: |-
       Mr. Bajeo—when he is finished preparing—will be
       heading towards Gran Zedora Castle, therefore, we too
-      should go to the secret meeting room.
+      should go to the Secret Meeting Room.
     es: ""
     fr: ""
     it: ""
@@ -656742,7 +656810,7 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":30,"QuestCounter_End":199,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      Once the equipment in the secret meeting room has
+      Once the equipment in the Secret Meeting Room has
       been repaired, I can finally attempt to master the
       Hero's secret technique.
       <br>
@@ -656770,10 +656838,12 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_447_200_1_1:
     $comments: |-
       🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_200, STT_NpcInfo.NAME_NPC_00091]`
       {"QuestNo":447,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      "Great-Grandma Lushenda"...? As far as I can see,
+      "Great-Gramma Lushenda"...? As far as I can see,
       Lady Lushenda looks young, but...?
     es: ""
     fr: ""
@@ -656801,8 +656871,8 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      Finally, the Princess can start the trials to get
-      stronger, huh.
+      Finally, the Princess can start the trials to get stronger,
+      huh.
     es: ""
     fr: ""
     it: ""
@@ -656849,8 +656919,8 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      The device in the secret meeting room can project the
-      images of people far away and let them talk, right.
+      The device in the Secret Meeting Room can project the
+      images of people far away, and let them talk, right.
       <br>
       To think that he repaired it so easily---Mr. Bajeo's
       amazing!
@@ -656905,7 +656975,7 @@ STT_PT_Talk:
   PT_TALK_TXT_27_35_447_200_3_3:
     $comments: |-
       🟢
-      {"QuestNo":447,"QuestCounter_Start":200,"QuestCounter_End":200,"Listener":"COMPANION_FUURA"}
+      {"QuestNo":447,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_RAGUAS"}
     de: . . . . . . . . .
     en: . . . . . . . . .
     es: . . . . . . . . .
@@ -656923,7 +656993,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       What's wit' that device! I don't wanna be anywhere
-      near somethin' useful thing like that!
+      near somethin' useful like that!
     es: ""
     fr: ""
     it: ""
@@ -657002,8 +657072,8 @@ STT_PT_Talk:
       {"QuestNo":447,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      At last, the time to master the Hero's secret
-      technique has come, hasn't it.
+      At last, the time to master the Hero's secret technique
+      has come, hasn't it.
     es: ""
     fr: ""
     it: ""
@@ -659325,8 +659395,8 @@ STT_PT_Talk:
       {"ScenarioCounter_End":37,"EventFlag":10032,"EventFlag_OnOff":true,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      As the Hero, I will defeat Great Demon King Madesagora
-      and free Big Brother Toma. Until then, I will never
+      As the Hero, I'll defeat Great Demon King Madesagora
+      and free Big Brother Toma. Until then, I shall never
       give up.
     es: ""
     fr: ""
@@ -705436,9 +705506,12 @@ STT_QuestListDetail:
       將眾多食材送過去後，完成了特製午餐。
       卡諾克似乎打算大量製作這道料理以招待失落的人們。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_000]`
     de: ""
-    en: In <ituwari> Melsandy Village, Mishua seems to be troubled.
+    en: In <ituwari> Melsandy Village, Mishua seems to be troubled by something.
     es: ""
     fr: ""
     it: ""
@@ -705456,11 +705529,13 @@ STT_QuestListDetail:
       <ituwari>梅爾桑蒂村的蜜雪雅
       似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_005]`
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked that I listen
-      to her troubles!
+      In <ituwari> Melsandy Village, Mishua asked that we listen to her troubles!
     es: ""
     fr: ""
     it: ""
@@ -705478,14 +705553,17 @@ STT_QuestListDetail:
       <ituwari>梅爾桑蒂村的蜜雪雅委託，
       希望有人能聽聽她的煩惱。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
+      <%nEV_QUE_T_NUM0> = 10
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked me to cheer up
-      her little brother, Raska. To do that, I need
-      <%nEV_QUE_T_NUM0> Soft Clay dropped by <%sEV_QUE_NAME0> in
-      Wald Headwaters.
-      Collected <%nEV_QUE_N_NUM0> Soft Clay so far.
+      In <ituwari> Melsandy Village, Mishua asked us to cheer up her little brother,
+      Raska. To do that, we need <%nEV_QUE_T_NUM0> clumps of Soft Clay dropped by the
+      <%sEV_QUE_NAME0>s in Wald Headwaters.
+      Collected <%nEV_QUE_N_NUM0> clumps of Soft Clay so far.
     es: ""
     fr: ""
     it: ""
@@ -705510,14 +705588,17 @@ STT_QuestListDetail:
       <%sEV_QUE_NAME0>掉落的柔軟黏土<%nEV_QUE_T_NUM0>個分。
       目前已收集了<%nEV_QUE_N_NUM0>個柔軟黏土。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_13700, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
+      <%nEV_QUE_T_NUM0> = 10
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked me to cheer up
-      her little brother, Raska. To do that, I obtained
-      <%nEV_QUE_T_NUM0> Soft Clay dropped by <%sEV_QUE_NAME0> in
-      Wald Headwaters, and put them together.
-      Let's go to Mishua's house to deliver it!
+      In <ituwari> Melsandy Village, Mishua asked us to cheer up her little brother,
+      Raska. To do that, we need <%nEV_QUE_T_NUM0> clumps of Soft Clay dropped by the
+      <%sEV_QUE_NAME0>s in Wald Headwaters. Having obtained them, let's go to
+      Mishua's house, and deliver them to her!
     es: ""
     fr: ""
     it: ""
@@ -705543,14 +705624,16 @@ STT_QuestListDetail:
       掉落的柔軟黏土<%nEV_QUE_T_NUM0>個分並揉成一塊了。
       送去給蜜雪雅吧。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_030]`
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked me to cheer up
-      her little brother, Raska. I helped make a
-      mud marionette of Zankrone, but apparently Raska
-      wasn't happy with it. Mishua lost her confidence
-      and asked me to be Raska's confidant!
+      In <ituwari> Melsandy Village, Mishua asked us to cheer up her little brother,
+      Raska. We helped make a mud marionette of Zankrone, but apparently
+      Raska wasn't happy with it. Mishua lost her self-confidence, and asked
+      us to be Raska's confidant!
     es: ""
     fr: ""
     it: ""
@@ -705576,15 +705659,16 @@ STT_QuestListDetail:
       但拉斯卡似乎並不開心。蜜雪雅一副失去信心的樣子，
       希望有人能去跟拉斯卡談談。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_040:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_040, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN]`
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked me to see what
-      was troubling Raska. Raska feels like he had
-      another sister, but doesn't remember too much.
-      He says his other sister is a beautiful girl with
-      long, blonde hair and he wants me to find her
-      and bring back a photo of her!
+      In <ituwari> Melsandy Village, Mishua asked us to cheer up her little brother,
+      Raska. Raska feels like he had another sister, but doesn't remember too
+      well. He says that his other sister is a beautiful girl with long, blond
+      hair, and he wants us to find her, and bring back a photo of her!
     es: ""
     fr: ""
     it: ""
@@ -705610,14 +705694,17 @@ STT_QuestListDetail:
       但記憶卻很模糊。據說是個一頭金色長髮的美人，
       希望能去尋找另一位姊姊並拍下照片。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_050:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN]`
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked me to see what
-      was troubling Raska. Laska asks her to find her other
-      sister, who she forgot, and to take a picture of her. She once took a
-      photo of her Anlucia, where she lived in the
-      village as Mishua, so let's give it to her Laska.
+      In <ituwari> Melsandy Village, Mishua asked us to cheer up her little brother,
+      Raska. Raska asks us to find his other sister, whom he forgot, and to
+      bring back a photo of her. Having obtained Anlucia's Photo, in which
+      she wore what she once did when living in the village as Mishua, so let's
+      deliver it to Raska.
     es: ""
     fr: ""
     it: ""
@@ -705643,13 +705730,16 @@ STT_QuestListDetail:
       並拍下照片。由於已拍下過去以蜜雪雅之名
       在村子生活的安露西亞的照片，交給拉斯卡吧。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_060:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_060, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN]`
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked me to see what
-      was troubling Raska. She gives Laska a photo of her Anlucia, and she
-      remembers that her other sister is indeed Anlucia, which makes her
-      feel refreshed. She will report to Mishua.
+      In <ituwari> Melsandy Village, Mishua asked us to cheer up her little brother,
+      Raska. We gave Anlucia's Photo to Raska, and he remembered that his
+      other sister is indeed Anlucia, which makes him feel refreshed.
+      Let's report back to Mishua.
     es: ""
     fr: ""
     it: ""
@@ -705675,13 +705765,16 @@ STT_QuestListDetail:
       他想起另一位姊姊確實就是安露西亞，心情似乎舒暢了許多。
       去向蜜雪雅報告吧。
   SYSTEXT_QUESTLIST_NAME_FQ_105_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ANRUSIANOSYASIN]`
     de: ""
     en: |-
-      In <ituwari> Melsandy Village, Mishua asked me to see what
-      was troubling Raska. She gives Laska a photo of her Anlucia, and she
-      remembers that her other sister is indeed Anlucia, which makes her
-      feel refreshed. When she heard that, she and Mishua seemed relieved.
+      In <ituwari> Melsandy Village, Mishua asked us to cheer up her little brother,
+      Raska. We gave Anlucia's Photo to Raska, and he remembered that his
+      other sister is indeed Anlucia, which makes him feel refreshed.
+      Once Mishua heard that, she seemed relieved.
     es: ""
     fr: ""
     it: ""
@@ -724629,7 +724722,7 @@ STT_QuestListDetail:
       有朝一日要與龐大黑暗根源對決。
   SYSTEXT_QUESTLIST_NAME_KQ_131_1_000:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_000, STT_NpcInfo.NAME_NPC_02987]`
     de: ""
@@ -724654,14 +724747,14 @@ STT_QuestListDetail:
       達茲伊似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_KQ_131_1_005:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_005, STT_NpcInfo.NAME_NPC_02987]`
     de: ""
     en: |-
-      Tazzy, a disciple of the skill master in the Alltrades Abbey,
-      The master asked me to do a job, but I'm in trouble, so
-      I'd like you to lend me your power!
+      In Alltrades Abbey, one of the Skill Master's disciples, Tazzy, asked
+      us to lend him our power with a task requested of him by the Skill
+      Master that he is having trouble with!
     es: ""
     fr: ""
     it: ""
@@ -724683,14 +724776,14 @@ STT_QuestListDetail:
       希望能助他一臂之力。
   SYSTEXT_QUESTLIST_NAME_KQ_131_1_010:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_010, STT_NpcInfo.NAME_NPC_02987, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU]`
     de: ""
     en: |-
-      In Alltrades Abbey, Tazzy, a disciple of the Skill Master asked us
-      to search for the owner of the book, "Profound Puff-Puff", and get it!
-      The owner of the book seems to like dark, damp places.
+      In Alltrades Abbey, one of the Skill Master's disciples, Tazzy, asked
+      us to search for the owner of the book, "Profound Puff-Puff", and get
+      it from them! The owner of the book seems to like dark, damp places.
     es: ""
     fr: ""
     it: ""
@@ -724717,15 +724810,16 @@ STT_QuestListDetail:
       書籍的持有者似乎喜好陰暗潮濕的地方。
   SYSTEXT_QUESTLIST_NAME_KQ_131_1_020:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_020, STT_NpcInfo.NAME_NPC_02987, STT_BattleMonsterName.ID_MONSTER_NAME_?????, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU]`
     de: ""
     en: |-
-      In Alltrades Abbey, Tazzy, a disciple of the Skill Master asked us
-      to search for the owner of the book, "Profound Puff-Puff", and get it!
-      The owner, Sir Man O' War, was in Al-Ahaghiro Kingdom's well, and we
-      fought against it, and were given the book. Let's go deliver it to Tazzy.
+      In Alltrades Abbey, one of the Skill Master's disciples, Tazzy, asked
+      us to search for the owner of the book, "Profound Puff-Puff", and get
+      it from them! The owner, Sir Man O' War, was in Al-Ahaghiro Kingdom's
+      well, and we fought against it, and were given the book.
+      Let's go deliver it to Tazzy.
     es: ""
     fr: ""
     it: ""
@@ -724752,16 +724846,16 @@ STT_QuestListDetail:
       拿到了這本書。送去給達茲伊。
   SYSTEXT_QUESTLIST_NAME_KQ_131_1_200:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_200, STT_NpcInfo.NAME_NPC_02987, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU]`
     de: ""
     en: |-
-      In Alltrades Abbey, Tazzy, a disciple of the Skill Master asked us
-      to search for the owner of the book, "Profound Puff-Puff", and get it!
-      The Skill Master read the book, and learned a secret massage technique
-      described therein. From now on, it seems that if we go to the Skill
-      Master, he will always heal us.
+      In Alltrades Abbey, one of the Skill Master's disciples, Tazzy, asked
+      us to search for the owner of the book, "Profound Puff-Puff", and get
+      it from them! The Skill Master read the book, and learned the secret
+      massage technique described therein. From now on, it seems that if we
+      go to the Skill Master, he will always heal us.
     es: ""
     fr: ""
     it: ""
@@ -729696,11 +729790,14 @@ STT_QuestListDetail:
       諾加特士兵長懷疑當時看到的人影才是
       真正的犯人，決定重新調查。
   SYSTEXT_QUESTLIST_NAME_MQ_010_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_000, STT_NpcInfo.NAME_NPC_02045]`
     de: ""
     en: |-
-      It seems that the Sage Lushenda, who is in the sage's office on the
-      second floor of Gran Zedora Castle, is waiting for <pc> to visit.
+      On the second floor of Gran Zedora Castle, it seems that Sage Lushenda
+      is waiting for our arrival.
     es: ""
     fr: ""
     it: ""
@@ -729717,15 +729814,19 @@ STT_QuestListDetail:
     zh-Hant: |-
       古蘭澤朵拉城２樓賢者辦公室的
       賢者露仙妲似乎在等著<pc>來訪。
-  SYSTEXT_QUESTLIST_NAME_MQ_010_1_005:
-    $comments: 🔴
+  SYSTEXT_QUESTLIST_NAME_MQ_010_1_005: &STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_005
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_005, STT_NpcInfo.NAME_NPC_02045]`
+      *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_005
     de: ""
     en: |-
-      I want you to protect Anlucia from the Sage Lushenda in Gran Zedora
-      Castle, who went alone to subjugate the demons!
-      When she heard that Demon Marshal Zeldorad had appeared, Anlucia
-      apparently headed for the ancient god's ruins in the depths of
-      Solaria Canyon.
+      On the second floor of Gran Zedora Castle, Sage Lushenda asked us to
+      protect Anlucia, whom went to strike down the demons all by herself!
+      When she heard that Demon Marshal Zeldrad had appeared, Anlucia seems
+      to have headed for the Ancient God's Ruins in the depths of Solaria
+      Canyon.
     es: ""
     fr: ""
     it: ""
@@ -729750,47 +729851,20 @@ STT_QuestListDetail:
       希望能保護隻身前往討伐魔族的安露西亞。
       安露西亞在聽說魔元帥傑爾德萊德現身後，
       似乎就前往了索拉利亞峽谷深處的古神遺跡。
-  SYSTEXT_QUESTLIST_NAME_MQ_010_1_010:
-    $comments: 🔴
-    de: ""
-    en: |-
-      I want you to protect Anlucia, who went alone to subjugate
-      the demons, from the Sage Lushenda in Gran Zedora Castle!
-      When she heard that Demon Marshal Zeldorad had appeared, Anlucia
-      apparently headed for the ancient god's ruins in the depths of
-      Solaria Canyon.
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      グランゼドーラ城にいる　賢者ルシェンダから　ひとりで魔族の
-      討伐に向かった　アンルシアを　守ってほしい！　と頼まれた。
-      魔元帥ゼルドラドが　現れたと聞いた　アンルシアは　
-      ソーラリア峡谷の奥地にある　古き神の遺跡に　向かったらしい。
-    ko: |-
-      그랑제도라성에 있는 현자 루셴다에게 홀로 마족 토벌에
-      나선 안루시아를 지켜 달라는 부탁을 받았다.
-      마원수 젤도라도가 나타났다는 말을 들은 안루시아는
-      솔라리아 협곡 안쪽에 있는 옛 신의 유적으로 갔다고 한다.
-    pt-BR: ""
-    zh-Hans: |-
-      受古兰泽朵拉城的贤者露谢妲委托，
-      保护独自前去讨伐魔族的安露西雅。
-      据说安露西雅听说魔元帅杰尔德莱德现身后，
-      前往了索拉利亚峡谷深处的古神遗迹。
-    zh-Hant: |-
-      古蘭澤朵拉城的賢者露仙妲委託，
-      希望能保護隻身前往討伐魔族的安露西亞。
-      安露西亞在聽說魔元帥傑爾德萊德現身後，
-      似乎就前往了索拉利亞峽谷深處的古神遺跡。
+  SYSTEXT_QUESTLIST_NAME_MQ_010_1_010: *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_005
   SYSTEXT_QUESTLIST_NAME_MQ_010_1_014:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_014, STT_NpcInfo.NAME_NPC_02045]`
+      BATTLE_RETRY
     de: ""
     en: |-
-      Sage Lushenda in Gran Zedora Castle has asked me to protect Anlucia
-      as she heads to the ruins of the Old Gods.
-      She fought against her beast general, Galray, who tried to seize her,
-      but lost. Let's go and defeat Beast Demon General Galurei again.
+      On the second floor of Gran Zedora Castle, Sage Lushenda asked us to
+      protect Anlucia, whom went to strike down the demons all by herself!
+      Anlucia seems to have headed for the Ancient God's Ruins in the depths
+      of Solaria Canyon. We fought against Beast Demon General Galrei,
+      but lost. Let's try defeating Beast Demon General Galrei again.
     es: ""
     fr: ""
     it: ""
@@ -729816,13 +729890,19 @@ STT_QuestListDetail:
       雖與試圖加害安露西亞的獸魔將迦爾雷交手
       卻不幸敗北。再次去打倒獸魔將迦爾雷吧。
   SYSTEXT_QUESTLIST_NAME_MQ_010_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_020, STT_NpcInfo.NAME_NPC_02045]`
+      BATTLE_WON
     de: ""
     en: |-
-      I was asked by Lushenda, the sage in Gran Zedora Castle, to protect
-      Anlucia, who went to the ruins of the Old Gods.I worked with Anlucia
-      to defeat Beast Demon Lord Galray. Pursuing Demon Marshal Zeldorad
-      Let's chase Anlucia as she advances deeper into the ruins.
+      On the second floor of Gran Zedora Castle, Sage Lushenda asked us to
+      protect Anlucia, whom went to strike down the demons all by herself!
+      Anlucia seems to have headed for the Ancient God's Ruins in the depths
+      of Solaria Canyon. We fought against Beast Demon General Galrei, and
+      with Anlucia's cooperation, won. Let's follow Anlucia, who, again,
+      chased after Demon Marshal Zeldrad into the depths of the ruins.
     es: ""
     fr: ""
     it: ""
@@ -729848,15 +729928,17 @@ STT_QuestListDetail:
       獸魔將迦爾雷。安露西亞追著魔元帥傑爾德萊德
       進到遺跡的深處，追上她吧。
   SYSTEXT_QUESTLIST_NAME_MQ_010_1_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_030, STT_NpcInfo.NAME_NPC_02045]`
     de: ""
     en: |-
       At the request of the Sage Lushenda in Gran Zedora Castle, we headed to
       the depths of the ruins where Demon Marshal Zeldrad was in order to
-      protect the Hero Princess Anlucia.
-      There, she discovered that Toma had been revived as a hero of darkness
-      by the power of the Great Demon King. Let's return to Gran Zedora
-      Castle.
+      protect the Hero Princess Anlucia. There, she discovered that Toma had
+      been revived as the Hero of Darkness by the Great Demon King's power.
+      Let's return to Gran Zedora Castle.
     es: ""
     fr: ""
     it: ""
@@ -729882,14 +729964,17 @@ STT_QuestListDetail:
       得知托瑪已借助大魔王的力量以黑暗勇者的身分
       復活。返回古蘭澤朵拉城吧。
   SYSTEXT_QUESTLIST_NAME_MQ_010_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_200, STT_NpcInfo.NAME_NPC_02045]`
     de: ""
     en: |-
-      At the request of the Sage Lushenda in Gran Zedora Castle, we pursued
+      At the request of the Sage Lushenda in Gran Zedora Castle, we followed
       Anlucia, but the Divine Crimsonite was destroyed by Toma, who had
-      become the Hero of Darkness. In order to prevent the incursion of
-      False Lendersia, it seems that we needs to pour Anlucia's Hero power
-      into the remaining 3 Divine Crimsonites.
+      become the Hero of Darkness. In order to prevent False Lendersia's
+      incursion, it seems that we needs to pour Anlucia's Hero power into
+      the remaining 3 Divine Crimsonites.
     es: ""
     fr: ""
     it: ""
@@ -730115,7 +730200,7 @@ STT_QuestListDetail:
       雅各布決定等腰治好了就去見她，重新打起了精神。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_000:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_000, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730139,7 +730224,7 @@ STT_QuestListDetail:
       似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_005:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_005, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730169,7 +730254,7 @@ STT_QuestListDetail:
       佐提拉神官的評價與傳聞。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_010:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_010, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730203,7 +730288,7 @@ STT_QuestListDetail:
       似乎只要向不是神官的人打聽即可。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_020:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_020, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730238,7 +730323,7 @@ STT_QuestListDetail:
       回去向玖艾洛報告吧。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_030:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_030, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730274,7 +730359,7 @@ STT_QuestListDetail:
       觀察佐提拉都在做些什麼事。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_040:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_040, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730310,7 +730395,7 @@ STT_QuestListDetail:
       回去向玖艾洛報告吧。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_050:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_050, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730346,7 +730431,7 @@ STT_QuestListDetail:
       去神殿２樓的大神官的房間看看吧。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_060:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_060, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730383,7 +730468,7 @@ STT_QuestListDetail:
       玖艾洛便失望地返回了自己的房間。
   SYSTEXT_QUESTLIST_NAME_MQ_012_1_200:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_1_200, STT_NpcInfo.NAME_NPC_02093]`
     de: ""
@@ -730420,7 +730505,7 @@ STT_QuestListDetail:
       於是玖艾洛便放棄追究了。
   SYSTEXT_QUESTLIST_NAME_MQ_012_2_000:
     $comments: |-
-      🔴
+      🟡
       (267) SYSTEXT_QUESTLIST_NAME_MQ_012_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_000, STT_NpcInfo.NAME_NPC_02094]`
     de: ""
@@ -730444,7 +730529,7 @@ STT_QuestListDetail:
       似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_MQ_012_2_005: &STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_005
     $comments: |-
-      🔴
+      🟡
       (267) SYSTEXT_QUESTLIST_NAME_MQ_012_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_005, STT_NpcInfo.NAME_NPC_02094]`
       *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_005
@@ -730481,7 +730566,7 @@ STT_QuestListDetail:
   SYSTEXT_QUESTLIST_NAME_MQ_012_2_010: *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_005
   SYSTEXT_QUESTLIST_NAME_MQ_012_2_020:
     $comments: |-
-      🔴
+      🟡
       (267) SYSTEXT_QUESTLIST_NAME_MQ_012_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_020, STT_NpcInfo.NAME_NPC_02094]`
     de: ""
@@ -730517,7 +730602,7 @@ STT_QuestListDetail:
       花苞返回了達瑪神殿。
   SYSTEXT_QUESTLIST_NAME_MQ_012_2_200:
     $comments: |-
-      🔴
+      🟡
       (267) SYSTEXT_QUESTLIST_NAME_MQ_012_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_2_200, STT_NpcInfo.NAME_NPC_02094]`
     de: ""
@@ -730553,7 +730638,7 @@ STT_QuestListDetail:
       本名是錫塔爾，是基贊特前一任的團長。
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_000:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_000, STT_NpcInfo.NAME_NPC_02091]`
     de: ""
@@ -730577,7 +730662,7 @@ STT_QuestListDetail:
       似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_005: &STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_005
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_005, STT_NpcInfo.NAME_NPC_02091]`
     de: ""
@@ -730611,7 +730696,7 @@ STT_QuestListDetail:
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_010: *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_005
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_020:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_020, STT_NpcInfo.NAME_NPC_02091, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
     de: ""
@@ -730647,7 +730732,7 @@ STT_QuestListDetail:
       途中的村落確認一下。
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_030:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_030, STT_NpcInfo.NAME_NPC_02091, STT_BattleMonsterName.ID_MONSTER_NAME_15203, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
     de: ""
@@ -730683,7 +730768,7 @@ STT_QuestListDetail:
       他表示貨物被冽那荒涼地帶的<%sEV_QUE_NAME0>偷走了。
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_040:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_040, STT_NpcInfo.NAME_NPC_02091, STT_BattleMonsterName.ID_MONSTER_NAME_15203, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
     de: ""
@@ -730719,7 +730804,7 @@ STT_QuestListDetail:
       送去給達瑪神殿的基贊特吧。
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_045:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_045, STT_NpcInfo.NAME_NPC_02091, STT_BattleMonsterName.ID_MONSTER_NAME_15203, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
     de: ""
@@ -730755,7 +730840,7 @@ STT_QuestListDetail:
       莉蒂表示要記得來中庭看她跳舞。
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_050:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_050, STT_NpcInfo.NAME_NPC_02091, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
     de: ""
@@ -730792,7 +730877,7 @@ STT_QuestListDetail:
       要求一起過去。前往２樓大神官的房間吧。
   SYSTEXT_QUESTLIST_NAME_MQ_012_3_200:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_200, STT_NpcInfo.NAME_NPC_02091, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
     de: ""
@@ -732221,11 +732306,14 @@ STT_QuestListDetail:
       汐音很高興，表示這下可以完成笛子了，卻也擔心即使
       按照指示製作笛子，似乎也無法正常發出聲音。
   SYSTEXT_QUESTLIST_NAME_MQ_019_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_000, STT_NpcInfo.NAME_NPC_02045]`
     de: ""
     en: |-
-      In the Sage's Office on the 2nd floor of Gran Zedora Castle, Sage
-      Lushenda seems to be waiting for <pc> to visit.
+      On the second floor of Gran Zedora Castle, it seems that Sage Lushenda
+      is waiting for our arrival.
     es: ""
     fr: ""
     it: ""
@@ -732243,13 +732331,15 @@ STT_QuestListDetail:
       古蘭澤朵拉城２樓賢者辦公室的
       賢者露仙妲似乎在等著<pc>來訪。
   SYSTEXT_QUESTLIST_NAME_MQ_019_1_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_005, STT_NpcInfo.NAME_NPC_02045]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, Sage Lushenda's
-      attendant, Milt, asked us to meet the engineer, Bajeo, who created the
-      now broken device in the secret meeting room, to have them repair
-      it.
+      In the Secret Meeting Room of Gran Zedora Castle, Sage Lushenda's
+      attendant, Milt, asked us to meet the engineer, Bajeo, whom created the
+      now broken device in the Secret Meeting Room, and have him repair it.
     es: ""
     fr: ""
     it: ""
@@ -732275,13 +732365,16 @@ STT_QuestListDetail:
       為了修理祕密會議室損壞的裝置，
       希望能去找製作這裝置的技師巴傑歐並請他來修理。
   SYSTEXT_QUESTLIST_NAME_MQ_019_1_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_010, STT_NpcInfo.NAME_NPC_02045]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, Sage Lushenda's
-      attendant, Milt, asked us to meet the engineer, Bajeo, who created the
-      now broken device in the secret meeting room, to have them repair
-      it. Bajeo lives on the continent of Ogreed in a hut in Ragi Snowfield.
+      In the Secret Meeting Room of Gran Zedora Castle, Sage Lushenda's
+      attendant, Milt, asked us to meet the engineer, Bajeo, whom created the
+      now broken device in the Secret Meeting Room, and have him repair it.
+      Bajeo lives on the continent of Ogreed in a hut in Ragi Snowfield.
     es: ""
     fr: ""
     it: ""
@@ -732307,14 +732400,17 @@ STT_QuestListDetail:
       並請他來修理。巴傑歐似乎就住在
       奧古利德大陸洛紀雪原的小屋。
   SYSTEXT_QUESTLIST_NAME_MQ_019_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_NpcInfo.NAME_NPC_02045, STT_BattleMonsterName.ID_MONSTER_NAME_09200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
     de: ""
     en: |-
       In Ragi Snowfield, Ogreed, we reunited with Bajeo, the engineer who
-      can repair the equipment in Gran Zedora Castle's secret meeting room.
+      can repair the equipment in Gran Zedora Castle's Secret Meeting Room.
       Bajeo asked that we obtain the Magic Mirror Lens needed for repairs by
-      defeating <%sEV_QUE_NAME0>s in the northwestern part of Ragi Snowfield
-      and deliver it directly to the secret meeting room!
+      defeating <%sEV_QUE_NAME0>s in the northwestern part of Ragi Snowfield,
+      and deliver it directly to the Secret Meeting Room!
     es: ""
     fr: ""
     it: ""
@@ -732340,13 +732436,16 @@ STT_QuestListDetail:
       等地的<%sEV_QUE_NAME0>取得修理所需的魔光透鏡，
       直接送去祕密會議室。
   SYSTEXT_QUESTLIST_NAME_MQ_019_1_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030, STT_NpcInfo.NAME_NPC_02045, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
     de: ""
     en: |-
       In Ragi Snowfield, Ogreed, we reunited with Bajeo, the engineer who
-      can repair the equipment in Gran Zedora Castle's secret meeting room.
-      At Bajeo's request, we obtained the Magic Mirror Lens, so let's go
-      deliver it to the secret meeting room.
+      can repair the equipment in Gran Zedora Castle's Secret Meeting Room.
+      At Bajeo's request, we obtained the Magic Mirror Lens, so let's go deliver
+      it to the Secret Meeting Room.
     es: ""
     fr: ""
     it: ""
@@ -732372,14 +732471,17 @@ STT_QuestListDetail:
       由於已取得巴傑歐委託的魔光透鏡，
       送去祕密會議室吧。
   SYSTEXT_QUESTLIST_NAME_MQ_019_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_200, STT_NpcInfo.NAME_NPC_02045]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, the equipment was
+      In the Secret Meeting Room of Gran Zedora Castle, the equipment was
       repaired, the Crown of Wisdom assembled, and held a meeting. At which,
-      Sage Lushenda asked them to assign trials to master the "Secret
-      Crushing Evil Technique". For more details about said trials, it would
-      be best to ask Milt in the secret meeting room, it seems.
+      Sage Lushenda asked them to assign trials to master the "Secret Crushing
+      Evil Technique". For more details about said trials, it would be best to ask
+      Milt in the Secret Meeting Room, it seems.
     es: ""
     fr: ""
     it: ""
@@ -732405,11 +732507,14 @@ STT_QuestListDetail:
       接受賢者們賦予的破邪祕技考驗。只要詢問
       祕密會議室的密爾特，似乎就能得知考驗的詳情。
   SYSTEXT_QUESTLIST_NAME_MQ_020_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_000, STT_NpcInfo.NAME_NPC_00325]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, it seems that Sage
-      Broggen will give Hero Princess Anlucia a trial to master the
+      In Gran Zedora Castle's Secret Meeting Room, it seems that Sage Broggen
+      will give Hero Princess Anlucia a trial in order to master the
       "Secret Crushing Evil Technique".
     es: ""
     fr: ""
@@ -732432,13 +732537,16 @@ STT_QuestListDetail:
       接受賢者布羅根賦予的考驗，
       讓勇者公主安露西亞學會破邪祕技。
   SYSTEXT_QUESTLIST_NAME_MQ_020_1_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_005, STT_NpcInfo.NAME_NPC_00325]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, the Sage Broggen
-      asked that we go alongside Hero Princess Anlucia to take the
-      "True or False" trial, in order for her to master the Secret
-      Crushing Evil Technique, the "Hero's Eye"!
+      In Gran Zedora Castle's Secret Meeting Room, Sage Broggen asked that
+      we go alongside Hero Princess Anlucia to take the "True or False"
+      trial, in order for her to master the Secret Crushing Evil Technique,
+      the "Hero's Eye"!
     es: ""
     fr: ""
     it: ""
@@ -732460,15 +732568,18 @@ STT_QuestListDetail:
       希望能與勇者公主安露西亞一起接受真假考驗，
       學會破邪祕技「勇者之眼」。
   SYSTEXT_QUESTLIST_NAME_MQ_020_1_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010, STT_NpcInfo.NAME_NPC_00325, STT_BattleMonsterName.ID_MONSTER_NAME_06104]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, the Sage Broggen
-      gave Hero Princess Anlucia the "True or False" trial, in order for
-      her to master the Secret Crushing Evil Technique, the "Hero's Eye".
-      Alongside Anlucia in True Al-Ahaghiro Kingdom's Monster Arena, it
-      appears that we will battle against trial monsters. It seems that the
-      employee there, Nadaf, has something to say.
+      In Gran Zedora Castle's Secret Meeting Room, Sage Broggen asked that
+      we go alongside Hero Princess Anlucia to take the "True or False"
+      trial, in order for her to master the Secret Crushing Evil Technique,
+      the "Hero's Eye"! In True Al-Ahaghiro Kingdom's Monster Arena, it seems
+      that we will battle against a trial monster, and the employee there,
+      Nadaf, has something to say.
     es: ""
     fr: ""
     it: ""
@@ -732494,14 +732605,17 @@ STT_QuestListDetail:
       似乎要與安露西亞一起在真艾拉哈奇羅王國的怪物格鬥場與考驗怪物交手。
       好像已經跟工作人員納達夫先打過招呼了。
   SYSTEXT_QUESTLIST_NAME_MQ_020_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_020, STT_NpcInfo.NAME_NPC_00325]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, the Sage Broggen
-      gave us the "True or False" trial. In Al-Ahaghiro Kingdom's Monster
-      Arena, we defeated the trial monsters and Hero Princess Anlucia
-      mastered the "Hero's Eye". Broggen told us to come back, so let's
-      return to the secret meeting room.
+      In the Secret Meeting Room of Gran Zedora Castle, the Sage Broggen
+      gave us the "True or False" trial. In T. Al-Ahaghiro Kingdom's Monster
+      Arena, we defeated the trial monster, and Hero Princess Anlucia mastered
+      the "Hero's Eye". Sage Broggen told us to come back, so let's return to
+      the Secret Meeting Room.
     es: ""
     fr: ""
     it: ""
@@ -732527,13 +732641,16 @@ STT_QuestListDetail:
       格鬥場打倒考驗怪物，學會了「勇者之眼」。
       布羅根表示可以回來了，返回祕密會議室吧。
   SYSTEXT_QUESTLIST_NAME_MQ_020_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_200, STT_NpcInfo.NAME_NPC_00325]`
     de: ""
     en: |-
-      Having accomplished the "True or False" trial given to us by Sage
-      Broggen in Gran Zedora Castle's secret meeting room, Hero Princess
-      Anlucia mastered the "Hero's Eye". In recognition of our actions as
-      the Guiding Ally, we received a reward from Broggen.
+      Having accomplished the "True or False" trial given to us by Sage Broggen
+      in Gran Zedora Castle's Secret Meeting Room, Hero Princess Anlucia
+      mastered the "Hero's Eye". In recognition of our actions as the
+      Guiding Ally, we received compensation from Broggen.
     es: ""
     fr: ""
     it: ""
@@ -732556,12 +732673,15 @@ STT_QuestListDetail:
       真假考驗，勇者公主安露西亞學會了「勇者之眼」。
       作為盟友的表現獲得認同，收下了布羅根給予的報酬。
   SYSTEXT_QUESTLIST_NAME_MQ_021_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_000, STT_NpcInfo.NAME_NPC_00001]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle,
-      It seems that the sage Eidos will give the Hero Princess Anlucia a
-      trial in order to learn the secret skill of destroying evil.
+      In Gran Zedora Castle's Secret Meeting Room, it seems that Sage Eidos
+      will give Hero Princess Anlucia a trial in order to master the
+      "Secret Crushing Evil Technique".
     es: ""
     fr: ""
     it: ""
@@ -732583,13 +732703,15 @@ STT_QuestListDetail:
       接受賢者艾伊德斯賦予的考驗，
       讓勇者公主安露西亞學會破邪祕技。
   SYSTEXT_QUESTLIST_NAME_MQ_021_1_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_005, STT_NpcInfo.NAME_NPC_00001]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, the sage Eidos asks
-      you to take the test of guardianship in order to
-      learn the secret skill of destroying evil, "Hero's Shield", with the
-      Hero Princess Anlucia!
+      In Gran Zedora Castle's Secret Meeting Room, Sage Eidos asked us to take
+      the Trial, "Safeguard", to learn the Secret Crushing Evil Technique,
+      "Hero's Shield", with Hero Princess Anlucia!
     es: ""
     fr: ""
     it: ""
@@ -732611,16 +732733,17 @@ STT_QuestListDetail:
       希望能與勇者公主安露西亞一起接受守護考驗，
       學會破邪祕技「勇者之盾」。
   SYSTEXT_QUESTLIST_NAME_MQ_021_1_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_010, STT_NpcInfo.NAME_NPC_00001, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0172]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, the sage Eidos
-      gave
-      Hero Princess Anlucia the test of protection to acquire the "Hero's
-      Shield".
-      It seems that both Anlucia and her should defeat the monster of trial
-      in the Poison Fang Hall of the
-      sage's hideout in her Porpora region of the continent of Pukland.
+      In Gran Zedora Castle's Secret Meeting Room, Sage Eidos asked us to take
+      the Trial, "Safeguard", to learn the Secret Crushing Evil Technique,
+      "Hero's Shield", with Hero Princess Anlucia! It seems that it would
+      be good for both Anlucia and us to defeat the trial monster in Sage's
+      Retreat's Poison Fang Hall, Popola Region, Pukuland.
     es: ""
     fr: ""
     it: ""
@@ -732646,13 +732769,17 @@ STT_QuestListDetail:
       似乎只要與安露西亞一起在普庫蘭德大陸波波拉地方的
       賢者隱居處深處的毒牙大廳打倒考驗怪物即可。
   SYSTEXT_QUESTLIST_NAME_MQ_021_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_020, STT_NpcInfo.NAME_NPC_00001]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle
-      After fulfilling the test of protection given by the sage Eidos,
-      The Hero Princess Anlucia acquired the "Hero's Shield". Let's go
-      back to the secret meeting room.
+      In Gran Zedora Castle's Secret Meeting Room, Sage Eidos asked us to take
+      the Trial, "Safeguard", to learn the Secret Crushing Evil Technique,
+      "Hero's Shield", with Hero Princess Anlucia! After fulfilling the trial given
+      by Sage Eidos to us, Hero Princess Anlucia mastered the "Hero's Shield".
+      Let's return to the Secret Meeting Room.
     es: ""
     fr: ""
     it: ""
@@ -732674,14 +732801,18 @@ STT_QuestListDetail:
       賦予的守護考驗，勇者公主安露西亞
       學會了「勇者之盾」。返回祕密會議室吧。
   SYSTEXT_QUESTLIST_NAME_MQ_021_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_200, STT_NpcInfo.NAME_NPC_00001]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle
-      After fulfilling the test of protection given by the sage Eidos,
-      The Hero Princess Anlucia acquired the "Hero's Shield".
-      She received a reward from Eidos in recognition of her work as an
-      ally.
+      In Gran Zedora Castle's Secret Meeting Room, Sage Eidos asked us to take
+      the Trial, "Safeguard", to learn the Secret Crushing Evil Technique,
+      "Hero's Shield", with Hero Princess Anlucia! After fulfilling the trial given
+      by Sage Eidos to us, Hero Princess Anlucia mastered the "Hero's Shield".
+      In recognition of our work as Guiding Ally, we received a reward from
+      Eidos.
     es: ""
     fr: ""
     it: ""
@@ -732707,12 +732838,15 @@ STT_QuestListDetail:
       學會了「勇者之盾」。作為盟友的表現
       獲得認同，收下了艾伊德斯給予的報酬。
   SYSTEXT_QUESTLIST_NAME_MQ_022_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_000, STT_NpcInfo.NAME_NPC_00661]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle,
-      Sage Hollow will give the Hero Princess Anlucia a trial to learn
-      the secret skill of destroying evil.
+      In Gran Zedora Castle's Secret Meeting Room, it seems that Sage Hollow
+      will give Hero Princess Anlucia a trial in order to master the
+      "Secret Crushing Evil Technique".
     es: ""
     fr: ""
     it: ""
@@ -732734,14 +732868,16 @@ STT_QuestListDetail:
       接受賢者霍洛賦予的考驗，
       讓勇者公主安露西亞學會破邪祕技。
   SYSTEXT_QUESTLIST_NAME_MQ_022_1_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_005, STT_NpcInfo.NAME_NPC_00661]`
     de: ""
     en: |-
-      In the secret meeting room of Gran Zedora Castle, I summoned Sage
-      Hollow to take the test of the secret technique of destroying evil,
-      but I heard only the voices of fighting.
-      He immediately disappeared. I want Milt to check on the safety of his
-      Hollow and take the test of the secret technique of destroying evil!
+      In Gran Zedora Castle's Secret Meeting Room, we called Sage Hollow in
+      order to take Secret Crushing Evil Technique's trial, but we only
+      heard fighting voices, and then he immediately disappeared. Milt asked
+      us to confirm Hollow's well-being, and take the trial!
     es: ""
     fr: ""
     it: ""
@@ -732767,14 +732903,17 @@ STT_QuestListDetail:
       瞬間就消失了。密爾特委託，希望能先確認
       霍洛的安危再接受破邪祕技的考驗。
   SYSTEXT_QUESTLIST_NAME_MQ_022_1_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_010, STT_NpcInfo.NAME_NPC_00661]`
     de: ""
     en: |-
-      I summoned Sage Hollow in the secret meeting room of Gran Zedora
-      Castle, but I only heard fighting voices and he did not appear.
-      He wants Milt to check on Hollow's safety and take the test of the
-      secret skill of destroying evil! Let's look for a place you know where
-      the Hollow is.
+      In Gran Zedora Castle's Secret Meeting Room, we called Sage Hollow in
+      order to take Secret Crushing Evil Technique's trial, but we only
+      heard fighting voices, and then he immediately disappeared. Milt asked
+      us to confirm Hollow's well-being, and take the trial! Let's try searching
+      for Hollow in a place that we have in mind.
     es: ""
     fr: ""
     it: ""
@@ -732800,16 +732939,17 @@ STT_QuestListDetail:
       密爾特委託，希望能先確認霍洛的安危再接受
       破邪祕技的考驗。找找霍洛可能會在的地方吧。
   SYSTEXT_QUESTLIST_NAME_MQ_022_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020, STT_NpcInfo.NAME_NPC_00661]`
     de: ""
     en: |-
-      At the request of Milt in the secret meeting room of Gran Zedora
-      Castle, the sage Hollow asked the Hero Princess Anlucia to undergo a
-      test of fighting spirit that would allow her to acquire the "Heart of
-      the Hero".
-      It seems that both Anlucia and her should fight and defeat the monster
-      of trial on the top floor of the
-      Rinja Tower on the Rinjahar coast in True Lendersia.
+      At the request of Milt in the Secret Meeting Room of Gran Zedora Castle,
+      Sage Hollow asked Hero Princess Anlucia to undergo the trial,
+      "Fighting Spirit", which would allow her to acquire "Hero's Heart".
+      It seems that both we and Anlucia should battle and defeat the trial
+      monster on the top floor of Rinja Tower, Rinjahar Coast, T. Lendersia.
     es: ""
     fr: ""
     it: ""
@@ -732835,15 +732975,16 @@ STT_QuestListDetail:
       似乎只要與安露西亞一起在真冷達西亞內部林加哈爾海岸的
       林加塔最上層打倒考驗怪物即可。
   SYSTEXT_QUESTLIST_NAME_MQ_022_1_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_030, STT_NpcInfo.NAME_NPC_00661]`
     de: ""
     en: |-
-      At the request of Milt in the secret meeting room of Gran Zedora
-      Castle,
-      Complete the test of fighting spirit given to her by the sage Hollow.
-      The Hero Princess Anlucia has mastered the "Heart of the Hero".
-      She was told to come back to Hollow, so she went back to the secret
-      meeting room.
+      At the request of Milt in the Secret Meeting Room of Gran Zedora Castle,
+      we completed Sage Hollow's given trial, "Fighting Spirit", and Hero Princess
+      Anlucia mastered "Hero's Heart". We were told by Hollow to come back,
+      so let's return to the Secret Meeting Room.
     es: ""
     fr: ""
     it: ""
@@ -732869,15 +733010,16 @@ STT_QuestListDetail:
       勇者公主安露西亞學會了「勇者之心」。
       霍洛表示可以回來了，返回祕密會議室吧。
   SYSTEXT_QUESTLIST_NAME_MQ_022_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_200, STT_NpcInfo.NAME_NPC_00661]`
     de: ""
     en: |-
-      At Milt's request in the secret meeting room of Gran Zedora Castle,
-      The Hero Princess Anlucia completed the test of fighting spirit given
-      to her by the sage Hollow.
-      The Hero Princess Anlucia mastered the "Heart of the Hero".
-      In recognition of her work as an ally, she received a reward from
-      Hollow.
+      At the request of Milt in the Secret Meeting Room of Gran Zedora Castle,
+      we completed Sage Hollow's given trial, "Fighting Spirit", and Hero Princess
+      Anlucia mastered "Hero's Heart". In recognition of our work as the
+      Guiding ally, we received a reward from Hollow.
     es: ""
     fr: ""
     it: ""
@@ -733055,12 +733197,11 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was searching for a way to tame a flying dragon at the request
-      of the sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak. In order to return this, it seems that he needs to collect 5
-      Dragon Flame Stones from the place where he is sparkling in the
-      Dracron Mountains. Currently, he has collected 0 dragon flame stones.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. In order to return it, it seems that we need
+      to collect 5 Dragon Firestones from sparkling places in the Draklon
+      Mountains. Collected 0 Dragon Firestones so far.
     es: ""
     fr: ""
     it: ""
@@ -733089,12 +733230,11 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was searching for a way to tame a flying dragon at the request
-      of the sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak. In order to return this, it seems that he needs to collect 5
-      Dragon Flame Stones from the place where he is sparkling in the
-      Dracron Mountains. Currently, he has collected one dragon flame stone.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. In order to return it, it seems that we need
+      to collect 5 Dragon Firestones from sparkling places in the Draklon
+      Mountains. Collected 1 Dragon Firestones so far.
     es: ""
     fr: ""
     it: ""
@@ -733123,13 +733263,11 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was searching for a way to tame a flying dragon at the request
-      of the Sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak. In order to return this, it seems that he needs to collect 5
-      Dragon Flame Stones from the place where he is sparkling in the
-      Dracron Mountains. Currently, he has collected two dragon flame
-      stones.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. In order to return it, it seems that we need
+      to collect 5 Dragon Firestones from sparkling places in the Draklon
+      Mountains. Collected 2 Dragon Firestones so far.
     es: ""
     fr: ""
     it: ""
@@ -733158,13 +733296,11 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was searching for a way to tame a flying dragon at the request
-      of the Sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak. In order to return this, it seems that he needs to collect 5
-      Dragon Flame Stones from the place where he is sparkling in the
-      Dracron Mountains. Currently, he has collected three Dragon Flame
-      Stones.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. In order to return it, it seems that we need
+      to collect 5 Dragon Firestones from sparkling places in the Draklon
+      Mountains. Collected 3 Dragon Firestones so far.
     es: ""
     fr: ""
     it: ""
@@ -733193,12 +733329,11 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was looking for a way to tame a flying dragon at the request of
-      the sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak. In order to return this, he seems to need to
-      collect 5 dragon flame stones from the sparkling places in the Dracron
-      Mountains. Currently, he has collected four Dragon Flame Stones.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. In order to return it, it seems that we need
+      to collect 5 Dragon Firestones from sparkling places in the Draklon
+      Mountains. Collected 4 Dragon Firestones so far.
     es: ""
     fr: ""
     it: ""
@@ -733227,13 +733362,12 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was searching for a way to tame a flying dragon at the request
-      of the Sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyvern
-      Peak. In order to return this, he seems to need to
-      collect 5 dragon flame stones from the sparkling places in the Dracron
-      Mountains. Now that he has collected the Dragonfire Stone, he will
-      return to Wandora.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. In order to return it, it seems that we need
+      to collect 5 Dragon Firestones from sparkling places in the Draklon
+      Mountains. Having collected all 5 Dragon Firestones, let's return to
+      Wandora.
     es: ""
     fr: ""
     it: ""
@@ -733262,14 +733396,12 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was searching for a way to tame a flying dragon at the request
-      of the Sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak.
-      Under Wandora's teachings, the egg successfully hatched, and a healthy
-      flying dragon was born from inside. In order to ride the flying
-      dragon, he tries using the dragon flute from among the important
-      things.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. Under Wandora's instruction, the egg successfully
+      hatched, and a healthy flying dragon was born from inside. In order to
+      ride the flying dragon, let's try using the Dragon Flute from the
+      "Key Items" menu.
     es: ""
     fr: ""
     it: ""
@@ -733298,13 +733430,11 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was looking for a way to tame a flying dragon at the request of
-      the Sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak.
-      The wyvern that he hatched from the egg became attached to him, so
-      Wandora taught him how to control the wyvern. Let's go back to report
-      this to Sage Lushenda.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. The flying dragon that we hatched from the egg
+      became attached to us, so Wandora taught us how to control the flying
+      dragon. Let's report back to Sage Lushenda.
     es: ""
     fr: ""
     it: ""
@@ -733333,13 +733463,11 @@ STT_QuestListDetail:
     $comments: 🔴
     de: ""
     en: |-
-      When I was searching for a way to tame a flying dragon at the request
-      of the sage Lushenda,
-      I received a flying dragon egg from the white dragon I met at Wyrd
-      Peak.
-      The wyvern that he hatched from the egg became attached to him, so
-      Wandora taught him how to control the wyvern. I reported it to the
-      Sage Lushenda and received a reward.
+      While searching for a way to tame a flying dragon at the request of
+      Sage Lushenda, we received a flying dragon egg from the white dragon
+      we met at Wyvern Peak. The flying dragon that we hatched from the egg
+      became attached to us, so Wandora taught us how to control the flying
+      dragon. We reported it to Sage Lushenda, and received a reward.
     es: ""
     fr: ""
     it: ""
@@ -733392,7 +733520,7 @@ STT_QuestListDetail:
     en: |-
       In a cabin on Surea Coast, outside Nalbia, an old man living there,
       Isshou, told me, "If ya're truly <kyodai>'s relative, then pay me for the trouble!!".
-      <%sEV_QUE_NAME0> in Jyra Jungle drop Rainbow Augites, it seems that
+      <%sEV_QUE_NAME0>s in Jyra Jungle drop Rainbow Augites, it seems that
       if we get him one, the debt will be forgiven.
     es: ""
     fr: ""
@@ -739347,44 +739475,44 @@ STT_QuestListName:
     zh-Hant: 大神官和團長
   SYSTEXT_QUESTLIST_NAME_KQ_131_1:
     $comments: |-
-      🟡
-      (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 { Useful }
-    de: ""
-    en: Tazzy's Maid
-    es: ""
-    fr: ""
-    it: ""
+      🟢
+      (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
+    de: Tazzys Assistent
+    en: Tazzy's Assistant
+    es: Asistente de Tazzy
+    fr: Assistant de Tazzy
+    it: Assistente di Tazzy
     ja: タッツィのお手伝い
     ko: 탓치를 돕자
-    pt-BR: ""
+    pt-BR: Assistente do Tazzy
     zh-Hans: 帮助达兹伊
     zh-Hant: 幫助達茲伊
   SYSTEXT_QUESTLIST_NAME_MQ_010_1:
     $comments: |-
-      🟡
-      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 { Main Story }
-    de: ""
-    en: Showdown Of Fate
-    es: ""
-    fr: ""
-    it: ""
+      🟢
+      (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
+    de: Die Konfrontation mit dem Schicksal
+    en: The Confrontation with Destiny
+    es: La Confrontación con el Destino
+    fr: La Confrontation avec le Destin
+    it: Il Confronto col Destino
     ja: 宿命の対決
     ko: 숙명의 대결
-    pt-BR: ""
+    pt-BR: O Confronto com o Destino
     zh-Hans: 宿命之对决
     zh-Hant: 宿命對決
   SYSTEXT_QUESTLIST_NAME_FQ_105_1:
     $comments: |-
-      🟡
+      🟢
       (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
-    de: ""
-    en: Gift For A Little Brother
-    es: ""
-    fr: ""
-    it: ""
+    de: Ein Präsent für einen Brüderlein
+    en: A Gift for a Little Brother
+    es: Un Regalo para un Hermanito
+    fr: Un Présent pour un Frérot
+    it: Un Presente per un Fratellino
     ja: 弟への贈り物
     ko: 동생을 위한 선물
-    pt-BR: ""
+    pt-BR: Um Presente para um Irmãozinho
     zh-Hans: 送给弟弟的礼物
     zh-Hant: 送給弟弟的禮物
   SYSTEXT_QUESTLIST_NAME_MQ_015_1:
@@ -739412,7 +739540,9 @@ STT_QuestListName:
     zh-Hans: 死斗！深山的秘密温泉
     zh-Hant: 死鬥！深山的祕密溫泉
   SYSTEXT_QUESTLIST_NAME_MQ_019_1:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
     de: Versammeln! Die Krone der Weisheit
     en: Assemble! The Crown of Wisdom
     es: ¡Ensamblemos! La Corona de la Sabiduría
@@ -739424,7 +739554,9 @@ STT_QuestListName:
     zh-Hans: 集结！睿智之冠
     zh-Hant: 集結！睿智之冠
   SYSTEXT_QUESTLIST_NAME_MQ_020_1:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
     de: Richtig oder Falsch
     en: True or False
     es: Verdadero o Falso
@@ -739436,27 +739568,31 @@ STT_QuestListName:
     zh-Hans: 真伪
     zh-Hant: 真偽
   SYSTEXT_QUESTLIST_NAME_MQ_021_1:
-    $comments: 🟡
-    de: ""
+    $comments: |-
+      🟢
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+    de: Schutzmaßnahme
     en: Safeguard
-    es: ""
-    fr: ""
-    it: ""
+    es: Salvaguardia
+    fr: Sauvegarde
+    it: Salvaguardia
     ja: 守護
     ko: 수호
-    pt-BR: ""
+    pt-BR: Salvaguarda
     zh-Hans: 守护
     zh-Hant: 守護
   SYSTEXT_QUESTLIST_NAME_MQ_022_1:
-    $comments: 🟡
-    de: ""
+    $comments: |-
+      🟢
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+    de: Kampfgeist
     en: Fighting Spirit
     es: Espíritu Combativo
-    fr: ""
-    it: ""
+    fr: Esprit Combattant
+    it: Spirito Combattivo
     ja: 闘志
     ko: 투지
-    pt-BR: ""
+    pt-BR: Espírito Combativo
     zh-Hans: 斗志
     zh-Hant: 鬥志
   SYSTEXT_QUESTLIST_NAME_MQ_017_1:
@@ -740363,7 +740499,7 @@ STT_QuestListSeries:
     zh-Hant: 艾拉哈奇羅的黎明
   SYSTEXT_QUESTLIST_SERIES_MQ_012:
     $comments: |-
-      🔴
+      🟡
       (266) SYSTEXT_QUESTLIST_NAME_MQ_012_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       (267) SYSTEXT_QUESTLIST_NAME_MQ_012_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
@@ -742149,7 +742285,11 @@ STT_Quest_AfterBattle:
     zh-Hans: ""
     zh-Hant: ""
   AFTER_BATTLE_FQ_105_1_A1:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
+      unused?
     de: ""
     en: ""
     es: ""
@@ -742161,7 +742301,11 @@ STT_Quest_AfterBattle:
     zh-Hans: ""
     zh-Hant: ""
   AFTER_BATTLE_FQ_105_1_B1:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
+      unused?
     de: ""
     en: ""
     es: ""
@@ -747478,7 +747622,7 @@ STT_Quest_AfterBattle:
     zh-Hant: ""
   AFTER_BATTLE_MQ_012_3_A1:
     $comments: |-
-      🔴
+      🟢
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_?????, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
       unused?
@@ -747601,7 +747745,11 @@ STT_Quest_AfterBattle:
     zh-Hans: ""
     zh-Hant: ""
   AFTER_BATTLE_MQ_019_1_A1:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_09200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
+      unused?
     de: ""
     en: ""
     es: ""
@@ -752771,15 +752919,17 @@ STT_Quest_ItemGet:
       魔力煉魂（重要物品）！<se_nots System Item>
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Comp_FQ_105_1_10:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_13700, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
     de: ""
     en: |-
-      <%sEV_QUE_NAME0> dropped
-      soft clay.
-      I finished collecting <%nEV_QUE_T_NUM0> soft clay!
-      <auto_br=5000>
-      {pc} obtained soft clay (Key Item)! <se_nots System Item>
-      <auto_bw=5000><close>
+      The <%sEV_QUE_NAME0> dropped the Soft Clay.
+      Finished collecting all <%nEV_QUE_T_NUM0> clumps of Soft Clay!
+      <br>
+      {pc} obtained the <color_yellow>Soft Clay<color_white> (Key Item)! <se_nots System Item>
+      <bw><close>
     es: ""
     fr: ""
     it: ""
@@ -755736,7 +755886,7 @@ STT_Quest_ItemGet:
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Comp_MQ_012_3_30:
     $comments: |-
-      🔴
+      🟡
       (268) SYSTEXT_QUESTLIST_NAME_MQ_012_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_012 ] { Main Story }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_012, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_012_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_15203, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_ODORIKONOISYOU]`
     de: ""
@@ -755993,14 +756143,19 @@ STT_Quest_ItemGet:
       獲得了古龍之骨（重要物品）！<se_nots System Item>
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Comp_MQ_019_1_20:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_020, STT_BattleMonsterName.ID_MONSTER_NAME_09200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
     de: ""
     en: |-
       The <%sEV_QUE_NAME0> dropped the Magic Mirror Lens.
       <br>
       {pc} obtained the <color_yellow>Magic Mirror Lens<color_white>
-      (Key Item)! Let's deliver it to Gran Zedora Castle's
-      secret meeting room.<se_nots System Item>
+      (Key Item)!
+      <br>
+      Let's deliver it to Gran Zedora Castle's Secret
+      Meeting Room.<se_nots System Item>
       <bw><close>
     es: ""
     fr: ""
@@ -756627,16 +756782,22 @@ STT_Quest_ItemGet:
       還差{SucceedNum_remain}個
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Mid_FQ_105_1_10:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_010, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
     de: ""
     en: |-
-      I got {SucceedNum_Now} pieces of soft clay!
-      {SucceedNum_remain} pieces remaining
-      <auto_bw=5000><close>
+      Obtained {SucceedNum_Now} clumps of Soft Clay!
+      {SucceedNum_remain} clump(s) remaining
+      <bw><close>
     es: ""
     fr: ""
     it: ""
-    ja: "やわらかねんどを {SucceedNum_Now}個 手に入れた！ \n残り {SucceedNum_remain}個\n<auto_bw=5000><close>"
+    ja: |-
+      やわらかねんどを {SucceedNum_Now}個 手に入れた！
+      残り {SucceedNum_remain}個
+      <auto_bw=5000><close>
     ko: |-
       부드러운 점토 {SucceedNum_Now}개를 손에 넣었다!
       앞으로 {SucceedNum_remain}개
@@ -758223,7 +758384,7 @@ STT_Quest_PerticularReward:
   TEXT_QUESTPARTICULARREWARD_KQ_111_4: *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_111_1_200
   TEXT_QUESTPARTICULARREWARD_KQ_131_1:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_200]`
     de: ""
@@ -851833,38 +851994,8 @@ STT_System_Book_Monster:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_02435_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      泥をこねて作られた人形が
-      魔力を得て動きだしたもの。
-      ふしぎなおどりを踊って
-      敵のＭＰを下げるのが好き。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_02435_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      身体を作っている泥には
-      保湿成分が ふくまれており
-      おハダのカサカサを気にする
-      魔物に引っぱりダコらしい。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  SYSTXT_BOOK_MONSTER_02435_01: *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_13609
+  SYSTXT_BOOK_MONSTER_02435_02: *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_13609
   SYSTXT_BOOK_MONSTER_02440_01:
     $comments: 🔴
     de: ""
@@ -853889,38 +854020,8 @@ STT_System_Book_Monster:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_02920_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      獲物を求め 永遠に動き続ける
-      残虐な殺りくマシン。
-      破壊に特化した設計によって
-      すばやく２回 攻撃する。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_02920_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      からくり仕掛けの体内に
-      永久機関を内蔵しているが
-      目玉の赤ランプは交換式。
-      寿命が近いと光が弱くなる。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  SYSTXT_BOOK_MONSTER_02920_01: *STT_Monster_Tips1_ver1.SYSTXT_MONSTER_TIPS1_MONSTER_NO_09200
+  SYSTXT_BOOK_MONSTER_02920_02: *STT_Monster_Tips2_ver1.SYSTXT_MONSTER_TIPS2_MONSTER_NO_09200
   SYSTXT_BOOK_MONSTER_02930_01:
     $comments: 🔴
     de: ""
@@ -868015,38 +868116,8 @@ STT_System_Book_Monster:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_05430_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      魔元帥ゼルドラド配下の
-      四魔将の一角を担う獣人。
-      すばやい動きで近づき
-      するどいツメで斬り刻む。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_05430_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      じつは 悪鬼ゾンガロンの
-      いとこの孫に当たるが
-      ゾンガロンもガルレイ自身も
-      そんなつながりは知らない。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  SYSTXT_BOOK_MONSTER_05430_01: *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0460
+  SYSTXT_BOOK_MONSTER_05430_02: *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0460
   SYSTXT_BOOK_MONSTER_05440_01:
     $comments: 🔴
     de: ""
@@ -876491,38 +876562,8 @@ STT_System_Book_Monster:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06660_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      世界中の芸人たちから先生と
-      あがめられるお笑い界の巨匠。
-      特にぱふぱふ芸には並みならぬ
-      こだわりを持っている。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06660_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      必殺芸「いやんマダンテ！」は
-      かつてプクランド流行語大賞で
-      見事グランプリに輝いた
-      先生往年の持ちネタである。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  SYSTXT_BOOK_MONSTER_06660_01: *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_01407
+  SYSTXT_BOOK_MONSTER_06660_02: *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_01407
   SYSTXT_BOOK_MONSTER_06661_01:
     $comments: 🔴
     de: ""
@@ -927775,7 +927816,12 @@ STT_System_Location:
     zh-Hans: 西塔·仓库
     zh-Hant: 西塔-倉庫
   SYSTXT_LOCATION_REN2_R2080_HIMITHU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_005, STT_System_Location.SYSTXT_LOCATION_REN2_R2080_HIMITHU]`
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
     de: ""
     en: Secret Meeting Room
     es: ""
@@ -929867,9 +929913,9 @@ STT_System_Location:
     zh-Hans: 真罗努树林地带·森林前
     zh-Hant: 真羅努樹林地帶‧森林前
   SYSTXT_LOCATION_RURA_R4110_TO_REN4_DARM:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
-    en: True Alltrades Abbey - Entry
+    en: T. Alltrades Abbey - Entry
     es: ""
     fr: ""
     it: ""
@@ -929879,9 +929925,13 @@ STT_System_Location:
     zh-Hans: 真达玛神殿·入口
     zh-Hant: 真達瑪神殿 入口
   SYSTXT_LOCATION_RURA_R4110_TO_REN4_DARM_SKILL:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_200]`
+      see `[STT_System_Location.SYSTXT_LOCATION_RURA_R4110_TO_REN4_DARM_SKILL]`
     de: ""
-    en: True Alltrades Abbey - Courtyard
+    en: T. Alltrades Abbey - Courtyard
     es: ""
     fr: ""
     it: ""
@@ -936400,9 +936450,12 @@ STT_System_Location:
     zh-Hans: 真艾拉哈奇罗王国
     zh-Hant: 真艾拉哈奇羅王國
   SYSTXT_LOCATION_STAGE_Ren_r5101:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_000, STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r5101]`
     de: ""
-    en: True Quaint Area
+    en: T. Land of Pleasant Living
     es: ""
     fr: ""
     it: ""
@@ -951378,7 +951431,7 @@ STT_Tips_Category:
       (27/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_036, STT_Tips_Category.TITLE_ID_TIPS_BATTLE_00031, STT_Tips_Content.Content_ID_TIPS_BATTLE_00031]`
     de: ""
-    en: "Secret Art: Hero's Light"
+    en: "Secret Crushing Evil Technique: Hero's Light"
     es: ""
     fr: ""
     it: ""
@@ -951388,9 +951441,12 @@ STT_Tips_Category:
     zh-Hans: 破邪秘技“勇者之光”
     zh-Hant: 破邪祕技「勇者之光」
   TITLE_ID_TIPS_BATTLE_00032:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010see `[STT_NpcInfo.NAME_NPC_02034]`
     de: ""
-    en: 'Secret Art: Hero''s Eye'
+    en: "Secret Crushing Evil Technique: Hero's Eye"
     es: ""
     fr: ""
     it: ""
@@ -951400,9 +951456,12 @@ STT_Tips_Category:
     zh-Hans: 破邪秘技“勇者之眼”
     zh-Hant: 破邪祕技「勇者之眼」
   TITLE_ID_TIPS_BATTLE_00033:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_200]`
     de: ""
-    en: 'Secret Art: Hero''s Shield'
+    en: "Secret Crushing Evil Technique: Hero's Shield"
     es: ""
     fr: ""
     it: ""
@@ -951412,9 +951471,12 @@ STT_Tips_Category:
     zh-Hans: 破邪秘技“勇者之盾”
     zh-Hant: 破邪祕技「勇者之盾」
   TITLE_ID_TIPS_BATTLE_00034:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020]`
     de: ""
-    en: 'Secret Art: Hero''s Heart'
+    en: "Secret Crushing Evil Technique: Hero's Heart"
     es: ""
     fr: ""
     it: ""
@@ -953124,12 +953186,18 @@ STT_Tips_Content:
       提高安露西亞的鬥志。
       累積鬥志，使情勢利於我方推進戰鬥吧。
   Content_ID_TIPS_BATTLE_00032:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (273) SYSTEXT_QUESTLIST_NAME_MQ_020_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_020_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_020_1_010see `[STT_NpcInfo.NAME_NPC_02034]`
     de: ""
     en: |-
-      A killer moves that only the hero princess Anlucia can use.
-      It can discern illusions and also lower the opponent's
-      elemental resistance. It can eliminate enemy clones.
+      A killer move that only Hero Princess Anlucia can use.
+
+      It can discern illusions, and also lower an opponent's
+      elemental resistance.
+      
+      It can eliminate enemy clones.
       If you lose sight of the enemy's main body, try using it.
     es: ""
     fr: ""
@@ -953168,13 +953236,19 @@ STT_Tips_Content:
       此外，還能消除敵人的分身。
       迷失敵人本體時就試著使用看看吧。
   Content_ID_TIPS_BATTLE_00033:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (274) SYSTEXT_QUESTLIST_NAME_MQ_021_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_021_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_021_1_200]`
     de: ""
     en: |-
-      A killer moves that only the hero princess Anlucia can use.
-      It grants all allies a brief period of
-      protection from any attack once.
-      When you sense that the opponent is about to use a powerful technique, don't hesitate to use it.
+      A killer move that only Hero Princess Anlucia can use.
+
+      It grants all allies a brief period of protection from
+      any attack, and bestow single-use buffs.
+
+      When you sense that the opponent is about to use a
+      powerful technique, don't hesitate to use it.
     es: ""
     fr: ""
     it: ""
@@ -953212,16 +953286,20 @@ STT_Tips_Content:
       若感覺對手即將釋放強大的技能
       就果斷地使用它吧。
   Content_ID_TIPS_BATTLE_00034:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (275) SYSTEXT_QUESTLIST_NAME_MQ_022_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_022_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_022_1_020]`
     de: ""
     en: |-
-      A killer moves that only the hero princess Anlucia can use.
-      It grants courage to all allies and
-      repels negative effects.
-      It can help weak allies who cannot withstand damage
-      to stand strong with this technique.
-      Since it also affects allies in reserve,
-      let's strategically utilize substitutions in battle.
+      A killer move that only Hero Princess Anlucia can use.
+      
+      It grants courage to all allies and repels negative effects.
+      It can help weak allies who cannot withstand damage to
+      stand strong with this technique.
+
+      Since it also affects allies in reserve, let's utilize
+      strategic substitutions in battle.
     es: ""
     fr: ""
     it: ""
@@ -967002,18 +967080,26 @@ STT_UIDouguSys:
       十分蓬鬆、毛絨絨……
       難以言喻的舒服手感！
   ID_TEXT_DAIJINAMONO_MAKOURENZU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MAKOURENZU]`
     de: ""
     en: |-
-      {Character_Head} tried looking through the Magic
-      Mirror Lens at the nearby scenery.
+      {Character_Head} tried looking through the
+      Magic Mirror Lens at the nearby scenery.
       <br>
       Distant objects appear greatly distorted.
       {Character_Head} got a little dizzy.
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　魔光レンズを通して\n辺りの風景を　ながめてみた。\n<br>\n遠くのものが　大きく　ゆがんで見える。\n{Character_Head}は　ちょっと　クラッとした。"
+    ja: |-
+      {Character_Head}は　魔光レンズを通して
+      辺りの風景を　ながめてみた。
+      <br>
+      遠くのものが　大きく　ゆがんで見える。
+      {Character_Head}は　ちょっと　クラッとした。
     ko: |-
       {Character_Head}|hpp(은,는) 마광 렌즈 너머로
       주위의 풍경을 바라보았다.
@@ -967753,17 +967839,24 @@ STT_UIDouguSys:
       <br>
       不知為何心情變得很愉快！
   ID_TEXT_DAIJINAMONO_MISHUANOFUKU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MISHUANOFUKU]`
     de: ""
     en: |-
-      {Character_Head} took a
-      look at Mishua's clothing set.
+      {Character_Head} tried closely examining
+      Mishua's Outfit Set.
       <br>
-      She seems like a good match for Anlucia.
+      It looks like a good fit for Anlucia.
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　ミシュアの服セットを\nじっくり　ながめてみた。\n<br>\nアンルシアに　よく似合いそうだ。"
+    ja: |-
+      {Character_Head}は　ミシュアの服セットを
+      じっくり　ながめてみた。
+      <br>
+      アンルシアに　よく似合いそうだ。
     ko: |-
       {Character_Head}|hpp(은,는) 미슈아의 옷 세트를
       가만히 바라보았다.
@@ -971462,7 +971555,7 @@ STT_UIDouguSys:
       {Character_Head}輕輕闔上了筆記本。
   ID_TEXT_DAIJINAMONO_SINENNARUPAHUPAHU:
     $comments: |-
-      🔴
+      🟡
       (269) SYSTEXT_QUESTLIST_NAME_KQ_131_1 [ SYSTEXT_QUESTLIST_SERIES_KQ_111 ] { Useful }
       see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_KQ_111, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_KQ_131_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SINENNARUPAHUPAHU]`
     de: ""
@@ -975131,18 +975224,26 @@ STT_UIDouguSys:
       <br>
       感覺腦袋一陣暈眩……
   ID_TEXT_DAIJINAMONO_YAWARAKANENDO:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (271) SYSTEXT_QUESTLIST_NAME_FQ_105_1 { Sub Story }
+      see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_FQ_105_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_FQ_105_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_YAWARAKANENDO]`
     de: ""
     en: |-
-      {Character_Head} stuck
-      his hand inside the soft clay.
+      {Character_Head} stuck their hand inside of the
+      Soft Clay.
       <br>
-      It's so exquisitely soft that
-      she'll probably become addicted to it...
+      It's so superbly soft that one could probably become
+      addicted to it......
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　やわらかねんどの中に\n手を　つっこんでみた。\n<br>\nなんとも　絶妙のやわらかさで\nやみつきに　なりそうだ……。"
+    ja: |-
+      {Character_Head}は　やわらかねんどの中に
+      手を　つっこんでみた。
+      <br>
+      なんとも　絶妙のやわらかさで
+      やみつきに　なりそうだ……。
     ko: |-
       {Character_Head}|hpp(은,는) 부드러운 점토 속에
       손을 찔러 넣어 보았다.
