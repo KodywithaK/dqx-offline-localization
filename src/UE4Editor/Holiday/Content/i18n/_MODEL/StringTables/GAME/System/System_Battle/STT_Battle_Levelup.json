@@ -1,0 +1,27 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_Battle_Levelup",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Battle/STT_Battle_Levelup",
+    "StringTable": {
+      "TableNamespace": "STT_Battle_Levelup",
+      "KeysToEntries": {
+        "SYSTXT_BATTLE_LEVELUP_00010": "SYSTXT_BATTLE_LEVELUP_00010",
+        "SYSTXT_BATTLE_LEVELUP_00020": "SYSTXT_BATTLE_LEVELUP_00020",
+        "SYSTXT_BATTLE_LEVELUP_00030": "SYSTXT_BATTLE_LEVELUP_00030",
+        "SYSTXT_BATTLE_LEVELUP_00040": "SYSTXT_BATTLE_LEVELUP_00040",
+        "SYSTXT_BATTLE_LEVELUP_00050": "SYSTXT_BATTLE_LEVELUP_00050",
+        "SYSTXT_BATTLE_LEVELUP_00060": "SYSTXT_BATTLE_LEVELUP_00060",
+        "SYSTXT_BATTLE_LEVELUP_00070": "SYSTXT_BATTLE_LEVELUP_00070",
+        "SYSTXT_BATTLE_LEVELUP_00080": "SYSTXT_BATTLE_LEVELUP_00080",
+        "SYSTXT_BATTLE_LEVELUP_00090": "SYSTXT_BATTLE_LEVELUP_00090",
+        "SYSTXT_BATTLE_LEVELUP_00100": "SYSTXT_BATTLE_LEVELUP_00100",
+        "SYSTXT_BATTLE_LEVELUP_00110": "SYSTXT_BATTLE_LEVELUP_00110",
+        "SYSTXT_BATTLE_LEVELUP_00120": "SYSTXT_BATTLE_LEVELUP_00120"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

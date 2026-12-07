@@ -1,0 +1,19 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_MonsterTarotDeck",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/Battle/STT_MonsterTarotDeck",
+    "StringTable": {
+      "TableNamespace": "STT_MonsterTarotDeck",
+      "KeysToEntries": {
+        "NAME_MONSTER_TAROT_DECK_001": "NAME_MONSTER_TAROT_DECK_001",
+        "NAME_MONSTER_TAROT_DECK_002": "NAME_MONSTER_TAROT_DECK_002",
+        "RUBY_MONSTER_TAROT_DECK_001": "RUBY_MONSTER_TAROT_DECK_001",
+        "RUBY_MONSTER_TAROT_DECK_002": "RUBY_MONSTER_TAROT_DECK_002"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

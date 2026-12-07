@@ -1,0 +1,25 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_FullCureSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_UI/STT_FullCureSys",
+    "StringTable": {
+      "TableNamespace": "STT_FullCureSys",
+      "KeysToEntries": {
+        "SYSTXT_UI_SAKUSEN_00010": "SYSTXT_UI_SAKUSEN_00010",
+        "SYSTXT_UI_SAKUSEN_00020": "SYSTXT_UI_SAKUSEN_00020",
+        "SYSTXT_UI_SAKUSEN_00030": "SYSTXT_UI_SAKUSEN_00030",
+        "SYSTXT_UI_SAKUSEN_10010": "SYSTXT_UI_SAKUSEN_10010",
+        "SYSTXT_UI_SAKUSEN_10020": "SYSTXT_UI_SAKUSEN_10020",
+        "SYSTXT_UI_SAKUSEN_10030": "SYSTXT_UI_SAKUSEN_10030",
+        "SYSTXT_UI_SAKUSEN_10040": "SYSTXT_UI_SAKUSEN_10040",
+        "SYSTXT_UI_SAKUSEN_10050": "SYSTXT_UI_SAKUSEN_10050",
+        "SYSTXT_UI_SAKUSEN_10060": "SYSTXT_UI_SAKUSEN_10060",
+        "SYSTXT_UI_SAKUSEN_10070": "SYSTXT_UI_SAKUSEN_10070"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_WarpBraveStoneSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Warp/STT_WarpBraveStoneSys",
+    "StringTable": {
+      "TableNamespace": "STT_WarpBraveStoneSys",
+      "KeysToEntries": {
+        "SYSTXT_BRAVESTONE_00010": "SYSTXT_BRAVESTONE_00010",
+        "SYSTXT_BRAVESTONE_00020": "SYSTXT_BRAVESTONE_00020"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

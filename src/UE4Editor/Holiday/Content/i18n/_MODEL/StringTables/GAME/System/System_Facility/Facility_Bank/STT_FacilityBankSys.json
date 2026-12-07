@@ -1,0 +1,18 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_FacilityBankSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Facility/Facility_Bank/STT_FacilityBankSys",
+    "StringTable": {
+      "TableNamespace": "STT_FacilityBankSys",
+      "KeysToEntries": {
+        "SYSTXT_FACILITY_BANK_00010": "SYSTXT_FACILITY_BANK_00010",
+        "SYSTXT_FACILITY_BANK_00020": "SYSTXT_FACILITY_BANK_00020",
+        "SYSTXT_FACILITY_BANK_00030": "SYSTXT_FACILITY_BANK_00030"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

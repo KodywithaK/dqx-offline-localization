@@ -1,0 +1,216 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_Battle_Option",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_UI/STT_Battle_Option",
+    "StringTable": {
+      "TableNamespace": "STT_Battle_Option",
+      "KeysToEntries": {
+        "SYSTXT_BATTLE_OPTION_00010": "SYSTXT_BATTLE_OPTION_00010",
+        "SYSTXT_BATTLE_OPTION_00020": "SYSTXT_BATTLE_OPTION_00020",
+        "SYSTXT_BATTLE_OPTION_01010": "SYSTXT_BATTLE_OPTION_01010",
+        "SYSTXT_BATTLE_OPTION_01020": "SYSTXT_BATTLE_OPTION_01020",
+        "SYSTXT_BATTLE_OPTION_10010": "SYSTXT_BATTLE_OPTION_10010",
+        "SYSTXT_BATTLE_OPTION_10020": "SYSTXT_BATTLE_OPTION_10020",
+        "SYSTXT_BATTLE_OPTION_10030": "SYSTXT_BATTLE_OPTION_10030",
+        "SYSTXT_BATTLE_OPTION_10040": "SYSTXT_BATTLE_OPTION_10040",
+        "SYSTXT_BATTLE_OPTION_10050": "SYSTXT_BATTLE_OPTION_10050",
+        "SYSTXT_BATTLE_OPTION_10060": "SYSTXT_BATTLE_OPTION_10060",
+        "SYSTXT_BATTLE_OPTION_10100": "SYSTXT_BATTLE_OPTION_10100",
+        "SYSTXT_BATTLE_OPTION_10110": "SYSTXT_BATTLE_OPTION_10110",
+        "SYSTXT_BATTLE_OPTION_19010": "SYSTXT_BATTLE_OPTION_19010",
+        "SYSTXT_BATTLE_OPTION_19020": "SYSTXT_BATTLE_OPTION_19020",
+        "SYSTXT_BATTLE_OPTION_20010": "SYSTXT_BATTLE_OPTION_20010",
+        "SYSTXT_BATTLE_OPTION_21000": "SYSTXT_BATTLE_OPTION_21000",
+        "SYSTXT_BATTLE_OPTION_22000": "SYSTXT_BATTLE_OPTION_22000",
+        "SYSTXT_BATTLE_OPTION_22010": "SYSTXT_BATTLE_OPTION_22010",
+        "SYSTXT_BATTLE_OPTION_22020": "SYSTXT_BATTLE_OPTION_22020",
+        "SYSTXT_BATTLE_OPTION_22030": "SYSTXT_BATTLE_OPTION_22030",
+        "SYSTXT_BATTLE_OPTION_22040": "SYSTXT_BATTLE_OPTION_22040",
+        "SYSTXT_BATTLE_OPTION_23000": "SYSTXT_BATTLE_OPTION_23000",
+        "SYSTXT_BATTLE_OPTION_23010": "SYSTXT_BATTLE_OPTION_23010",
+        "SYSTXT_BATTLE_OPTION_24000": "SYSTXT_BATTLE_OPTION_24000",
+        "SYSTXT_BATTLE_OPTION_25000": "SYSTXT_BATTLE_OPTION_25000",
+        "SYSTXT_BATTLE_OPTION_25010": "SYSTXT_BATTLE_OPTION_25010",
+        "SYSTXT_BATTLE_OPTION_19030": "SYSTXT_BATTLE_OPTION_19030",
+        "SYSTXT_BATTLE_OPTION_19040": "SYSTXT_BATTLE_OPTION_19040",
+        "SYSTXT_BATTLE_OPTION_23020": "SYSTXT_BATTLE_OPTION_23020",
+        "SYSTXT_BATTLE_OPTION_23030": "SYSTXT_BATTLE_OPTION_23030",
+        "SYSTXT_BATTLE_OPTION_23040": "SYSTXT_BATTLE_OPTION_23040",
+        "SYSTXT_BATTLE_OPTION_23050": "SYSTXT_BATTLE_OPTION_23050",
+        "SYSTXT_BATTLE_OPTION_23060": "SYSTXT_BATTLE_OPTION_23060",
+        "SYSTXT_BATTLE_OPTION_23070": "SYSTXT_BATTLE_OPTION_23070",
+        "SYSTXT_BATTLE_OPTION_23080": "SYSTXT_BATTLE_OPTION_23080",
+        "SYSTXT_BATTLE_OPTION_23090": "SYSTXT_BATTLE_OPTION_23090",
+        "SYSTXT_BATTLE_OPTION_23100": "SYSTXT_BATTLE_OPTION_23100",
+        "SYSTXT_BATTLE_OPTION_23110": "SYSTXT_BATTLE_OPTION_23110",
+        "SYSTXT_BATTLE_OPTION_23120": "SYSTXT_BATTLE_OPTION_23120",
+        "SYSTXT_BATTLE_OPTION_23130": "SYSTXT_BATTLE_OPTION_23130",
+        "SYSTXT_BATTLE_OPTION_23140": "SYSTXT_BATTLE_OPTION_23140",
+        "SYSTXT_BATTLE_OPTION_23150": "SYSTXT_BATTLE_OPTION_23150",
+        "SYSTXT_BATTLE_OPTION_23160": "SYSTXT_BATTLE_OPTION_23160",
+        "SYSTXT_BATTLE_OPTION_23170": "SYSTXT_BATTLE_OPTION_23170",
+        "SYSTXT_BATTLE_OPTION_23180": "SYSTXT_BATTLE_OPTION_23180",
+        "SYSTXT_BATTLE_OPTION_23190": "SYSTXT_BATTLE_OPTION_23190",
+        "SYSTXT_BATTLE_OPTION_23200": "SYSTXT_BATTLE_OPTION_23200",
+        "SYSTXT_BATTLE_OPTION_10070": "SYSTXT_BATTLE_OPTION_10070",
+        "SYSTXT_BATTLE_OPTION_01030": "SYSTXT_BATTLE_OPTION_01030",
+        "SYSTXT_BATTLE_OPTION_10080": "SYSTXT_BATTLE_OPTION_10080"
+      },
+      "KeysToMetaData": {
+        "SYSTXT_BATTLE_OPTION_00010": {
+          "No": "1"
+        },
+        "SYSTXT_BATTLE_OPTION_00020": {
+          "No": "2"
+        },
+        "SYSTXT_BATTLE_OPTION_01010": {
+          "No": "3"
+        },
+        "SYSTXT_BATTLE_OPTION_01020": {
+          "No": "4"
+        },
+        "SYSTXT_BATTLE_OPTION_10010": {
+          "No": "5"
+        },
+        "SYSTXT_BATTLE_OPTION_10020": {
+          "No": "6"
+        },
+        "SYSTXT_BATTLE_OPTION_10030": {
+          "No": "7"
+        },
+        "SYSTXT_BATTLE_OPTION_10040": {
+          "No": "8"
+        },
+        "SYSTXT_BATTLE_OPTION_10050": {
+          "No": "9"
+        },
+        "SYSTXT_BATTLE_OPTION_10060": {
+          "No": "10"
+        },
+        "SYSTXT_BATTLE_OPTION_10100": {
+          "No": "11"
+        },
+        "SYSTXT_BATTLE_OPTION_10110": {
+          "No": "12"
+        },
+        "SYSTXT_BATTLE_OPTION_19010": {
+          "No": "13"
+        },
+        "SYSTXT_BATTLE_OPTION_19020": {
+          "No": "14"
+        },
+        "SYSTXT_BATTLE_OPTION_20010": {
+          "No": "15"
+        },
+        "SYSTXT_BATTLE_OPTION_21000": {
+          "No": "16"
+        },
+        "SYSTXT_BATTLE_OPTION_22000": {
+          "No": "17"
+        },
+        "SYSTXT_BATTLE_OPTION_22010": {
+          "No": "18"
+        },
+        "SYSTXT_BATTLE_OPTION_22020": {
+          "No": "19"
+        },
+        "SYSTXT_BATTLE_OPTION_22030": {
+          "No": "20"
+        },
+        "SYSTXT_BATTLE_OPTION_22040": {
+          "No": "21"
+        },
+        "SYSTXT_BATTLE_OPTION_23000": {
+          "No": "22"
+        },
+        "SYSTXT_BATTLE_OPTION_23010": {
+          "No": "23"
+        },
+        "SYSTXT_BATTLE_OPTION_24000": {
+          "No": "24"
+        },
+        "SYSTXT_BATTLE_OPTION_25000": {
+          "No": "25"
+        },
+        "SYSTXT_BATTLE_OPTION_25010": {
+          "No": "26"
+        },
+        "SYSTXT_BATTLE_OPTION_19030": {
+          "No": "27"
+        },
+        "SYSTXT_BATTLE_OPTION_19040": {
+          "No": "28"
+        },
+        "SYSTXT_BATTLE_OPTION_23020": {
+          "No": "29"
+        },
+        "SYSTXT_BATTLE_OPTION_23030": {
+          "No": "30"
+        },
+        "SYSTXT_BATTLE_OPTION_23040": {
+          "No": "31"
+        },
+        "SYSTXT_BATTLE_OPTION_23050": {
+          "No": "32"
+        },
+        "SYSTXT_BATTLE_OPTION_23060": {
+          "No": "33"
+        },
+        "SYSTXT_BATTLE_OPTION_23070": {
+          "No": "34"
+        },
+        "SYSTXT_BATTLE_OPTION_23080": {
+          "No": "35"
+        },
+        "SYSTXT_BATTLE_OPTION_23090": {
+          "No": "36"
+        },
+        "SYSTXT_BATTLE_OPTION_23100": {
+          "No": "37"
+        },
+        "SYSTXT_BATTLE_OPTION_23110": {
+          "No": "38"
+        },
+        "SYSTXT_BATTLE_OPTION_23120": {
+          "No": "39"
+        },
+        "SYSTXT_BATTLE_OPTION_23130": {
+          "No": "40"
+        },
+        "SYSTXT_BATTLE_OPTION_23140": {
+          "No": "41"
+        },
+        "SYSTXT_BATTLE_OPTION_23150": {
+          "No": "42"
+        },
+        "SYSTXT_BATTLE_OPTION_23160": {
+          "No": "43"
+        },
+        "SYSTXT_BATTLE_OPTION_23170": {
+          "No": "44"
+        },
+        "SYSTXT_BATTLE_OPTION_23180": {
+          "No": "45"
+        },
+        "SYSTXT_BATTLE_OPTION_23190": {
+          "No": "46"
+        },
+        "SYSTXT_BATTLE_OPTION_23200": {
+          "No": "47"
+        },
+        "SYSTXT_BATTLE_OPTION_10070": {
+          "No": "48"
+        },
+        "SYSTXT_BATTLE_OPTION_01030": {
+          "No": "49"
+        },
+        "SYSTXT_BATTLE_OPTION_10080": {
+          "No": "50"
+        }
+      }
+    }
+  }
+]

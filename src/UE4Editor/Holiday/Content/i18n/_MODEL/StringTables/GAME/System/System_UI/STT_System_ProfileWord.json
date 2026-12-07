@@ -1,0 +1,56 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_System_ProfileWord",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_UI/STT_System_ProfileWord",
+    "StringTable": {
+      "TableNamespace": "STT_System_ProfileWord",
+      "KeysToEntries": {
+        "SYSTXT_SYSTEM_PROFILEWORD_00010": "SYSTXT_SYSTEM_PROFILEWORD_00010",
+        "SYSTXT_SYSTEM_PROFILEWORD_00020": "SYSTXT_SYSTEM_PROFILEWORD_00020",
+        "SYSTXT_SYSTEM_PROFILEWORD_00030": "SYSTXT_SYSTEM_PROFILEWORD_00030",
+        "SYSTXT_SYSTEM_PROFILEWORD_00040": "SYSTXT_SYSTEM_PROFILEWORD_00040",
+        "SYSTXT_SYSTEM_PROFILEWORD_00050": "SYSTXT_SYSTEM_PROFILEWORD_00050",
+        "SYSTXT_SYSTEM_PROFILEWORD_00060": "SYSTXT_SYSTEM_PROFILEWORD_00060",
+        "SYSTXT_SYSTEM_PROFILEWORD_00070": "SYSTXT_SYSTEM_PROFILEWORD_00070",
+        "SYSTXT_SYSTEM_PROFILEWORD_00080": "SYSTXT_SYSTEM_PROFILEWORD_00080",
+        "SYSTXT_SYSTEM_PROFILEWORD_90010": "SYSTXT_SYSTEM_PROFILEWORD_90010",
+        "SYSTXT_SYSTEM_PROFILEWORD_90020": "SYSTXT_SYSTEM_PROFILEWORD_90020"
+      },
+      "KeysToMetaData": {
+        "SYSTXT_SYSTEM_PROFILEWORD_00010": {
+          "No": "1"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_00020": {
+          "No": "2"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_00030": {
+          "No": "3"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_00040": {
+          "No": "4"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_00050": {
+          "No": "5"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_00060": {
+          "No": "6"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_00070": {
+          "No": "7"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_00080": {
+          "No": "8"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_90010": {
+          "No": "9"
+        },
+        "SYSTXT_SYSTEM_PROFILEWORD_90020": {
+          "No": "10"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_WarpRiremitoSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Warp/STT_WarpRiremitoSys",
+    "StringTable": {
+      "TableNamespace": "STT_WarpRiremitoSys",
+      "KeysToEntries": {
+        "SYSTXT_WARP_RIREMITO_00010": "SYSTXT_WARP_RIREMITO_00010",
+        "SYSTXT_WARP_RIREMITO_00020": "SYSTXT_WARP_RIREMITO_00020",
+        "SYSTXT_WARP_RIREMITO_00030": "SYSTXT_WARP_RIREMITO_00030",
+        "SYSTXT_WARP_RIREMITO_01010": "SYSTXT_WARP_RIREMITO_01010",
+        "SYSTXT_WARP_RIREMITO_01020": "SYSTXT_WARP_RIREMITO_01020",
+        "SYSTXT_WARP_RIREMITO_01030": "SYSTXT_WARP_RIREMITO_01030",
+        "SYSTXT_WARP_RIREMITO_02010": "SYSTXT_WARP_RIREMITO_02010",
+        "SYSTXT_WARP_RIREMITO_02020": "SYSTXT_WARP_RIREMITO_02020",
+        "SYSTXT_WARP_RIREMITO_02030": "SYSTXT_WARP_RIREMITO_02030",
+        "SYSTXT_WARP_RIREMITO_21010": "SYSTXT_WARP_RIREMITO_21010"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

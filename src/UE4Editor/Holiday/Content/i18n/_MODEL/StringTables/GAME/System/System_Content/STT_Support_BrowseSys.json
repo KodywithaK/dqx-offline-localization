@@ -1,0 +1,72 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_Support_BrowseSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Content/STT_Support_BrowseSys",
+    "StringTable": {
+      "TableNamespace": "STT_Support_BrowseSys",
+      "KeysToEntries": {
+        "SYSTXT_SUPPORT_BROWSE_00010": "SYSTXT_SUPPORT_BROWSE_00010",
+        "SYSTXT_SUPPORT_BROWSE_01010": "SYSTXT_SUPPORT_BROWSE_01010",
+        "SYSTXT_SUPPORT_BROWSE_10010": "SYSTXT_SUPPORT_BROWSE_10010",
+        "SYSTXT_SUPPORT_BROWSE_10020": "SYSTXT_SUPPORT_BROWSE_10020",
+        "SYSTXT_SUPPORT_BROWSE_10030": "SYSTXT_SUPPORT_BROWSE_10030",
+        "SYSTXT_SUPPORT_BROWSE_10040": "SYSTXT_SUPPORT_BROWSE_10040",
+        "SYSTXT_SUPPORT_BROWSE_10050": "SYSTXT_SUPPORT_BROWSE_10050",
+        "SYSTXT_SUPPORT_BROWSE_10060": "SYSTXT_SUPPORT_BROWSE_10060",
+        "SYSTXT_SUPPORT_BROWSE_10070": "SYSTXT_SUPPORT_BROWSE_10070",
+        "SYSTXT_SUPPORT_BROWSE_10080": "SYSTXT_SUPPORT_BROWSE_10080",
+        "SYSTXT_SUPPORT_BROWSE_20000": "SYSTXT_SUPPORT_BROWSE_20000",
+        "SYSTXT_SUPPORT_BROWSE_20010": "SYSTXT_SUPPORT_BROWSE_20010",
+        "SYSTXT_SUPPORT_BROWSE_20020": "SYSTXT_SUPPORT_BROWSE_20020",
+        "SYSTXT_SUPPORT_BROWSE_10090": "SYSTXT_SUPPORT_BROWSE_10090"
+      },
+      "KeysToMetaData": {
+        "SYSTXT_SUPPORT_BROWSE_00010": {
+          "No": "1"
+        },
+        "SYSTXT_SUPPORT_BROWSE_01010": {
+          "No": "2"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10010": {
+          "No": "3"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10020": {
+          "No": "4"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10030": {
+          "No": "5"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10040": {
+          "No": "6"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10050": {
+          "No": "7"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10060": {
+          "No": "8"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10070": {
+          "No": "9"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10080": {
+          "No": "10"
+        },
+        "SYSTXT_SUPPORT_BROWSE_20000": {
+          "No": "11"
+        },
+        "SYSTXT_SUPPORT_BROWSE_20010": {
+          "No": "12"
+        },
+        "SYSTXT_SUPPORT_BROWSE_20020": {
+          "No": "13"
+        },
+        "SYSTXT_SUPPORT_BROWSE_10090": {
+          "No": "14"
+        }
+      }
+    }
+  }
+]

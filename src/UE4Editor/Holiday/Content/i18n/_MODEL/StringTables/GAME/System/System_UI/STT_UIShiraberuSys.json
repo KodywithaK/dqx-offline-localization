@@ -1,0 +1,31 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_UIShiraberuSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_UI/STT_UIShiraberuSys",
+    "StringTable": {
+      "TableNamespace": "STT_LD_SerchFieldObject",
+      "KeysToEntries": {
+        "SYSTXT_SHIRABERU_00010": "SYSTXT_SHIRABERU_00010",
+        "SYSTXT_SHIRABERU_00020": "SYSTXT_SHIRABERU_00020",
+        "SYSTXT_SHIRABERU_00030": "SYSTXT_SHIRABERU_00030",
+        "SYSTXT_SHIRABERU_00040": "SYSTXT_SHIRABERU_00040",
+        "SYSTXT_SHIRABERU_00050": "SYSTXT_SHIRABERU_00050",
+        "SYSTXT_SHIRABERU_01010": "SYSTXT_SHIRABERU_01010",
+        "SYSTXT_SHIRABERU_01020": "SYSTXT_SHIRABERU_01020",
+        "SYSTXT_SHIRABERU_02010": "SYSTXT_SHIRABERU_02010",
+        "SYSTXT_SHIRABERU_02020": "SYSTXT_SHIRABERU_02020",
+        "SYSTXT_SHIRABERU_02030": "SYSTXT_SHIRABERU_02030",
+        "SYSTXT_SHIRABERU_02040": "SYSTXT_SHIRABERU_02040",
+        "SYSTXT_SHIRABERU_02050": "SYSTXT_SHIRABERU_02050",
+        "SYSTXT_SHIRABERU_02051": "SYSTXT_SHIRABERU_02051",
+        "SYSTXT_SHIRABERU_02060": "SYSTXT_SHIRABERU_02060",
+        "SYSTXT_SHIRABERU_03010": "SYSTXT_SHIRABERU_03010",
+        "SYSTXT_SHIRABERU_03020": "SYSTXT_SHIRABERU_03020"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

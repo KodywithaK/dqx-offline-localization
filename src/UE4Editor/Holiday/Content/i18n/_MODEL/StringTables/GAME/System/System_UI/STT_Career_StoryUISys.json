@@ -1,0 +1,21 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_Career_StoryUISys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_UI/STT_Career_StoryUISys",
+    "StringTable": {
+      "TableNamespace": "STT_Career_StoryUISys",
+      "KeysToEntries": {
+        "SYSTXT_CAREERE_STORY_00010": "SYSTXT_CAREERE_STORY_00010",
+        "SYSTXT_CAREERE_STORY_00020": "SYSTXT_CAREERE_STORY_00020",
+        "SYSTXT_CAREERE_STORY_00030": "SYSTXT_CAREERE_STORY_00030",
+        "SYSTXT_CAREERE_STORY_00040": "SYSTXT_CAREERE_STORY_00040",
+        "SYSTXT_CAREERE_STORY_00050": "SYSTXT_CAREERE_STORY_00050",
+        "SYSTXT_CAREERE_STORY_00060": "SYSTXT_CAREERE_STORY_00060"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

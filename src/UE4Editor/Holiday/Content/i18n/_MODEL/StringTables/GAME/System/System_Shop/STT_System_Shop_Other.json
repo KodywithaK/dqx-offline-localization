@@ -1,0 +1,17 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_System_Shop_Other",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Shop/STT_System_Shop_Other",
+    "StringTable": {
+      "TableNamespace": "STT_System_Shop_Other",
+      "KeysToEntries": {
+        "SYSTXT_SHOP_OTHER_ONSEN_02": "SYSTXT_SHOP_OTHER_ONSEN_02",
+        "SYSTXT_SHOP_OTHER_ONSEN_01": "SYSTXT_SHOP_OTHER_ONSEN_01"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

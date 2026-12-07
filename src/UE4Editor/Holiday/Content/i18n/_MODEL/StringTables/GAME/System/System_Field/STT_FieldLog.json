@@ -1,0 +1,26 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_FieldLog",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Field/STT_FieldLog",
+    "StringTable": {
+      "TableNamespace": "STT_FieldLog",
+      "KeysToEntries": {
+        "SYSTXT_FieldLog_01010": "SYSTXT_FieldLog_01010",
+        "SYSTXT_FieldLog_01020": "SYSTXT_FieldLog_01020",
+        "SYSTXT_FieldLog_01030": "SYSTXT_FieldLog_01030",
+        "SYSTXT_FieldLog_01040": "SYSTXT_FieldLog_01040",
+        "SYSTXT_FieldLog_01050": "SYSTXT_FieldLog_01050",
+        "SYSTXT_FieldLog_02010": "SYSTXT_FieldLog_02010",
+        "SYSTXT_FieldLog_02020": "SYSTXT_FieldLog_02020",
+        "SYSTXT_FieldLog_02030": "SYSTXT_FieldLog_02030",
+        "SYSTXT_FieldLog_02040": "SYSTXT_FieldLog_02040",
+        "SYSTXT_FieldLog_02050": "SYSTXT_FieldLog_02050",
+        "SYSTXT_FieldLog_02060": "SYSTXT_FieldLog_02060"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

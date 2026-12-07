@@ -1,0 +1,23 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_System_Equip",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Equip/STT_System_Equip",
+    "StringTable": {
+      "TableNamespace": "STT_System_Equip",
+      "KeysToEntries": {
+        "SYSTXT_EQUIP_CHANGE_00010": "SYSTXT_EQUIP_CHANGE_00010",
+        "SYSTXT_EQUIP_CHANGE_01010": "SYSTXT_EQUIP_CHANGE_01010",
+        "SYSTXT_EQUIP_CHANGE_01020": "SYSTXT_EQUIP_CHANGE_01020",
+        "SYSTXT_EQUIP_CHANGE_01030": "SYSTXT_EQUIP_CHANGE_01030",
+        "SYSTXT_EQUIP_CHANGE_01040": "SYSTXT_EQUIP_CHANGE_01040",
+        "SYSTXT_EQUIP_CHANGE_01050": "SYSTXT_EQUIP_CHANGE_01050",
+        "SYSTXT_EQUIP_CHANGE_01060": "SYSTXT_EQUIP_CHANGE_01060",
+        "SYSTXT_EQUIP_CHANGE_10010": "SYSTXT_EQUIP_CHANGE_10010"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

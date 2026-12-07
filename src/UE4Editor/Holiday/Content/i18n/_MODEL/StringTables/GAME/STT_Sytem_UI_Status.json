@@ -1,0 +1,27 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_Sytem_UI_Status",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/STT_Sytem_UI_Status",
+    "StringTable": {
+      "TableNamespace": "STT_Sytem_UI_Status",
+      "KeysToEntries": {
+        "StatusUI_MaxHP": "StatusUI_MaxHP",
+        "StatusUI_MaxMP": "StatusUI_MaxMP",
+        "StatusUI_RightAttack": "StatusUI_RightAttack",
+        "StatusUI_LeftAttack": "StatusUI_LeftAttack",
+        "StatusUI_Defence": "StatusUI_Defence",
+        "StatusUI_AttackMagic": "StatusUI_AttackMagic",
+        "StatusUI_HeelMagic": "StatusUI_HeelMagic",
+        "StatusUI_Power": "StatusUI_Power",
+        "StatusUI_Minomamori": "StatusUI_Minomamori",
+        "StatusUI_Speed": "StatusUI_Speed",
+        "StatusUI_Dexterity": "StatusUI_Dexterity",
+        "StatusUI_Charm": "StatusUI_Charm"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

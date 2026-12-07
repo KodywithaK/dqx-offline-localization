@@ -1,0 +1,416 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_Tips_Category",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Content/STT_Tips_Category",
+    "StringTable": {
+      "TableNamespace": "STT_Tips_Category",
+      "KeysToEntries": {
+        "TITLE_ID_TIPS_BASIC_00010": "TITLE_ID_TIPS_BASIC_00010",
+        "TITLE_ID_TIPS_BASIC_00020": "TITLE_ID_TIPS_BASIC_00020",
+        "TITLE_ID_TIPS_BASIC_00030": "TITLE_ID_TIPS_BASIC_00030",
+        "TITLE_ID_TIPS_BASIC_00040": "TITLE_ID_TIPS_BASIC_00040",
+        "TITLE_ID_TIPS_BASIC_00050": "TITLE_ID_TIPS_BASIC_00050",
+        "TITLE_ID_TIPS_BASIC_00060": "TITLE_ID_TIPS_BASIC_00060",
+        "TITLE_ID_TIPS_BASIC_00070": "TITLE_ID_TIPS_BASIC_00070",
+        "TITLE_ID_TIPS_BASIC_00080": "TITLE_ID_TIPS_BASIC_00080",
+        "TITLE_ID_TIPS_BASIC_00090": "TITLE_ID_TIPS_BASIC_00090",
+        "TITLE_ID_TIPS_BASIC_00100": "TITLE_ID_TIPS_BASIC_00100",
+        "TITLE_ID_TIPS_BASIC_00110": "TITLE_ID_TIPS_BASIC_00110",
+        "TITLE_ID_TIPS_BASIC_00120": "TITLE_ID_TIPS_BASIC_00120",
+        "TITLE_ID_TIPS_BASIC_00130": "TITLE_ID_TIPS_BASIC_00130",
+        "TITLE_ID_TIPS_MENU_00010": "TITLE_ID_TIPS_MENU_00010",
+        "TITLE_ID_TIPS_MENU_00020": "TITLE_ID_TIPS_MENU_00020",
+        "TITLE_ID_TIPS_MENU_00030": "TITLE_ID_TIPS_MENU_00030",
+        "TITLE_ID_TIPS_MENU_00040": "TITLE_ID_TIPS_MENU_00040",
+        "TITLE_ID_TIPS_MENU_00050": "TITLE_ID_TIPS_MENU_00050",
+        "TITLE_ID_TIPS_MENU_00060": "TITLE_ID_TIPS_MENU_00060",
+        "TITLE_ID_TIPS_MENU_00070": "TITLE_ID_TIPS_MENU_00070",
+        "TITLE_ID_TIPS_MENU_00080": "TITLE_ID_TIPS_MENU_00080",
+        "TITLE_ID_TIPS_MENU_00090": "TITLE_ID_TIPS_MENU_00090",
+        "TITLE_ID_TIPS_MENU_00100": "TITLE_ID_TIPS_MENU_00100",
+        "TITLE_ID_TIPS_MENU_00110": "TITLE_ID_TIPS_MENU_00110",
+        "TITLE_ID_TIPS_MENU_00120": "TITLE_ID_TIPS_MENU_00120",
+        "TITLE_ID_TIPS_MENU_00130": "TITLE_ID_TIPS_MENU_00130",
+        "TITLE_ID_TIPS_MENU_00140": "TITLE_ID_TIPS_MENU_00140",
+        "TITLE_ID_TIPS_MENU_00150": "TITLE_ID_TIPS_MENU_00150",
+        "TITLE_ID_TIPS_MENU_00160": "TITLE_ID_TIPS_MENU_00160",
+        "TITLE_ID_TIPS_FIELD_00010": "TITLE_ID_TIPS_FIELD_00010",
+        "TITLE_ID_TIPS_FIELD_00020": "TITLE_ID_TIPS_FIELD_00020",
+        "TITLE_ID_TIPS_FIELD_00030": "TITLE_ID_TIPS_FIELD_00030",
+        "TITLE_ID_TIPS_FIELD_00031": "TITLE_ID_TIPS_FIELD_00031",
+        "TITLE_ID_TIPS_FIELD_00040": "TITLE_ID_TIPS_FIELD_00040",
+        "TITLE_ID_TIPS_FIELD_00050": "TITLE_ID_TIPS_FIELD_00050",
+        "TITLE_ID_TIPS_FIELD_00060": "TITLE_ID_TIPS_FIELD_00060",
+        "TITLE_ID_TIPS_FIELD_00070": "TITLE_ID_TIPS_FIELD_00070",
+        "TITLE_ID_TIPS_FIELD_00080": "TITLE_ID_TIPS_FIELD_00080",
+        "TITLE_ID_TIPS_FIELD_00090": "TITLE_ID_TIPS_FIELD_00090",
+        "TITLE_ID_TIPS_FIELD_00100": "TITLE_ID_TIPS_FIELD_00100",
+        "TITLE_ID_TIPS_BATTLE_00010": "TITLE_ID_TIPS_BATTLE_00010",
+        "TITLE_ID_TIPS_BATTLE_00020": "TITLE_ID_TIPS_BATTLE_00020",
+        "TITLE_ID_TIPS_BATTLE_00030": "TITLE_ID_TIPS_BATTLE_00030",
+        "TITLE_ID_TIPS_BATTLE_00031": "TITLE_ID_TIPS_BATTLE_00031",
+        "TITLE_ID_TIPS_BATTLE_00032": "TITLE_ID_TIPS_BATTLE_00032",
+        "TITLE_ID_TIPS_BATTLE_00033": "TITLE_ID_TIPS_BATTLE_00033",
+        "TITLE_ID_TIPS_BATTLE_00034": "TITLE_ID_TIPS_BATTLE_00034",
+        "TITLE_ID_TIPS_BATTLE_00040": "TITLE_ID_TIPS_BATTLE_00040",
+        "TITLE_ID_TIPS_BATTLE_00050": "TITLE_ID_TIPS_BATTLE_00050",
+        "TITLE_ID_TIPS_BATTLE_00060": "TITLE_ID_TIPS_BATTLE_00060",
+        "TITLE_ID_TIPS_BATTLE_00070": "TITLE_ID_TIPS_BATTLE_00070",
+        "TITLE_ID_TIPS_BATTLE_00080": "TITLE_ID_TIPS_BATTLE_00080",
+        "TITLE_ID_TIPS_BATTLE_00090": "TITLE_ID_TIPS_BATTLE_00090",
+        "TITLE_ID_TIPS_BATTLE_00100": "TITLE_ID_TIPS_BATTLE_00100",
+        "TITLE_ID_TIPS_BATTLE_00110": "TITLE_ID_TIPS_BATTLE_00110",
+        "TITLE_ID_TIPS_BATTLE_00120": "TITLE_ID_TIPS_BATTLE_00120",
+        "TITLE_ID_TIPS_CRAFTSMAN_00010": "TITLE_ID_TIPS_CRAFTSMAN_00010",
+        "TITLE_ID_TIPS_CRAFTSMAN_00020": "TITLE_ID_TIPS_CRAFTSMAN_00020",
+        "TITLE_ID_TIPS_CRAFTSMAN_00024": "TITLE_ID_TIPS_CRAFTSMAN_00024",
+        "TITLE_ID_TIPS_CRAFTSMAN_00026": "TITLE_ID_TIPS_CRAFTSMAN_00026",
+        "TITLE_ID_TIPS_CRAFTSMAN_00030": "TITLE_ID_TIPS_CRAFTSMAN_00030",
+        "TITLE_ID_TIPS_CRAFTSMAN_00040": "TITLE_ID_TIPS_CRAFTSMAN_00040",
+        "TITLE_ID_TIPS_CRAFTSMAN_00050": "TITLE_ID_TIPS_CRAFTSMAN_00050",
+        "TITLE_ID_TIPS_FACILITY_00010": "TITLE_ID_TIPS_FACILITY_00010",
+        "TITLE_ID_TIPS_FACILITY_00020": "TITLE_ID_TIPS_FACILITY_00020",
+        "TITLE_ID_TIPS_FACILITY_00030": "TITLE_ID_TIPS_FACILITY_00030",
+        "TITLE_ID_TIPS_FACILITY_00040": "TITLE_ID_TIPS_FACILITY_00040",
+        "TITLE_ID_TIPS_FACILITY_00050": "TITLE_ID_TIPS_FACILITY_00050",
+        "TITLE_ID_TIPS_FACILITY_00060": "TITLE_ID_TIPS_FACILITY_00060",
+        "TITLE_ID_TIPS_FACILITY_00065": "TITLE_ID_TIPS_FACILITY_00065",
+        "TITLE_ID_TIPS_FACILITY_00070": "TITLE_ID_TIPS_FACILITY_00070",
+        "TITLE_ID_TIPS_FACILITY_00080": "TITLE_ID_TIPS_FACILITY_00080",
+        "TITLE_ID_TIPS_FACILITY_00090": "TITLE_ID_TIPS_FACILITY_00090",
+        "TITLE_ID_TIPS_FACILITY_00110": "TITLE_ID_TIPS_FACILITY_00110",
+        "TITLE_ID_TIPS_FACILITY_00120": "TITLE_ID_TIPS_FACILITY_00120",
+        "TITLE_ID_TIPS_FACILITY_00130": "TITLE_ID_TIPS_FACILITY_00130",
+        "TITLE_ID_TIPS_FACILITY_00140": "TITLE_ID_TIPS_FACILITY_00140",
+        "TITLE_ID_TIPS_FACILITY_00150": "TITLE_ID_TIPS_FACILITY_00150",
+        "TITLE_ID_TIPS_MINIGAME_00010": "TITLE_ID_TIPS_MINIGAME_00010",
+        "TITLE_ID_TIPS_MINIGAME_00015": "TITLE_ID_TIPS_MINIGAME_00015",
+        "TITLE_ID_TIPS_MINIGAME_00020": "TITLE_ID_TIPS_MINIGAME_00020",
+        "TITLE_ID_TIPS_MINIGAME_00030": "TITLE_ID_TIPS_MINIGAME_00030",
+        "TITLE_ID_TIPS_MINIGAME_00040": "TITLE_ID_TIPS_MINIGAME_00040",
+        "TITLE_ID_TIPS_MINIGAME_00050": "TITLE_ID_TIPS_MINIGAME_00050",
+        "TITLE_ID_TIPS_MINIGAME_00060": "TITLE_ID_TIPS_MINIGAME_00060",
+        "TITLE_ID_TIPS_MINIGAME_00070": "TITLE_ID_TIPS_MINIGAME_00070",
+        "TITLE_ID_TIPS_MINIGAME_00080": "TITLE_ID_TIPS_MINIGAME_00080",
+        "TITLE_ID_TIPS_MINIGAME_00085": "TITLE_ID_TIPS_MINIGAME_00085",
+        "TITLE_ID_TIPS_MINIGAME_00090": "TITLE_ID_TIPS_MINIGAME_00090",
+        "TITLE_ID_TIPS_OTHER_00010": "TITLE_ID_TIPS_OTHER_00010",
+        "TITLE_ID_TIPS_OTHER_00020": "TITLE_ID_TIPS_OTHER_00020",
+        "TITLE_ID_TIPS_OTHER_00030": "TITLE_ID_TIPS_OTHER_00030",
+        "TITLE_ID_TIPS_OTHER_00035": "TITLE_ID_TIPS_OTHER_00035",
+        "TITLE_ID_TIPS_OTHER_00040": "TITLE_ID_TIPS_OTHER_00040",
+        "TITLE_ID_TIPS_OTHER_00050": "TITLE_ID_TIPS_OTHER_00050",
+        "TITLE_ID_TIPS_OTHER_00060": "TITLE_ID_TIPS_OTHER_00060",
+        "TITLE_ID_TIPS_OTHER_00070": "TITLE_ID_TIPS_OTHER_00070",
+        "TITLE_ID_TIPS_OTHER_00080": "TITLE_ID_TIPS_OTHER_00080",
+        "TITLE_ID_TIPS_PROMOTION_00010": "TITLE_ID_TIPS_PROMOTION_00010",
+        "TITLE_ID_TIPS_OTHER_00090": "TITLE_ID_TIPS_OTHER_00090"
+      },
+      "KeysToMetaData": {
+        "TITLE_ID_TIPS_BASIC_00010": {
+          "No": "1"
+        },
+        "TITLE_ID_TIPS_BASIC_00020": {
+          "No": "2"
+        },
+        "TITLE_ID_TIPS_BASIC_00030": {
+          "No": "3"
+        },
+        "TITLE_ID_TIPS_BASIC_00040": {
+          "No": "4"
+        },
+        "TITLE_ID_TIPS_BASIC_00050": {
+          "No": "5"
+        },
+        "TITLE_ID_TIPS_BASIC_00060": {
+          "No": "6"
+        },
+        "TITLE_ID_TIPS_BASIC_00070": {
+          "No": "7"
+        },
+        "TITLE_ID_TIPS_BASIC_00080": {
+          "No": "8"
+        },
+        "TITLE_ID_TIPS_BASIC_00090": {
+          "No": "9"
+        },
+        "TITLE_ID_TIPS_BASIC_00100": {
+          "No": "10"
+        },
+        "TITLE_ID_TIPS_BASIC_00110": {
+          "No": "11"
+        },
+        "TITLE_ID_TIPS_BASIC_00120": {
+          "No": "12"
+        },
+        "TITLE_ID_TIPS_BASIC_00130": {
+          "No": "13"
+        },
+        "TITLE_ID_TIPS_MENU_00010": {
+          "No": "14"
+        },
+        "TITLE_ID_TIPS_MENU_00020": {
+          "No": "15"
+        },
+        "TITLE_ID_TIPS_MENU_00030": {
+          "No": "16"
+        },
+        "TITLE_ID_TIPS_MENU_00040": {
+          "No": "17"
+        },
+        "TITLE_ID_TIPS_MENU_00050": {
+          "No": "18"
+        },
+        "TITLE_ID_TIPS_MENU_00060": {
+          "No": "19"
+        },
+        "TITLE_ID_TIPS_MENU_00070": {
+          "No": "20"
+        },
+        "TITLE_ID_TIPS_MENU_00080": {
+          "No": "21"
+        },
+        "TITLE_ID_TIPS_MENU_00090": {
+          "No": "22"
+        },
+        "TITLE_ID_TIPS_MENU_00100": {
+          "No": "23"
+        },
+        "TITLE_ID_TIPS_MENU_00110": {
+          "No": "24"
+        },
+        "TITLE_ID_TIPS_MENU_00120": {
+          "No": "25"
+        },
+        "TITLE_ID_TIPS_MENU_00130": {
+          "No": "26"
+        },
+        "TITLE_ID_TIPS_MENU_00140": {
+          "No": "27"
+        },
+        "TITLE_ID_TIPS_MENU_00150": {
+          "No": "28"
+        },
+        "TITLE_ID_TIPS_MENU_00160": {
+          "No": "29"
+        },
+        "TITLE_ID_TIPS_FIELD_00010": {
+          "No": "30"
+        },
+        "TITLE_ID_TIPS_FIELD_00020": {
+          "No": "31"
+        },
+        "TITLE_ID_TIPS_FIELD_00030": {
+          "No": "32"
+        },
+        "TITLE_ID_TIPS_FIELD_00031": {
+          "No": "33"
+        },
+        "TITLE_ID_TIPS_FIELD_00040": {
+          "No": "34"
+        },
+        "TITLE_ID_TIPS_FIELD_00050": {
+          "No": "35"
+        },
+        "TITLE_ID_TIPS_FIELD_00060": {
+          "No": "36"
+        },
+        "TITLE_ID_TIPS_FIELD_00070": {
+          "No": "37"
+        },
+        "TITLE_ID_TIPS_FIELD_00080": {
+          "No": "38"
+        },
+        "TITLE_ID_TIPS_FIELD_00090": {
+          "No": "39"
+        },
+        "TITLE_ID_TIPS_FIELD_00100": {
+          "No": "40"
+        },
+        "TITLE_ID_TIPS_BATTLE_00010": {
+          "No": "41"
+        },
+        "TITLE_ID_TIPS_BATTLE_00020": {
+          "No": "42"
+        },
+        "TITLE_ID_TIPS_BATTLE_00030": {
+          "No": "43"
+        },
+        "TITLE_ID_TIPS_BATTLE_00031": {
+          "No": "44"
+        },
+        "TITLE_ID_TIPS_BATTLE_00032": {
+          "No": "45"
+        },
+        "TITLE_ID_TIPS_BATTLE_00033": {
+          "No": "46"
+        },
+        "TITLE_ID_TIPS_BATTLE_00034": {
+          "No": "47"
+        },
+        "TITLE_ID_TIPS_BATTLE_00040": {
+          "No": "48"
+        },
+        "TITLE_ID_TIPS_BATTLE_00050": {
+          "No": "49"
+        },
+        "TITLE_ID_TIPS_BATTLE_00060": {
+          "No": "50"
+        },
+        "TITLE_ID_TIPS_BATTLE_00070": {
+          "No": "51"
+        },
+        "TITLE_ID_TIPS_BATTLE_00080": {
+          "No": "52"
+        },
+        "TITLE_ID_TIPS_BATTLE_00090": {
+          "No": "53"
+        },
+        "TITLE_ID_TIPS_BATTLE_00100": {
+          "No": "54"
+        },
+        "TITLE_ID_TIPS_BATTLE_00110": {
+          "No": "55"
+        },
+        "TITLE_ID_TIPS_BATTLE_00120": {
+          "No": "56"
+        },
+        "TITLE_ID_TIPS_CRAFTSMAN_00010": {
+          "No": "57"
+        },
+        "TITLE_ID_TIPS_CRAFTSMAN_00020": {
+          "No": "58"
+        },
+        "TITLE_ID_TIPS_CRAFTSMAN_00024": {
+          "No": "59"
+        },
+        "TITLE_ID_TIPS_CRAFTSMAN_00026": {
+          "No": "60"
+        },
+        "TITLE_ID_TIPS_CRAFTSMAN_00030": {
+          "No": "61"
+        },
+        "TITLE_ID_TIPS_CRAFTSMAN_00040": {
+          "No": "62"
+        },
+        "TITLE_ID_TIPS_CRAFTSMAN_00050": {
+          "No": "63"
+        },
+        "TITLE_ID_TIPS_FACILITY_00010": {
+          "No": "64"
+        },
+        "TITLE_ID_TIPS_FACILITY_00020": {
+          "No": "65"
+        },
+        "TITLE_ID_TIPS_FACILITY_00030": {
+          "No": "66"
+        },
+        "TITLE_ID_TIPS_FACILITY_00040": {
+          "No": "67"
+        },
+        "TITLE_ID_TIPS_FACILITY_00050": {
+          "No": "68"
+        },
+        "TITLE_ID_TIPS_FACILITY_00060": {
+          "No": "69"
+        },
+        "TITLE_ID_TIPS_FACILITY_00065": {
+          "No": "70"
+        },
+        "TITLE_ID_TIPS_FACILITY_00070": {
+          "No": "71"
+        },
+        "TITLE_ID_TIPS_FACILITY_00080": {
+          "No": "72"
+        },
+        "TITLE_ID_TIPS_FACILITY_00090": {
+          "No": "73"
+        },
+        "TITLE_ID_TIPS_FACILITY_00110": {
+          "No": "74"
+        },
+        "TITLE_ID_TIPS_FACILITY_00120": {
+          "No": "75"
+        },
+        "TITLE_ID_TIPS_FACILITY_00130": {
+          "No": "76"
+        },
+        "TITLE_ID_TIPS_FACILITY_00140": {
+          "No": "77"
+        },
+        "TITLE_ID_TIPS_FACILITY_00150": {
+          "No": "78"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00010": {
+          "No": "79"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00015": {
+          "No": "80"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00020": {
+          "No": "81"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00030": {
+          "No": "82"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00040": {
+          "No": "83"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00050": {
+          "No": "84"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00060": {
+          "No": "85"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00070": {
+          "No": "86"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00080": {
+          "No": "87"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00085": {
+          "No": "88"
+        },
+        "TITLE_ID_TIPS_MINIGAME_00090": {
+          "No": "89"
+        },
+        "TITLE_ID_TIPS_OTHER_00010": {
+          "No": "90"
+        },
+        "TITLE_ID_TIPS_OTHER_00020": {
+          "No": "91"
+        },
+        "TITLE_ID_TIPS_OTHER_00030": {
+          "No": "92"
+        },
+        "TITLE_ID_TIPS_OTHER_00035": {
+          "No": "93"
+        },
+        "TITLE_ID_TIPS_OTHER_00040": {
+          "No": "94"
+        },
+        "TITLE_ID_TIPS_OTHER_00050": {
+          "No": "95"
+        },
+        "TITLE_ID_TIPS_OTHER_00060": {
+          "No": "96"
+        },
+        "TITLE_ID_TIPS_OTHER_00070": {
+          "No": "97"
+        },
+        "TITLE_ID_TIPS_OTHER_00080": {
+          "No": "98"
+        },
+        "TITLE_ID_TIPS_PROMOTION_00010": {
+          "No": "99"
+        },
+        "TITLE_ID_TIPS_OTHER_00090": {
+          "No": "100"
+        }
+      }
+    }
+  }
+]

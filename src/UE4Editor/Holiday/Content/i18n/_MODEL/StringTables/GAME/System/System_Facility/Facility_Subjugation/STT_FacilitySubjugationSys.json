@@ -1,0 +1,22 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_FacilitySubjugationSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Facility/Facility_Subjugation/STT_FacilitySubjugationSys",
+    "StringTable": {
+      "TableNamespace": "STT_FacilitySubjugationSys",
+      "KeysToEntries": {
+        "SYSTXT_FACILITY_SUBJUGATION_00010": "SYSTXT_FACILITY_SUBJUGATION_00010",
+        "SYSTXT_FACILITY_SUBJUGATION_00020": "SYSTXT_FACILITY_SUBJUGATION_00020",
+        "SYSTXT_FACILITY_SUBJUGATION_00030": "SYSTXT_FACILITY_SUBJUGATION_00030",
+        "SYSTXT_FACILITY_SUBJUGATION_00040": "SYSTXT_FACILITY_SUBJUGATION_00040",
+        "SYSTXT_FACILITY_SUBJUGATION_00050": "SYSTXT_FACILITY_SUBJUGATION_00050",
+        "SYSTXT_FACILITY_SUBJUGATION_10010": "SYSTXT_FACILITY_SUBJUGATION_10010",
+        "SYSTXT_FACILITY_SUBJUGATION_10020": "SYSTXT_FACILITY_SUBJUGATION_10020"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_BattleOddMsg_MCE_BALOON",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/Battle/STT_BattleOddMsg_MCE_BALOON",
+    "StringTable": {
+      "TableNamespace": "STT_BattleOddMsg_MCE_BALOON",
+      "KeysToEntries": {
+        "ODDMESSAGE_NO_NEMURI_FIELD": "ODDMESSAGE_NO_NEMURI_FIELD"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

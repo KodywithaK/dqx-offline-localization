@@ -1,0 +1,16 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_Dorubaord",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/Field/STT_Dorubaord",
+    "StringTable": {
+      "TableNamespace": "STT_Dorubaord",
+      "KeysToEntries": {
+        "MESSAGE_NO_DORUBOARD": "MESSAGE_NO_DORUBOARD"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

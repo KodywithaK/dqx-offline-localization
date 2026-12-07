@@ -1,0 +1,29 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "STT_SystemTrainSys",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/System/System_Move/STT_SystemTrainSys",
+    "StringTable": {
+      "TableNamespace": "STT_SystemTrainSys",
+      "KeysToEntries": {
+        "SYSTXT_MOVE_TRAIN_SYS_00010": "SYSTXT_MOVE_TRAIN_SYS_00010",
+        "SYSTXT_MOVE_TRAIN_SYS_10010": "SYSTXT_MOVE_TRAIN_SYS_10010",
+        "SYSTXT_MOVE_TRAIN_SYS_10020": "SYSTXT_MOVE_TRAIN_SYS_10020",
+        "SYSTXT_MOVE_TRAIN_SYS_10030": "SYSTXT_MOVE_TRAIN_SYS_10030",
+        "SYSTXT_MOVE_TRAIN_SYS_10040": "SYSTXT_MOVE_TRAIN_SYS_10040",
+        "SYSTXT_MOVE_TRAIN_SYS_10050": "SYSTXT_MOVE_TRAIN_SYS_10050",
+        "SYSTXT_MOVE_TRAIN_SYS_10060": "SYSTXT_MOVE_TRAIN_SYS_10060",
+        "SYSTXT_MOVE_TRAIN_SYS_10070": "SYSTXT_MOVE_TRAIN_SYS_10070",
+        "SYSTXT_MOVE_TRAIN_SYS_10080": "SYSTXT_MOVE_TRAIN_SYS_10080",
+        "SYSTXT_MOVE_TRAIN_SYS_10090": "SYSTXT_MOVE_TRAIN_SYS_10090",
+        "SYSTXT_MOVE_TRAIN_SYS_10100": "SYSTXT_MOVE_TRAIN_SYS_10100",
+        "SYSTXT_MOVE_TRAIN_SYS_10110": "SYSTXT_MOVE_TRAIN_SYS_10110",
+        "SYSTXT_MOVE_TRAIN_SYS_10120": "SYSTXT_MOVE_TRAIN_SYS_10120",
+        "SYSTXT_MOVE_TRAIN_SYS_10130": "SYSTXT_MOVE_TRAIN_SYS_10130"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

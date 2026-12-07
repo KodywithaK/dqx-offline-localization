@@ -91,10 +91,11 @@ IF NOT EXIST "!${{ github.workspace }}!\LocRes-Builder\OUTPUT\" (
 )
 
 : --------------------- Parallel commands start, pauses main script while subcommand windows exist ---------------------
+	REM START "YAML_to_ETP" cmd.exe /S /C " "C:\Users\Ryzen3\Desktop\pakchunk0-{PLATFORM}_LocResBuilder_P.pak\!    02_Create_Latest_Release.yml.bat" :YAML_to_ETP "
 (
+	START "YAML_to_ETP" cmd.exe /S /C " "%${{ github.workspace }}%\dqx-offline-localization\tools\build\!    02_Create_Latest_Release.yml.bat" :YAML_to_ETP "
 	START "Optimized_CRC32" cmd.exe /S /C " python "%${{ github.workspace }}%\LocRes-Builder\src\main.py" -i "%${{ github.workspace }}%\LocRes-Builder\INPUT\locmeta.json" -v 2 -o "%${{ github.workspace }}%\LocRes-Builder\OUTPUT\Optimized_CRC32" "
 	START "Optimized_CityHash64_UTF16" cmd.exe /S /C " python "%${{ github.workspace }}%\LocRes-Builder\src\main.py" -i "%${{ github.workspace }}%\LocRes-Builder\INPUT\locmeta.json" -v 3 -o "%${{ github.workspace }}%\LocRes-Builder\OUTPUT\Optimized_CityHash64_UTF16" "
-	START "YAML_to_ETP" cmd.exe /S /C " "C:\Users\Ryzen3\Desktop\pakchunk0-{PLATFORM}_LocResBuilder_P.pak\!    02_Create_Latest_Release.yml.bat" :YAML_to_ETP "
 ) | PAUSE
 
 ECHO Parallel commands finished
@@ -214,6 +215,7 @@ REM explorer.exe "L:\home\shr002\actions-runner\_work\dqx-offline-localization\d
 explorer.exe "!${{ github.workspace }}!\releases"
 : ----------- Creating pakchunk0-${PLATFORM}_JAPAN_${LANGUAGE}_Dialogue_Latest_P.pak.zip ----------
 ECHO wsl -e "/mnt/c/Users/Ryzen3/Desktop/pakchunk0-{PLATFORM}_LocResBuilder_P.pak/^!    03_zip-uj.sh"
+REM ECHO wsl -e "/mnt/!${{ github.repository }}:\\=/!/^!    03_zip-uj.sh"
 wsl -e "/mnt/c/Users/Ryzen3/Desktop/pakchunk0-{PLATFORM}_LocResBuilder_P.pak/^!    03_zip-uj.sh"
 
 ENDLOCAL
@@ -261,26 +263,91 @@ GOTO :EOF
 	REM CALL :CUE4Parse.CLI
 	REM https://github.com/joric/CUE4Parse.CLI
 	IF NOT EXIST "!${{ github.workspace }}!\CUE4Parse.CLI\" (
-		mkdir "!${{ github.workspace }}!\CUE4Parse.CLI"
-		REM curl -LO --output-dir "!${{ github.workspace }}!\CUE4Parse.CLI\" https://github.com/joric/CUE4Parse.CLI/releases/tag/cli-0.1.3
-		copy "T:\Downloads\CUE4Parse.CLI-0.1.3-Win64-bin.zip" "!${{ github.workspace }}!\CUE4Parse.CLI\CUE4Parse.CLI-0.1.3-Win64-bin.zip"
-		tar -C "!${{ github.workspace }}!\CUE4Parse.CLI" -xf "!${{ github.workspace }}!\CUE4Parse.CLI\CUE4Parse.CLI-0.1.3-Win64-bin.zip"
+		MKDIR "!${{ github.workspace }}!\CUE4Parse.CLI"
+		SET "${{ CUE4Parse.CLI.latest }}=cli-0.2.0"
+		CALL :ANSI TIP: SET "${{ CUE4Parse.CLI.latest }}=!${{ CUE4Parse.CLI.latest }}!"
+		CALL :ANSI NOTE: "curl -LO --output-dir "!${{ github.workspace }}!\CUE4Parse.CLI" "https://github.com/joric/CUE4Parse.CLI/releases/download/!${{ CUE4Parse.CLI.latest }}!/CUE4Parse.!${{ CUE4Parse.CLI.latest }}!-Win64-bin.zip""
+		curl -LO --output-dir "!${{ github.workspace }}!\CUE4Parse.CLI" "https://github.com/joric/CUE4Parse.CLI/releases/download/!${{ CUE4Parse.CLI.latest }}!/CUE4Parse.!${{ CUE4Parse.CLI.latest }}!-Win64-bin.zip"
+		REM copy "T:\Downloads\CUE4Parse.!${{ CUE4Parse.CLI.latest }}!-Win64-bin.zip" "!${{ github.workspace }}!\CUE4Parse.CLI\CUE4Parse.!${{ CUE4Parse.CLI.latest }}!-Win64-bin.zip"
+		tar -C "!${{ github.workspace }}!\CUE4Parse.CLI" -xf "!${{ github.workspace }}!\CUE4Parse.CLI\CUE4Parse.!${{ CUE4Parse.CLI.latest }}!-Win64-bin.zip"
 	)
 	: --------------------------------- Holiday/Content/StringTables/**/*.uasset to .json  ---------------------------------
 	"!${{ github.workspace }}!\CUE4Parse.CLI\cue4parse.exe"
+	: ---------------------------------------------- DEMO ----------------------------------------------
+	REM ASIA
 	FOR %%N IN (2060401 2060402) DO (
+		IF NOT EXIST "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\" (
+			MKDIR "!${{ github.workspace }}!\CUE4Parse.CLI\%%N"
+		)
 		"!${{ github.workspace }}!\CUE4Parse.CLI\cue4parse.exe" ^
 		--format json ^
 		--game GAME_UE4_26 ^
 		--input "S:\Steam\game_backups\steamapps\common\DRAGON QUEST X OFFLINE Demo\.DepotDownloader\%%N\Game" ^
 		--key 0x8B51D59ED5C495E1ECF7E2960F218F4868A31CEF3DBC5248F70CADCF809D1193 ^
 		--mappings "S:\Consoles\Valve Steam\tools\DUMPs\DRAGON QUEST X OFFLINE\Steam--App_ID-1358750--Build_ID-14529657.usmap" ^
-		--output "!${{ github.workspace }}!\CUE4Parse.CLI" ^
+		--output "!${{ github.workspace }}!\CUE4Parse.CLI\%%N" ^
+		--package "Game/Content/DLC/Ver2/StringTables/Game/Battle/*" ^
 		--package "Game/Content/StringTables/*"
-		ECHO:
+		CALL :ANSI NOTE: "del "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content\StringTables\Game\Battle\PAL_BattleMessage.json""
+		DEL "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content\StringTables\Game\Battle\PAL_BattleMessage.json"
+		DIR "!${{ github.workspace }}!\CUE4Parse.CLI\%%N" /b /o:n /s > "!${{ github.workspace }}!\CUE4Parse.CLI\%%N.log"
+		: --------- !${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\_MODEL\**\StringTables\**\*.json ---------
+		REM !${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content>
+		CALL :ANSI NOTE: "FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO jq --from-file "R:\test.jq" "%%~F" ___ "%%~F.MODEL""
+		FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO jq --from-file "!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\_MODEL\tools\StringTables.jq" "%%~F" > "%%~F.MODEL"
+		REM ROBOCOPY "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\i18n\_MODEL" *.MODEL /MT:32 /MOV /NDL /NFL /R:0 /S /W:0
+		REM !${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content>FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO MOVE "%%~F" "%%~F"
 	)
-	del "!${{ github.workspace }}!\CUE4Parse.CLI\Game\Content\StringTables\Game\Battle\PAL_BattleMessage.json"
+	: ---------------------------------------------- PAID ----------------------------------------------
+	REM JAPAN
+	FOR %%N IN (1358750) DO (
+		IF NOT EXIST "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\" (
+			MKDIR "!${{ github.workspace }}!\CUE4Parse.CLI\%%N"
+		)
+		"!${{ github.workspace }}!\CUE4Parse.CLI\cue4parse.exe" ^
+		--format json ^
+		--game GAME_UE4_26 ^
+		--input "F:\SteamLibrary\steamapps\common\DRAGON QUEST X OFFLINE\Game" ^
+		--key 0x8B51D59ED5C495E1ECF7E2960F218F4868A31CEF3DBC5248F70CADCF809D1193 ^
+		--mappings "S:\Consoles\Valve Steam\tools\DUMPs\DRAGON QUEST X OFFLINE\Steam--App_ID-1358750--Build_ID-14529657.usmap" ^
+		--output "!${{ github.workspace }}!\CUE4Parse.CLI\%%N" ^
+		--package "Game/Content/DLC/Ver2/StringTables/Game/Battle/*" ^
+		--package "Game/Content/StringTables/*"
+		CALL :ANSI NOTE: "del "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content\StringTables\Game\Battle\PAL_BattleMessage.json""
+		DEL "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content\StringTables\Game\Battle\PAL_BattleMessage.json"
+		DIR "!${{ github.workspace }}!\CUE4Parse.CLI\%%N" /b /o:n /s > "!${{ github.workspace }}!\CUE4Parse.CLI\%%N.log"
+		: --------- !${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\_MODEL\**\StringTables\**\*.json ---------
+		REM !${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content>
+		CALL :ANSI NOTE: "FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO jq --from-file "R:\test.jq" "%%~F" ___ "%%~F.MODEL""
+		FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO jq --from-file "!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\_MODEL\tools\StringTables.jq" "%%~F" > "%%~F.MODEL"
+		REM ROBOCOPY "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\i18n\_MODEL" *.MODEL /MT:32 /MOV /NDL /NFL /R:0 /S /W:0
+		REM !${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content>FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO MOVE "%%~F" "%%~F"
+	)
 	REM robocopy "!${{ github.workspace }}!\CUE4Parse.CLI\Game\Content\StringTables\\" "%~dp0StringTables\\" /S /Z
+	REM REM ASIA
+	REM FOR %%N IN (1358755) DO (
+	REM 	IF NOT EXIST "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\" (
+	REM 		MKDIR "!${{ github.workspace }}!\CUE4Parse.CLI\%%N"
+	REM 	)
+	REM 	"!${{ github.workspace }}!\CUE4Parse.CLI\cue4parse.exe" ^
+	REM 	--format json ^
+	REM 	--game GAME_UE4_26 ^
+	REM 	--input "F:\SteamLibrary\steamapps\common\DRAGON QUEST X OFFLINE\Game" ^
+	REM 	--key 0x8B51D59ED5C495E1ECF7E2960F218F4868A31CEF3DBC5248F70CADCF809D1193 ^
+	REM 	--mappings "S:\Consoles\Valve Steam\tools\DUMPs\DRAGON QUEST X OFFLINE\Steam--App_ID-1358750--Build_ID-14529657.usmap" ^
+	REM 	--output "!${{ github.workspace }}!\CUE4Parse.CLI\%%N" ^
+	REM 	--package "Game/Content/DLC/Ver2/StringTables/Game/Battle/*" ^
+	REM 	--package "Game/Content/StringTables/*"
+	REM 	CALL :ANSI NOTE: "del "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content\StringTables\Game\Battle\PAL_BattleMessage.json""
+	REM 	DEL "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content\StringTables\Game\Battle\PAL_BattleMessage.json"
+	REM 	DIR "!${{ github.workspace }}!\CUE4Parse.CLI\%%N" /b /o:n /s > "!${{ github.workspace }}!\CUE4Parse.CLI\%%N.log"
+	REM 	: --------- !${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\_MODEL\**\StringTables\**\*.json ---------
+	REM 	REM !${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content>
+	REM 	FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO jq --from-file "!${{ github.workspace }}!\dqx-offline-localization\src\UE4Editor\Holiday\Content\i18n\_MODEL\tools\StringTables.jq" "%%~F" > "%%~F.MODEL"
+	REM 	ROBOCOPY "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\i18n\_MODEL" *.MODEL /MT:32 /MOV /NDL /NFL /R:0 /S /W:0
+	REM 	REM !${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content>FOR /F "usebackq delims=" %%F IN (`dir "!${{ github.workspace }}!\CUE4Parse.CLI\%%N\Game\Content" /a-d /b /o:n /s`) DO MOVE "%%~F" "%%~F"
+	REM )
+	REM REM robocopy "!${{ github.workspace }}!\CUE4Parse.CLI\Game\Content\StringTables\\" "%~dp0StringTables\\" /S /Z
 	: ----------------------------- Game.locres.yaml to Holiday/Content/StringTables/**/*.json  -----------------------------
 	CALL :DIVIDER
 	EXIT /B 0
@@ -444,6 +511,7 @@ GOTO :EOF
 
 :YAML_to_ETP
 (
+	REM START "YAML_to_ETP" cmd.exe /S /C " "%${{ github.workspace }}%\dqx-offline-localization\tools\build\!    02_Create_Latest_Release.yml.bat" :YAML_to_ETP "
 	REM START "YAML_to_ETP" cmd.exe /S /C " "C:\Users\Ryzen3\Desktop\pakchunk0-{PLATFORM}_LocResBuilder_P.pak\!    pakchunk0-WindowsNoEditor_LocResBuilder_P.pak.20260306.bat" :YAML_to_ETP "
 	: ------------------------------------ Split ETP.yaml 2026.05.08 ------------------------------------
 	ECHO CD /D "!${{ github.workspace }}!\dqx-offline-localization\src\pakchunk0-PLATFORM.pak\Holiday\Content\NonAssets\ETP"
