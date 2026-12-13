@@ -62157,8 +62157,10 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 巧克力浆人
     zh-Hant: 巧克力漿人
-  ID_MONSTER_NAME_07209: &ID_MONSTER_NAME_07209
-    $comments: 🟡
+  ID_MONSTER_NAME_07209: &STT_BattleMonsterName.ID_MONSTER_NAME_07209
+    $comments: |-
+      🟡
+      *STT_BattleMonsterName.ID_MONSTER_NAME_07209
     de: ""
     en: Big Bang Boulder
     es: ""
@@ -65391,9 +65393,12 @@ STT_BattleMonsterName:
     zh-Hans: 黑色螳螂
     zh-Hant: 黑色螳螂
   ID_MONSTER_NAME_12502:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_12502]`
     de: ""
-    en: Rainbow Scissor
+    en: Rainbow Scissors
     es: ""
     fr: ""
     it: ""
@@ -66523,8 +66528,11 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 战斧龙
     zh-Hant: 戰斧龍
-  ID_MONSTER_NAME_14504:
-    $comments: 🟢, Quest 284, see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030`
+  ID_MONSTER_NAME_14504: &STT_BattleMonsterName.ID_MONSTER_NAME_14504
+    $comments: |-
+      🟢
+      Quest 284, see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030`
+      *STT_BattleMonsterName.ID_MONSTER_NAME_14504
     de: Tomahawk
     en: Tomahawk
     es: Tomahawk
@@ -66812,8 +66820,10 @@ STT_BattleMonsterName:
     pt-BR: Zedragão
     zh-Hans: 泽德拉龙
     zh-Hant: 澤德拉龍
-  ID_MONSTER_NAME_15004:
-    $comments: 🔴
+  ID_MONSTER_NAME_15004: &STT_BattleMonsterName.ID_MONSTER_NAME_15004
+    $comments: |-
+      🟡
+      *STT_BattleMonsterName.ID_MONSTER_NAME_15004
     de: ""
     en: Dark Nebulus
     es: ""
@@ -68265,8 +68275,12 @@ STT_BattleMonsterName:
     pt-BR: Feiticeiro Bedora
     zh-Hans: 魔导鬼贝德拉
     zh-Hant: 魔導鬼貝德拉
-  ID_MONSTER_NAME_BOSS_0211:
-    $comments: 🟢
+  ID_MONSTER_NAME_BOSS_0211: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211]`
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211
     de: Zauberer Bezebuu
     en: Sorcerer Bezebuu
     es: Hechicero Bezebuu
@@ -68794,16 +68808,19 @@ STT_BattleMonsterName:
     pt-BR: Don Toupeira
     zh-Hans: 鼹鼠头领
     zh-Hant: 鼴鼠頭領
-  ID_MONSTER_NAME_BOSS_0440:
-    $comments: 🟡
-    de: ""
+  ID_MONSTER_NAME_BOSS_0440: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0440
+    $comments: |-
+      🟢
+      Der,El,Le,Il,O
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0440
+    de: Dämonenmarschall Zeldrad
     en: Marshal Zeldrad
-    es: ""
-    fr: Zeldrad le Commandant
-    it: ""
+    es: Mariscal Demonio Zeldrad
+    fr: Maréchal Démon Zeldrad
+    it: Maresciallo Demone Zeldrad
     ja: 魔元帥ゼルドラド
     ko: 마원수 젤도라도
-    pt-BR: ""
+    pt-BR: Marechal Demônio Zeldrad
     zh-Hans: 魔元帅杰尔德莱德
     zh-Hant: 魔元帥傑爾德萊德
   ID_MONSTER_NAME_BOSS_0441:
@@ -69024,8 +69041,10 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 魔人的左手
     zh-Hant: 魔人的左手
-  ID_MONSTER_NAME_BOSS_0520:
-    $comments: 🔴
+  ID_MONSTER_NAME_BOSS_0520: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0520
+    $comments: |-
+      🔴
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0520
     de: ""
     en: Wild Fauvism
     es: ""
@@ -69036,8 +69055,10 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 狂放野兽派
     zh-Hant: 狂放野獸派
-  ID_MONSTER_NAME_BOSS_0521:
-    $comments: 🔴
+  ID_MONSTER_NAME_BOSS_0521: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0521
+    $comments: |-
+      🔴
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0521
     de: ""
     en: Evil Cubism
     es: ""
@@ -69048,8 +69069,10 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 邪恶立体派
     zh-Hant: 邪惡立體派
-  ID_MONSTER_NAME_BOSS_0522:
-    $comments: 🔴
+  ID_MONSTER_NAME_BOSS_0522: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0522
+    $comments: |-
+      🔴
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0522
     de: ""
     en: Dark Realism
     es: ""
@@ -75906,7 +75929,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_12502:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_12502]`
     de: ""
     en: ""
     es: ""
@@ -78331,7 +78357,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_BOSS_0211:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211]`
     de: ""
     en: ""
     es: ""
@@ -134762,7 +134791,7 @@ STT_BattleOddMsg_DAE_LOG:
   ODDMESSAGE_NO_YASUMI_WARAI_NARIKIRI: *Txt_BattleMenu_Message_NOEFFECTED_2_log
   ODDMESSAGE_NO_YUUSYANOTATE: *Txt_BattleMenu_Message_NOEFFECTED_2_log
   ODDMESSAGE_NO_ZOKUSEI_ALL_PLUS: *Txt_BattleMenu_Message_NOEFFECTED_2_log
-STT_BattleOddMsg_DAE_SYS:
+STT_BattleOddMsg_DAE_SYS: # Debug pop-ups for STT_BattleOddMsg_AE_SYS
   ODDMESSAGE_NO_ASSASSIN: *Txt_BattleMenu_Message_NOEFFECTED_1
   ODDMESSAGE_NO_BADST_AYASIIHIKARI: *Txt_BattleMenu_Message_NOEFFECTED_1
   ODDMESSAGE_NO_BADST_DOWN: *Txt_BattleMenu_Message_NOEFFECTED_1
@@ -135755,7 +135784,7 @@ STT_BattleOddMsg_DAP_LOG:
     zh-Hant: <%sB_LOG_REACTION>但是<%sB_TARGET>沒有被逗笑！
   ODDMESSAGE_NO_YUUSYANOTATE: *Txt_BattleMenu_Message_NOEFFECTED_2_log
   ODDMESSAGE_NO_ZOKUSEI_ALL_PLUS: *Txt_BattleMenu_Message_NOEFFECTED_2_log
-STT_BattleOddMsg_DAP_SYS:
+STT_BattleOddMsg_DAP_SYS: # Debug pop-ups for STT_BattleOddMsg_AP_SYS
   ODDMESSAGE_NO_ASSASSIN: *Txt_BattleMenu_Message_NOEFFECTED_1
   ODDMESSAGE_NO_BADST_AYASIIHIKARI: *Txt_BattleMenu_Message_NOEFFECTED_1
   ODDMESSAGE_NO_BADST_DOWN: *Txt_BattleMenu_Message_NOEFFECTED_1
@@ -201925,17 +201954,17 @@ STT_CareerStoryVer2:
       去聽露仙妲怎麼說吧。
   SYSTXT_CAREER_STORY_SIN1_016: &SYSTXT_CAREER_STORY_SIN1_016
     $comments: |-
-      🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      🟡
+      (02/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_016]`
     de: ""
     en: |-
-      After acquiring the dragon, {PC} descends on
-      Ethene Village and discovers Galapagod in a room hidden under the village.
-      Claws appears there, and Galapagod is the power.
-      It is said that he is a Pegasus who has lost his true form and gone to sleep.
-      In order to restore Galapagod to his true form, he will need Tens Flowers
-      located somewhere on Ethene Island.
+      After acquiring the wyvern, we descended upon Ethene Village, and
+      discovered Galapagod in a room hidden under the village. Claws appeared
+      there, asking us to restore power to the Galapagod. He said that it is the
+      Pegasus whom lost its true form, and is resting. In order to restore the
+      Galapagod to its true form, we will need a Tens Flower located somewhere
+      on Ethene Island.
     es: ""
     fr: ""
     it: ""
@@ -201977,16 +202006,17 @@ STT_CareerStoryVer2:
       泰恩斯之花。
   SYSTXT_CAREER_STORY_SIN1_017: &SYSTXT_CAREER_STORY_SIN1_017
     $comments: |-
-      🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      🟡
+      (03/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_017]`
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_200, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]`
     de: ""
     en: |-
-      {PC} searches for the Tens Flowers to restore Galapagod
-      to its Pegasus form. He is separated by life. {ZOKUGARA}
-      follows {PC}'s {ZOKUGARA}'s footsteps. {ZOKUGARA}
-      spends their life training. We obtained the Shining Tens Flowers left
-      in the Golden Wind Cave.
+      To return the Galapagod to it original Pegasus form, we searched for the
+      Tens Flowers, and {PC} followed in their dearly departed {ZOKUGARA}'s
+      footsteps. Our {ZOKUGARA}, who had spent their life alchemizing, left behind
+      the Shining Tens Flowers in Razea Wind Cave for us to obtain.
     es: ""
     fr: ""
     it: ""
@@ -202021,16 +202051,15 @@ STT_CareerStoryVer2:
       並留在拉澤亞風穴的光輝泰恩斯之花。
   SYSTXT_CAREER_STORY_SIN1_018: &SYSTXT_CAREER_STORY_SIN1_018
     $comments: |-
-      🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      🟡
+      (04/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_018]`
     de: ""
     en: |-
-      With the shining Tens Flowers left behind by {Brother_Name},
-      Galapagod regained his Pegasus form.
-      Pegasus, who called himself the Pegasus Falchion, returned
-      his body to Claws.
-      He was revived. It turned out to be another version of Shinyi.
+      Using the Shining Tens Flower left behind by {Brother_Name},
+      the Galapagod regained its Pegasus form. The Pegasus, who introduced
+      itself as the Pegasus Falchion, returned life to the body that Claws was
+      entrusted with, and it became clear that it was Shini in another form.
     es: ""
     fr: ""
     it: ""
@@ -202065,16 +202094,16 @@ STT_CareerStoryVer2:
       另一個模樣。
   SYSTXT_CAREER_STORY_SIN1_019: &SYSTXT_CAREER_STORY_SIN1_019
     $comments: |-
-      🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      🟡
+      (05/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_019]`
     de: ""
     en: |-
-      Claws sets out on a mission.
-      Pegasus Falchion tells them that he has been watching over
-      the party until now. The time has come.
-      He can use all his power to fight the Great Demon King.
-      Let's go to the Demon Palace to defeat the Great Demon King Madesagora.
+      Claws set out on a journey for their mission---the Pegasus, Falchion,
+      informed us that it was the one watching over {PC} and
+      the others up to now, and that we may use its power to the fullest in the
+      upcoming battle against the Great Demon King. Let's go to the Demonic
+      Illusion Palace to defeat Great Demon King Madesagora.
     es: ""
     fr: ""
     it: ""
@@ -202114,7 +202143,7 @@ STT_CareerStoryVer2:
   SYSTXT_CAREER_STORY_SIN1_020: &SYSTXT_CAREER_STORY_SIN1_020
     $comments: |-
       🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      (06/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_020]`
     de: ""
     en: |-
@@ -202161,7 +202190,7 @@ STT_CareerStoryVer2:
   SYSTXT_CAREER_STORY_SIN1_021: &SYSTXT_CAREER_STORY_SIN1_021
     $comments: |-
       🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      (07/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_021]`
     de: ""
     en: |-
@@ -202208,7 +202237,7 @@ STT_CareerStoryVer2:
   SYSTXT_CAREER_STORY_SIN1_022: &SYSTXT_CAREER_STORY_SIN1_022
     $comments: |-
       🔴
-      (??/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
+      (08/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_022]`
     de: ""
     en: |-
@@ -208609,8 +208638,10 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_COLOSSEUM_SYS_01150:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01150: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01150
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01150
     de: ""
     en: Witch Wars
     es: ""
@@ -208621,10 +208652,12 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 惩罚美魔女双人组
     zh-Hant: 懲罰美魔女雙人組
-  SYSTXT_COLOSSEUM_SYS_01160:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01160: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01160
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01160
     de: ""
-    en: Slime Series
+    en: Super Slime Series
     es: ""
     fr: ""
     it: ""
@@ -208633,8 +208666,10 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 超级史莱姆联盟
     zh-Hant: 超級史萊姆聯盟
-  SYSTXT_COLOSSEUM_SYS_01170:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01170: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01170
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01170
     de: ""
     en: Monster Idols
     es: ""
@@ -208645,8 +208680,10 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 偶像★怪物团
     zh-Hant: 偶像★怪物團
-  SYSTXT_COLOSSEUM_SYS_01180:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01180: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01180
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01180
     de: ""
     en: Workers from Hell
     es: ""
@@ -208657,8 +208694,10 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 地狱工会
     zh-Hant: 地獄工會
-  SYSTXT_COLOSSEUM_SYS_01190:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01190: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01190
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01190
     de: ""
     en: God of Evil Spirits
     es: ""
@@ -208669,8 +208708,10 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 真·恶灵之神
     zh-Hant: 真‧惡靈之神
-  SYSTXT_COLOSSEUM_SYS_01200:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01200: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01200
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01200
     de: ""
     en: Infinite Opponents
     es: ""
@@ -208681,10 +208722,12 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 无限裙带菜
     zh-Hant: 無限裙帶菜
-  SYSTXT_COLOSSEUM_SYS_01210:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01210: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01210
+    $comments: |-
+      🟡
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01210
     de: ""
-    en: Dangerous Dragons
+    en: The Wyverns (EX)
     es: ""
     fr: ""
     it: ""
@@ -208693,8 +208736,10 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 飞龙一行·强
     zh-Hant: 飛龍一行‧強
-  SYSTXT_COLOSSEUM_SYS_01220:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01220: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01220
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01220
     de: ""
     en: Stupendous Soldiers
     es: ""
@@ -208705,8 +208750,10 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 恐怖！巨大杀戮兵器
     zh-Hant: 恐怖！殺戮的巨大兵器
-  SYSTXT_COLOSSEUM_SYS_01230:
-    $comments: 🔴
+  SYSTXT_COLOSSEUM_SYS_01230: &STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01230
+    $comments: |-
+      🔴
+      *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01230
     de: ""
     en: The Three Evils
     es: ""
@@ -208717,18 +208764,7 @@ STT_Colosseum_SYS:
     pt-BR: ""
     zh-Hans: 真·传说中的三恶魔
     zh-Hant: 真‧傳說中的三惡魔
-  SYSTXT_COLOSSEUM_SYS_01240:
-    $comments: 🔴
-    de: ""
-    en: Dark Nebula
-    es: ""
-    fr: ""
-    it: ""
-    ja: ダークネビュラス
-    ko: 다크 네뷸러스
-    pt-BR: ""
-    zh-Hans: 暗黑星云
-    zh-Hant: 暗黑星雲
+  SYSTXT_COLOSSEUM_SYS_01240: *STT_BattleMonsterName.ID_MONSTER_NAME_15004
 STT_CommonItem:
   NAME_ID_ITEM_CASINO_COIN: &NAME_ID_ITEM_CASINO_COIN
     $comments: 🟢
@@ -214190,7 +214226,11 @@ STT_CommonItem:
     zh-Hans: DUMMY
     zh-Hant: DUMMY
   NAME_ID_ITEM_MATERIAL_MADURAITO:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_CommonItem.*_ID_ITEM_MATERIAL_MADURAITO]`
+      see DQMJ1
     de: ""
     en: Darkonium
     es: ""
@@ -214202,12 +214242,14 @@ STT_CommonItem:
     zh-Hans: 赤光结晶
     zh-Hant: 魔鍍礦石
   EXPLANATION_ID_ITEM_MATERIAL_MADURAITO:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_CommonItem.*_ID_ITEM_MATERIAL_MADURAITO]`
     de: ""
     en: |-
-      Sightly crystal
-      with a creepy
-      crimson glow.
+      A mineral originally
+      made from Darkonium
     es: ""
     fr: ""
     it: ""
@@ -214225,7 +214267,10 @@ STT_CommonItem:
       可用來製作
       魔鍍礦製品的礦石
   RUBY_ID_ITEM_MATERIAL_MADURAITO:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_CommonItem.*_ID_ITEM_MATERIAL_MADURAITO]`
     de: ""
     en: ""
     es: ""
@@ -215028,7 +215073,10 @@ STT_CommonItem:
     zh-Hans: DUMMY
     zh-Hant: DUMMY
   NAME_ID_ITEM_MATERIAL_NIJIIRONOOHBU:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_CommonItem.*_ID_ITEM_MATERIAL_NIJIIRONOOHBU]`
     de: Irisierende Kugel
     en: Iridescent Orb
     es: Orbe Iridiscente
@@ -215040,7 +215088,10 @@ STT_CommonItem:
     zh-Hans: 彩虹宝珠
     zh-Hant: 彩虹寶珠
   EXPLANATION_ID_ITEM_MATERIAL_NIJIIRONOOHBU:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_CommonItem.*_ID_ITEM_MATERIAL_NIJIIRONOOHBU]`
     de: ""
     en: |-
       A very valuable
@@ -215062,7 +215113,10 @@ STT_CommonItem:
       十分貴重的
       彩虹寶珠
   RUBY_ID_ITEM_MATERIAL_NIJIIRONOOHBU:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_CommonItem.*_ID_ITEM_MATERIAL_NIJIIRONOOHBU]`
     de: ""
     en: ""
     es: ""
@@ -217478,7 +217532,10 @@ STT_CommonItem:
     zh-Hans: DUMMY
     zh-Hant: DUMMY
   NAME_ID_ITEM_MATERIAL_SINAYAKANAEDA:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_030, STT_CommonItem.*_ID_ITEM_MATERIAL_SINAYAKANAEDA]`
     de: ""
     en: Bendy Branch
     es: ""
@@ -217490,7 +217547,10 @@ STT_CommonItem:
     zh-Hans: 柔韧树枝
     zh-Hant: 柔韌樹枝
   EXPLANATION_ID_ITEM_MATERIAL_SINAYAKANAEDA:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_030, STT_CommonItem.*_ID_ITEM_MATERIAL_SINAYAKANAEDA]`
     de: ""
     en: |-
       Supple stick
@@ -217513,7 +217573,10 @@ STT_CommonItem:
       有如鞭子般柔韌
       有彈性的堅固樹枝
   RUBY_ID_ITEM_MATERIAL_SINAYAKANAEDA:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_030, STT_CommonItem.*_ID_ITEM_MATERIAL_SINAYAKANAEDA]`
     de: ""
     en: ""
     es: ""
@@ -221186,7 +221249,10 @@ STT_CommonItem:
     zh-Hans: DUMMY
     zh-Hant: DUMMY
   NAME_ID_ITEM_RECIPE_ALCHEMY_RENKINJYUTUKENKYUSYUKI:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_CommonItem.*_ID_ITEM_RECIPE_ALCHEMY_RENKINJYUTUKENKYUSYUKI
     de: ""
     en: Alchemy Research Notes
     es: ""
@@ -221199,7 +221265,10 @@ STT_CommonItem:
     zh-Hant: 鍊金術研究手札
   EXPLANATION_ID_ITEM_RECIPE_ALCHEMY_RENKINJYUTUKENKYUSYUKI: *EXPLANATION_ID_ITEM_RECIPE_ALCHEMY
   RUBY_ID_ITEM_RECIPE_ALCHEMY_RENKINJYUTUKENKYUSYUKI:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_CommonItem.*_ID_ITEM_RECIPE_ALCHEMY_RENKINJYUTUKENKYUSYUKI
     de: ""
     en: ""
     es: ""
@@ -243463,9 +243532,12 @@ STT_DaijinamonoItem:
     zh-Hans: yirendeyaoshi
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_ANEKARANOTEGAMI:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
-    en: Sister's Letter
+    en: Big Sister's Letter
     es: ""
     fr: ""
     it: ""
@@ -243475,12 +243547,15 @@ STT_DaijinamonoItem:
     zh-Hans: 来自姐姐的信
     zh-Hant: 姊姊的信
   EXPLANATION_ID_ITEM_DAIJINAMONO_ANEKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: |-
-      Irreplaceable
-      letter from a
-      lost sister.
+      An irreplaceable
+      letter from our lost
+      big sister
     es: ""
     fr: ""
     it: ""
@@ -243501,7 +243576,10 @@ STT_DaijinamonoItem:
       失散的姊姊所留下
       無可取代的信件
   RUBY_ID_ITEM_DAIJINAMONO_ANEKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: ""
     es: ""
@@ -243513,9 +243591,12 @@ STT_DaijinamonoItem:
     zh-Hans: laizijiejiedexin
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_ANIKARANOTEGAMI:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
-    en: Brother's Letter
+    en: Big Brother's Letter
     es: ""
     fr: ""
     it: ""
@@ -243525,12 +243606,15 @@ STT_DaijinamonoItem:
     zh-Hans: 来自哥哥的信
     zh-Hant: 哥哥的信
   EXPLANATION_ID_ITEM_DAIJINAMONO_ANIKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: |-
-      Irreplaceable
-      letter from a
-      lost brother.
+      An irreplaceable
+      letter from our lost
+      big brother
     es: ""
     fr: ""
     it: ""
@@ -243551,7 +243635,10 @@ STT_DaijinamonoItem:
       失散的哥哥所留下
       無可取代的信件
   RUBY_ID_ITEM_DAIJINAMONO_ANIKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: ""
     es: ""
@@ -248440,9 +248527,12 @@ STT_DaijinamonoItem:
     zh-Hans: baiqucaodegen
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_IMOUTOKARANOTEGAMI:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
-    en: Sister's Letter
+    en: Little Sister's Letter
     es: ""
     fr: ""
     it: ""
@@ -248452,12 +248542,15 @@ STT_DaijinamonoItem:
     zh-Hans: 来自妹妹的信
     zh-Hant: 妹妹的信
   EXPLANATION_ID_ITEM_DAIJINAMONO_IMOUTOKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: |-
-      Irreplaceable
-      letter from a
-      lost sister.
+      An irreplaceable
+      letter from our lost
+      little sister
     es: ""
     fr: ""
     it: ""
@@ -248478,7 +248571,10 @@ STT_DaijinamonoItem:
       失散的妹妹所留下
       無可取代的信件
   RUBY_ID_ITEM_DAIJINAMONO_IMOUTOKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: ""
     es: ""
@@ -249160,7 +249256,9 @@ STT_DaijinamonoItem:
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA:
     $comments: |-
-      🟢,
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]`
       Die, The, La, La, Il, A
     de: Glitzernde Zehner-Blume
     en: Shining Tens Flower
@@ -249173,12 +249271,14 @@ STT_DaijinamonoItem:
     zh-Hans: 光辉泰恩斯之花
     zh-Hant: 光輝泰恩斯之花
   EXPLANATION_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]`
     de: ""
     en: |-
-      Mysterious
-      flower dazzling
-      brilliantly.
+      A mysterious flower
+      that shines brilliantly
     es: ""
     fr: ""
     it: ""
@@ -249198,7 +249298,10 @@ STT_DaijinamonoItem:
       發出耀眼光芒的
       神祕花朵
   RUBY_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]`
     de: ""
     en: ""
     es: ""
@@ -249781,8 +249884,12 @@ STT_DaijinamonoItem:
     pt-BR: ""
     zh-Hans: fengyinbaihe
     zh-Hant: DUMMY
-  NAME_ID_ITEM_DAIJINAMONO_KAZENOSINJYU:
-    $comments: 🟡
+  NAME_ID_ITEM_DAIJINAMONO_KAZENOSINJYU: &STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_KAZENOSINJYU
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
+      *STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_KAZENOSINJYU
     de: ""
     en: Wind Pearl
     es: ""
@@ -249794,7 +249901,10 @@ STT_DaijinamonoItem:
     zh-Hans: 风之珍珠
     zh-Hant: 風之珍珠
   EXPLANATION_ID_ITEM_DAIJINAMONO_KAZENOSINJYU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
     de: ""
     en: |-
       A pretty pearl,
@@ -249819,7 +249929,10 @@ STT_DaijinamonoItem:
       伊秀託付的
       美麗珍珠
   RUBY_ID_ITEM_DAIJINAMONO_KAZENOSINJYU:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
     de: ""
     en: ""
     es: ""
@@ -255047,7 +255160,10 @@ STT_DaijinamonoItem:
     zh-Hans: caihongchongyigeban
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: Rainbow Augite
     es: ""
@@ -255059,12 +255175,15 @@ STT_DaijinamonoItem:
     zh-Hans: 七色辉石
     zh-Hant: 七彩輝石
   EXPLANATION_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: |-
       A very expensive gem
       that shines like a
-      rainbow.
+      rainbow
     es: ""
     fr: ""
     it: ""
@@ -255082,7 +255201,10 @@ STT_DaijinamonoItem:
       放射七彩光芒的
       極昂貴寶石
   RUBY_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: ""
     es: ""
@@ -255786,9 +255908,12 @@ STT_DaijinamonoItem:
     zh-Hans: nanrendegulongshui
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_OTOUTOKARANOTEGAMI:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
-    en: Brother's Letter
+    en: Little Brother's Letter
     es: ""
     fr: ""
     it: ""
@@ -255798,12 +255923,15 @@ STT_DaijinamonoItem:
     zh-Hans: 来自弟弟的信
     zh-Hant: 弟弟的信
   EXPLANATION_ID_ITEM_DAIJINAMONO_OTOUTOKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: |-
-      Irreplaceable
-      letter from a
-      lost brother.
+      An irreplaceable
+      letter from our lost
+      little brother
     es: ""
     fr: ""
     it: ""
@@ -255824,7 +255952,10 @@ STT_DaijinamonoItem:
       失散的弟弟所留下
       無可取代的信件
   RUBY_ID_ITEM_DAIJINAMONO_OTOUTOKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
     de: ""
     en: ""
     es: ""
@@ -257337,8 +257468,13 @@ STT_DaijinamonoItem:
     pt-BR: ""
     zh-Hans: lianjinfu
     zh-Hant: DUMMY
-  NAME_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE:
-    $comments: 🟢, see `STT_Main_UI.SYSTXT_Main_UI_10090`
+  NAME_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE: &STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE]`
+      see `STT_Main_UI.SYSTXT_Main_UI_10090`
+      *STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE
     de: Alchemie-Topf
     en: Alchemy Pot
     es: Pote de Alquimia
@@ -257350,9 +257486,14 @@ STT_DaijinamonoItem:
     zh-Hans: 炼金釜
     zh-Hant: 鍊金鍋
   EXPLANATION_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE]`
     de: ""
-    en: ""
+    en: |-
+      An Alchemy Pot that
+      our sibling left to us
     es: ""
     fr: ""
     it: ""
@@ -257372,7 +257513,10 @@ STT_DaijinamonoItem:
       兄弟姊妹留下的
       鍊金鍋
   RUBY_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE]`
     de: ""
     en: ""
     es: ""
@@ -257433,9 +257577,12 @@ STT_DaijinamonoItem:
     zh-Hans: pingguopi
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_010, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO]`
     de: ""
-    en: Gift to Lyriol
+    en: Gift for Lyriol
     es: ""
     fr: ""
     it: ""
@@ -257445,12 +257592,15 @@ STT_DaijinamonoItem:
     zh-Hans: 送给莉莉奥尔的礼物
     zh-Hant: 送給莉莉奧的禮物
   EXPLANATION_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_010, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO]`
     de: ""
     en: |-
       A small box Isshou
       gave us for his
-      daughter, Lyriol.
+      daughter, Lyriol
     es: ""
     fr: ""
     it: ""
@@ -257471,7 +257621,10 @@ STT_DaijinamonoItem:
       伊秀送給女兒
       莉莉奧的小盒子
   RUBY_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_010, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO]`
     de: ""
     en: ""
     es: ""
@@ -271986,18 +272139,7 @@ STT_EventMonsterName_2nd: #pakchunk2-{PLATFORM}.utoc/Game/Content/DLC/Ver2/Strin
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  AQ_019_2:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: トマホーガー
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  AQ_019_2: *STT_BattleMonsterName.ID_MONSTER_NAME_14504
   AQ_019_3:
     $comments: 🟡
     de: ""
@@ -272362,81 +272504,15 @@ STT_EventMonsterName_2nd: #pakchunk2-{PLATFORM}.utoc/Game/Content/DLC/Ver2/Strin
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  MQ_025_3:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 魔導鬼ベゼブー
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  MS_2_3_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: ワイルドフォビズム
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  MS_2_3_2:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: エビルキュビズム
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  MS_2_3_3:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: ダークレアリズム
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  MS_2_3_4:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 魔元帥ゼルドラド
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  MQ_025_3: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211
+  MS_2_3_1: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0520
+  MS_2_3_2: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0521
+  MS_2_3_3: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0522
+  MS_2_3_4: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0440
   MS_2_4_1: *STT_NpcInfo.NAME_NPC_02050
   MS_2_4_2: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0415
   MS_2_4_3: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0525
-  KQ_138_1:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: ビッグバン岩
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  KQ_138_1: *STT_BattleMonsterName.ID_MONSTER_NAME_07209
   HQ_001_2_1: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0036
   HQ_001_2_2:
     $comments: |-
@@ -272453,126 +272529,16 @@ STT_EventMonsterName_2nd: #pakchunk2-{PLATFORM}.utoc/Game/Content/DLC/Ver2/Strin
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  NCOL_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: ダークネビュラス
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: アイドル★モンスターズ
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_03:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: おしおき美魔女コンビ
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_04:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 地獄の労働組合
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_05:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 飛竜たち・強
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_06:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 超スライム連合
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_07:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 恐怖！殺りくの巨大兵器
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_08:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 真・悪霊の神々
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_09:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 真・伝説の三悪魔
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  NCOL_10:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: 無限のわかめ
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  NCOL_01: *STT_BattleMonsterName.ID_MONSTER_NAME_15004
+  NCOL_02: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01170
+  NCOL_03: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01150
+  NCOL_04: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01180
+  NCOL_05: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01210
+  NCOL_06: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01160
+  NCOL_07: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01220
+  NCOL_08: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01190
+  NCOL_09: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01230
+  NCOL_10: *STT_Colosseum_SYS.SYSTXT_COLOSSEUM_SYS_01200
   QUESTION_3:
     $comments: 🟢
     de: ""
@@ -328745,14 +328711,18 @@ STT_LoadingTips:
       推測出大魔王馬德沙葛拉的企圖，
       使勇者們磨練出打倒大魔王的力量。
   SYSTXT_TIPS_MESSAGE_ZINBUTSUSYOKAI_01000:
-    $comments: 🔴
+    $comments: |-
+      🔴
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_000, STT_NpcInfo.NAME_NPC_01607]`
     de: ""
     en: |-
-      A man who lived in the town of
-      Narvia with his daughter Lilior.
-      He has a caring personality, such as letting fallen travelers live in his home and
-      bequeathing an alchemy cauldron that has been passed down through the family for generations.
-      Currently, he lives alone on Slea Beach, a little far from town.
+      A man who lived in Narubia with his daughter, Lyriol.
+      He has a caring personality, such as letting fallen travelers
+      live in his home and bequeathing an alchemy cauldron
+      that has been passed down through the family for
+      generations. Currently, he lives alone on Surea Beach,
+      a little far from town.
     es: ""
     fr: ""
     it: ""
@@ -328789,16 +328759,20 @@ STT_LoadingTips:
       現在似乎獨自居住在距離市鎮
       有些距離的蘇勒亞海岸。
   SYSTXT_TIPS_MESSAGE_ZINBUTSUSYOKAI_01010:
-    $comments: 🔴
+    $comments: |-
+      🔴
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_???
+      , STT_NpcInfo.NAME_NPC_01608]`
     de: ""
     en: |-
-      Daughter of alchemist Issho. She
-      had Kafrizz Fever and once
-      her life was in danger. She
-      Thanks to the medicine made by a traveler who appeared in the town, she
-      saved her life. Once she
-      recovered, she supported her benefactor's activities and
-      continued to do so for several decades.
+      Daughter of the alchemist, Isshou. She once had the
+      Kafrizz Fever which endangered her life. Thanks to the
+      medicine made by a traveler who appeared in the town,
+      she survived. Once she recovered, she supported her
+      benefactor's activities and continued to do so for several
+      decades.
     es: ""
     fr: ""
     it: ""
@@ -328835,13 +328809,18 @@ STT_LoadingTips:
       恢復健康後為了支持恩人的行動
       而幫助對方長達數十年。
   SYSTXT_TIPS_MESSAGE_ZINBUTSUSYOKAI_01020:
-    $comments: 🔴
+    $comments: |-
+      🔴
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_???
+      , STT_NpcInfo.NAME_NPC_02190]`
     de: ""
     en: |-
-      In the past, her name was Lilior.
-      A nun who lives in a monastery on Made Island.
-      She took refuge on
-      Made Island decades ago to protect herself from her pursuers.
+      In the past, her name was Lyriol. Now, a nun who lives
+      in the monastery on Made Island. She took refuge on
+      Made Island decades ago to protect herself from her
+      pursuers.
     es: ""
     fr: ""
     it: ""
@@ -328867,15 +328846,17 @@ STT_LoadingTips:
       數十年前為逃避追捕者的迫害
       而來到馬戴島避難。
   SYSTXT_TIPS_MESSAGE_ZINBUTSUSYOKAI_01030:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_000, STT_NpcInfo.NAME_NPC_02191]`
     de: ""
     en: |-
-      A being created via alchemy. After guiding the
-      person who brought the Wind Pearl to the Shining
-      Tens Flower, she was given the mission to hand
-      over the used alchemy pot to that person. After
-      completing her duties, she seems to want to take
-      a relaxing nap.
+      A being created via alchemy. After guiding the bringer
+      of the Wind Pearl to the Shining Tens Flower, she was
+      given the mission to hand over the used alchemy pot to
+      that person. After completing her duties, she seems to
+      want to take a relaxing nap.
     es: ""
     fr: ""
     it: ""
@@ -329310,11 +329291,13 @@ STT_LoadingTips:
       與勇者公主安露西亞和其盟友
       一同為了打倒大魔王發揮力量。
   SYSTXT_TIPS_MESSAGE_ZINBUTSUSYOKAI_01140:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
     en: |-
-      A wandering sage whose name is included in the crown of wisdom.
-      His hobby is traveling to stations on the five continents on the Ark of the Earth and eating the famous dishes of each region.
+      The Wandering Sage of the Crown of Wisdom.
+      His hobby is traveling to stations on the five continents on
+      the Ark of the Earth and eating the famous dishes of each
+      region.
     es: ""
     fr: ""
     it: ""
@@ -329975,7 +329958,10 @@ STT_LoadingTips:
     zh-Hans: 人物介绍：白龙
     zh-Hant: 人物介紹：白龍
   SYSTXT_TIPS_TITLE_HANA:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_000, STT_NpcInfo.NAME_NPC_02191]`
     de: 'Profil: Hana'
     en: 'Profile: Hana'
     es: 'Perfil: Hana'
@@ -330131,7 +330117,10 @@ STT_LoadingTips:
     zh-Hans: 人物介绍：城主达斯顿
     zh-Hant: 人物介紹：城主達斯頓
   SYSTXT_TIPS_TITLE_KAGAYAKUTENSUNOHANA:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]`
     de: 'Glossar: Die Glitzernde Zehner-Blume'
     en: 'Glossary: The Shining Tens Flower'
     es: 'Glosario: La Flor Reluciente Decenasa'
@@ -364957,12 +364946,18 @@ STT_Monster_Tips1_ver1:
       降低對方攻擊力的
       螳螂殺手。
       會潛入暗夜之中襲擊旅行者。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_12502:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_12502: &STT_Monster_Tips1_ver1.SYSTXT_MONSTER_TIPS1_MONSTER_NO_12502
+    $comments: |-
+      🔴
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_12502]`
+      *STT_Monster_Tips1_ver1.SYSTXT_MONSTER_TIPS1_MONSTER_NO_12502
     de: ""
     en: |-
-      An insect with a colorful body equipped with flash grenades and cannons.
-      It also has an anger radar that locks on to enemies that react.
+      An insect with a colorful body
+      equipped with flash grenades and
+      cannons. It also has an anger radar
+      that locks on to enemies that react.
     es: ""
     fr: ""
     it: ""
@@ -381557,14 +381552,17 @@ STT_Monster_Tips2_ver1:
       就算黑夜裡也能看到
       在漆黑地面上爬的螞蟻。
       以超高性能的夜視能力為榮。
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_12502:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_12502: &STT_Monster_Tips2_ver1.SYSTXT_MONSTER_TIPS2_MONSTER_NO_12502
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_12502]`
+      *STT_Monster_Tips2_ver1.SYSTXT_MONSTER_TIPS2_MONSTER_NO_12502
     de: ""
     en: |-
-      Because of his brightly colored appearance and
-      proud behavior, he is called the
-      Rainbow Emperor and
-      is feared.
+      Because of its brightly colored
+      appearance and proud behavior, it is
+      feared as the "Rainbow Emperor".
     es: ""
     fr: ""
     it: ""
@@ -389641,12 +389639,16 @@ STT_Monster_Tips1_ver2:
       會以籠罩在身上的毒煙
       將周遭的敵人逼入絕境。
   SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0211:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211]`
     de: ""
     en: |-
-      A magical demon clan whose mission is to erase all
-      tens flowers from this world.
-      He and Bedler are cousins.
+      From a sorcerer demon clan whose
+      mission is to erase all Tens Flowers
+      from this world. He and Bedora are
+      cousins.
     es: ""
     fr: ""
     it: ""
@@ -396021,13 +396023,17 @@ STT_Monster_Tips2_Ver2:
       因此不具有自我的意志，
       只會聽從艾伊德斯的命令。
   SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0211:
-    $comments: 🔴
+    $comments: |-
+      🔴
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211]`
     de: ""
     en: |-
-      I was
-      competing with my cousin, the magic demon Bedlar, to see which one would destroy the Tenth Flower.
-      He was one step ahead, and
-      I was feeling panicked inside.
+      Had been competing with its cousin,
+      Sorcerer Bedora, to see which one
+      would destroy the Tens Flower.
+      He was one step ahead, and I was
+      feeling panicked inside.
     es: ""
     fr: ""
     it: ""
@@ -417301,7 +417307,10 @@ STT_NpcInfo:
     zh-Hans: 冥兽王内尔格尔
     zh-Hant: 冥獸王內爾格爾
   NAME_NPC_01607:
-    $comments: 🟢, M
+    $comments: |-
+      🟢, M
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_000, STT_NpcInfo.NAME_NPC_01607]`
     de: Isshou
     en: Isshou
     es: Isshou
@@ -417313,7 +417322,10 @@ STT_NpcInfo:
     zh-Hans: 伊西奥
     zh-Hant: 伊秀
   NAME_NPC_01608:
-    $comments: 🟢, F
+    $comments: |-
+      🟢, F
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_040, STT_NpcInfo.NAME_NPC_01608]`
     de: Lyriol
     en: Lyriol
     es: Lyriol
@@ -417940,18 +417952,7 @@ STT_NpcInfo:
     pt-BR: Shururu
     zh-Hans: 谢露露
     zh-Hant: 謝露露
-  NAME_NPC_01666:
-    $comments: 🟢, N
-    de: Alchemie-Topf
-    en: Alchemy Pot
-    es: Pote de Alquimia
-    fr: Pot d'Alchimie
-    it: Vaso dell'Alchimia
-    ja: 錬金釜
-    ko: 연금 가마솥
-    pt-BR: Pote para Alquimia
-    zh-Hans: 炼金釜
-    zh-Hant: 鍊金鍋
+  NAME_NPC_01666: *STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_RENKINGAMA_BROTHRE
   NAME_NPC_01667:
     $comments: 🔴, F
     de: ""
@@ -422215,20 +422216,7 @@ STT_NpcInfo:
     pt-BR: O Encapuzado
     zh-Hans: 兜帽男子
     zh-Hant: 兜帽男子
-  NAME_NPC_02044:
-    $comments: |-
-      🟢, N
-      Der,El,Le,Il,O
-    de: Dämonenmarschall Zeldrad
-    en: Marshal Zeldrad
-    es: Mariscal Demonio Zeldrad
-    fr: Maréchal Démon Zeldrad
-    it: Maresciallo Demone Zeldrad
-    ja: 魔元帥ゼルドラド
-    ko: 마원수 젤도라도
-    pt-BR: Marechal Demônio Zeldrad
-    zh-Hans: 魔元帅杰尔德莱德
-    zh-Hant: 魔元帥傑爾德萊德
+  NAME_NPC_02044: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0440
   NAME_NPC_02045:
     $comments: 🟢, F
     de: Weise Lushenda
@@ -424237,7 +424225,11 @@ STT_NpcInfo:
     zh-Hans: 萨鲁法
     zh-Hant: 薩爾法
   NAME_NPC_02190:
-    $comments: 🟢, F
+    $comments: |-
+      🟢, F
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r7011]`
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_040, STT_NpcInfo.NAME_NPC_02190]`
     de: Mutter Lione
     en: Mother Lione
     es: Madre Lione
@@ -424249,15 +424241,18 @@ STT_NpcInfo:
     zh-Hans: 修道院长莉欧涅
     zh-Hant: 修道院院長莉奧涅
   NAME_NPC_02191:
-    $comments: 🔴, N
-    de: ""
-    en: Paper Shop Hanasato
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢, N
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_000, STT_NpcInfo.NAME_NPC_02191]`
+    de: Hana
+    en: Hana
+    es: Hana
+    fr: Hana
+    it: Hana
     ja: ハナ
     ko: 하나
-    pt-BR: ""
+    pt-BR: Hana
     zh-Hans: 花花
     zh-Hant: 花花
   NAME_NPC_02192:
@@ -425187,18 +425182,7 @@ STT_NpcInfo:
     pt-BR: ""
     zh-Hans: 碧莉卡
     zh-Hant: 碧莉卡
-  NAME_NPC_02269:
-    $comments: 🔴, N
-    de: ""
-    en: Sorcery Demon Bezebu
-    es: ""
-    fr: ""
-    it: ""
-    ja: 魔導鬼ベゼブー
-    ko: 마도귀 베제부
-    pt-BR: ""
-    zh-Hans: 魔导鬼贝泽布
-    zh-Hant: 魔導鬼別西布
+  NAME_NPC_02269: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211
   NAME_NPC_02270:
     $comments: 🔴, N
     de: ""
@@ -429663,15 +429647,18 @@ STT_NpcInfo:
     zh-Hans: ""
     zh-Hant: ""
   NAME_NPC_02633:
-    $comments: 🔴, F
-    de: ""
+    $comments: |-
+      🟢, F
+      (02/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
+      see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_016, STT_NpcInfo.NAME_NPC_02191]`
+    de: Miiche
     en: Miiche
-    es: ""
-    fr: ""
-    it: ""
+    es: Miiche
+    fr: Miiche
+    it: Miiche
     ja: ミイチェ
     ko: 미이체
-    pt-BR: ""
+    pt-BR: Miiche
     zh-Hans: 蜜恰
     zh-Hant: 蜜雀
   NAME_NPC_02634:
@@ -429867,44 +429854,52 @@ STT_NpcInfo:
     zh-Hans: 达依拉
     zh-Hant: 黛菈
   NAME_NPC_02650:
-    $comments: 🔴, F
-    de: ""
-    en: Lysa
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢, F
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r7011]`
+    de: Liza
+    en: Liza
+    es: Liza
+    fr: Liza
+    it: Liza
     ja: ライサ
     ko: 라이사
-    pt-BR: ""
+    pt-BR: Liza
     zh-Hans: 萨伊拉
     zh-Hant: 萊薩
   NAME_NPC_02651:
-    $comments: 🔴, F
-    de: ""
+    $comments: |-
+      🟢, F
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r7011]`
+    de: Neera
     en: Neera
-    es: ""
-    fr: ""
-    it: ""
+    es: Neera
+    fr: Neera
+    it: Neera
     ja: ネエラ
     ko: 네엘라
-    pt-BR: ""
+    pt-BR: Neera
     zh-Hans: 妮艾拉
     zh-Hant: 妮艾拉
   NAME_NPC_02652:
-    $comments: 🔴, F
-    de: ""
+    $comments: |-
+      🟢, F
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r7011]`
+    de: Giral
     en: Giral
-    es: ""
-    fr: ""
-    it: ""
+    es: Giral
+    fr: Giral
+    it: Giral
     ja: ジーラル
     ko: 시랄
-    pt-BR: ""
+    pt-BR: Giral
     zh-Hans: 吉拉露
     zh-Hant: 吉拉兒
   NAME_NPC_02653:
     $comments: |-
       🟢, N
+      (03/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
+      see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_017]`
       (270) SYSTEXT_QUESTLIST_NAME_MQ_010_1 [ The Woven Bonds of Courage ] { Main Story }
       see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_010_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_010_1_010, STT_NpcInfo.NAME_NPC_02653]`
     de: Der Pegasus, Falchion
@@ -432230,17 +432225,19 @@ STT_NpcInfo:
     zh-Hant: 艾麗奇
   NAME_NPC_02837:
     $comments: |-
-      🔴, M
+      🟢, M
       (02/??) Story of the Land of Overlapping Fates [ Pendulum of Fate ] { Main Story }
-      see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_002, STT_NpcInfo.NAME_NPC_02837]`
-    de: ""
-    en: Sarmark
-    es: ""
-    fr: ""
-    it: ""
+      see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_002]`
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_010, STT_NpcInfo.NAME_NPC_02837]`
+    de: Salmar
+    en: Salmar
+    es: Salmar
+    fr: Salmar
+    it: Salmar
     ja: サルマー
     ko: 살마
-    pt-BR: ""
+    pt-BR: Salmar
     zh-Hans: 萨尔玛
     zh-Hant: 薩爾瑪
   NAME_NPC_02838:
@@ -434826,20 +434823,7 @@ STT_NpcInfo:
     zh-Hans: 佩西
     zh-Hant: 佩西
   NAME_NPC_03046: *ID_MONSTER_NAME_15406
-  NAME_NPC_03047:
-    $comments: |-
-      🟢, N
-      (284)
-    de: Tomahawk
-    en: Tomahawk
-    es: Tomahawk
-    fr: Tomahawk
-    it: Tomahawk
-    ja: トマホーガー
-    ko: 토마호거
-    pt-BR: Tomahawk
-    zh-Hans: 战斧恐龙
-    zh-Hant: 斧鉞恐龍
+  NAME_NPC_03047: *STT_BattleMonsterName.ID_MONSTER_NAME_14504
   NAME_NPC_03048:
     $comments: 🔴, F
     de: ""
@@ -449867,7 +449851,7 @@ STT_NpcInfo:
     pt-BR: ""
     zh-Hans: 巴尔巴德斯
     zh-Hant: 巴爾拔托斯
-  NAME_NPC_04304: *ID_MONSTER_NAME_07209
+  NAME_NPC_04304: *STT_BattleMonsterName.ID_MONSTER_NAME_07209
   NAME_NPC_04305: *ID_MONSTER_NAME_00100
   NAME_NPC_04306:
     $comments: 🔴, N
@@ -477047,18 +477031,7 @@ STT_NpcInfo:
     pt-BR: ""
     zh-Hans: 龙炎石
     zh-Hant: 龍炎石
-  NAME_NPC_06598:
-    $comments: 🔴, N
-    de: ""
-    en: Wind Pearl
-    es: ""
-    fr: ""
-    it: ""
-    ja: 風の真珠
-    ko: 바람의 진주
-    pt-BR: ""
-    zh-Hans: 风之珍珠
-    zh-Hant: 風之珍珠
+  NAME_NPC_06598: *STT_DaijinamonoItem.NAME_ID_ITEM_DAIJINAMONO_KAZENOSINJYU
   NAME_NPC_06599:
     $comments: 🔴, N
     de: ""
@@ -663668,8 +663641,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      The Galapagod was Pegasus... Had Claws not explained it,
-      I definitely wouldn't have realized...
+      The Galapagod was Pegasus...... If Claws had not
+      explained it, I definitely wouldn't have realized......
     es: ""
     fr: ""
     it: ""
@@ -663696,8 +663669,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      I like the current turtle even though it seems useless!
-      Is it no good as it is now!?
+      I like the way the current turtle is---all useless-like
+      though, y'know! As it is now, ain't it good, yeah!?
     es: ""
     fr: ""
     it: ""
@@ -663724,8 +663697,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      To return the turtle to Pegasus
-      Find the lost Tens Flower...
+      To restore the Galapagod back to Pegasus, we must
+      search for the lost Tens Flower......
     es: ""
     fr: ""
     it: ""
@@ -663762,8 +663735,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      The guardian deity of your hometown, the Turtle, was
-      the current form of Pegasus...
+      The guardian deity of your hometown, the Galapagod,
+      was the Pegasus' current form, was it......
     es: ""
     fr: ""
     it: ""
@@ -663816,7 +663789,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       ...It's not {pc}'s fault, but it is {pc}'s
-      sibling, so I guess we have no choice but to settle it
+      sibling's, so I guess we have no choice but to settle it
       ourselves, y'know.
     es: ""
     fr: ""
@@ -663841,11 +663814,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_467_10_1_2:
     $comments: |-
       🟡
-      {"QuestNo":467,"QuestCounter_Start":10,"QuestCounter_End":19,"Listener":"COMPANION_MAIYU"}
+      {"QuestNo":467,"QuestCounter_Start":10,"QuestCounter_End":19,"Listener":"COMPANION_FUURA"}
     de: ""
     en: |-
       Hearing Mr. Isshou's story, your sibling was amazing,
-      weren't they...
+      weren't they......
     es: ""
     fr: ""
     it: ""
@@ -663869,8 +663842,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       We were supposed to come to look for the Tens Flower,
-      but... We're cleaning up {pc}'s sibling's
-      mess...
+      but...... we're cleaning up {pc}'s sibling's mess......
     es: ""
     fr: ""
     it: ""
@@ -663897,9 +663869,9 @@ STT_PT_Talk:
       {"QuestNo":467,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      Old man Isshou was pissed, wasn't he? Well, seems we
-      have no choice, but to bring him the Rainbow Augite
-      for payment.
+      Old man Isshou was pissed, huh? Well, seems we have
+      no choice, but to bring him the Rainbow Augite for
+      payment.
     es: ""
     fr: ""
     it: ""
@@ -663926,8 +663898,8 @@ STT_PT_Talk:
       {"QuestNo":467,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      It's {pc}'s sibling, and yet he gets angry
-      with {pc} instead---that's wrong, y'know.
+      It's {pc}'s sibling, and yet he gets angry with
+      {pc} instead---that's wrong, y'know.
     es: ""
     fr: ""
     it: ""
@@ -663978,9 +663950,9 @@ STT_PT_Talk:
       {"QuestNo":467,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      We're tryin' ta meet Former Junkie #2's siblin',
-      ain't we! I wonder what the heck kinda lovely mess
-      they'll cause us, y'know!
+      We're tryin' ta meet Former Junkie #2's siblin', ain't we!
+      I wonder what the heck kinda lovely mess they'll cause
+      us, y'know!
     es: ""
     fr: ""
     it: ""
@@ -664008,7 +663980,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       Mr. Isshou's anger is understandable, however, as for
-      {pc} recompensing for the damages...
+      {pc} recompensing for the damages......
     es: ""
     fr: ""
     it: ""
@@ -664036,8 +664008,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       I wish there were some other method, but for now,
-      it may be better to locate the gem and give it to
-      him, is it not.
+      it may be better to locate the gem and give it to him,
+      would it not.
     es: ""
     fr: ""
     it: ""
@@ -664064,8 +664036,8 @@ STT_PT_Talk:
       {"QuestNo":467,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      I knew you had a sibling, you know. Something somehow
-      just told me.
+      I knew you had a sibling, you know. Something just
+      told me.
     es: ""
     fr: ""
     it: ""
@@ -664088,9 +664060,9 @@ STT_PT_Talk:
       {"QuestNo":467,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      Because... When I'm talking with you—I can't clearly
-      put it into words, but—I get the feeling that I'm
-      talking to my sibling.
+      Because...... when I'm talking with you---I can't clearly
+      put it into words, but---I get a feeling that I'm talking
+      to my sibling.
     es: ""
     fr: ""
     it: ""
@@ -664165,8 +664137,8 @@ STT_PT_Talk:
       {"QuestNo":467,"QuestCounter_Start":20,"QuestCounter_End":199,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      Rainbow Augite... A gem this pretty has to take care of
-      the damages, y'know.
+      Rainbow Augite...... A gem this pretty has to take care
+      of the damages, y'know.
     es: ""
     fr: ""
     it: ""
@@ -664245,8 +664217,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       This gem's standin' in for the trouble-money, yeah?
-      The word, "trouble", I'm not disagreein' wit', but
-      this sparklin' stone—I ain't interested!
+      The word, "trouble", I'm not disagreein' wit', but as for
+      this sparklin' stone---I ain't interested!
     es: ""
     fr: ""
     it: ""
@@ -664303,8 +664275,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       We've obtained Mr. Isshou's trouble-money. With that,
-      will he tell us something about {pc}'s
-      sibling, I wonder?
+      will he tell us something about {pc}'s sibling,
+      I wonder?
     es: ""
     fr: ""
     it: ""
@@ -664542,10 +664514,12 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_10_1_1:
     $comments: |-
       🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_010, STT_NpcInfo.NAME_NPC_00091]`
       {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      You never know when a person's life will end...
+      You never know when a person's life will end......
     es: ""
     fr: ""
     it: ""
@@ -664597,7 +664571,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       For the sake of Isshou's old man, let's somehow find
-      {pc}'s siblings...
+      {pc}'s sibling and Lyriol......
     es: ""
     fr: ""
     it: ""
@@ -664624,8 +664598,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      It happened 60 years ago, but...
-      It seems like it's still a difficult story...
+      It happened 60 years ago, huh...... Seems like it's still a
+      story that hurts him though......
     es: ""
     fr: ""
     it: ""
@@ -664648,7 +664622,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      {pc}, let's get Isshou meet his daughter!
+      {pc}, let's get Isshou to meet his daughter!
     es: ""
     fr: ""
     it: ""
@@ -664674,8 +664648,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      I'm sad that I won't be able to see my family for a
-      long time!
+      Not seeing family for a long time like that is lonely!
     es: ""
     fr: ""
     it: ""
@@ -664698,8 +664671,9 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      Chiri has become a great person, but if I never see
-      you again, will I regret when I die?
+      Chiri's become an outstandin' person, but if we never
+      happened ta see each other again, would I regret that
+      when I die?
     es: ""
     fr: ""
     it: ""
@@ -664723,9 +664697,9 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_10_4_2:
     $comments: |-
       🟡
-      {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Listener":"COMPANION_DASUTON"}
+      {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Listener":"COMPANION_FUURA"}
     de: ""
-    en: You will definitely regret it!
+    en: YOU WOULD ABSOLUTELY REGRET IT!
     es: ""
     fr: ""
     it: ""
@@ -664740,9 +664714,9 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      It's heartbreaking that I won't be able to see my
-      family until I die. I feel for my family. I want to
-      fulfill Mr. Isshou's request.
+      It is heartbreaking that I shall not be able to see my
+      family until I die. Thinking of my family, I wish to
+      grant Mr. Isshou's request.
     es: ""
     fr: ""
     it: ""
@@ -664766,11 +664740,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_10_5_2:
     $comments: |-
       🟡
-      {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Listener":"COMPANION_RAGUASU"}
+      {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Listener":"COMPANION_FUURA"}
     de: ""
     en: |-
-      I will interview Mr. Isshou in the Gran Zedora
-      Kingdom so that he will not regret it!
+      I don't want Mr. Isshou to have regrets either, so let's
+      interview people in Gran Zedora Kingdom, okay!
     es: ""
     fr: ""
     it: ""
@@ -664798,7 +664772,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       60 years ago, Mr. Flask lived in Gran Zedora Castle
-      Town... First, let's ask him about that person.
+      Town...... First, let's try asking about about that person,
+      okay.
     es: ""
     fr: ""
     it: ""
@@ -664824,7 +664799,8 @@ STT_PT_Talk:
       🟡
       {"QuestNo":468,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
-    en: It's okay. I'm sure someone knows something.
+    en: |-
+      It'll be fine. I'm sure that someone knows something.
     es: ""
     fr: ""
     it: ""
@@ -664847,9 +664823,9 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      It was unfortunate that Mr. Flask, who was my
-      reliable friend, had passed away, but I was able to
-      hear some useful information from Mr. Salmar.
+      It was unfortunate that Mr. Flask, who was his
+      reliable friend, had passed away, but we were able to
+      hear some useful information from Salmar.
     es: ""
     fr: ""
     it: ""
@@ -664873,10 +664849,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_20_1_2:
     $comments: |-
       🟡
-      {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Listener":"COMPANION_MAIYU"}
+      {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Listener":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      It would be nice if Daira remembered the past...
+      I hope that Daira person remembers about the past
+      though......
     es: ""
     fr: ""
     it: ""
@@ -664899,8 +664876,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      I thought {pc}'s siblings and Lyriol were
-      bastards for sure, but...
+      I was thinking {pc}'s sibling and Lyriol were
+      for sure good-for-nothing people, but......
     es: ""
     fr: ""
     it: ""
@@ -664926,7 +664903,7 @@ STT_PT_Talk:
       🟡
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_HYUZA"}
     de: ""
-    en: Maybe they're a nice guy.
+    en: Surprisingly, they may be a good lot, huh.
     es: ""
     fr: ""
     it: ""
@@ -664941,7 +664918,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      Mr. Flask passed away, y'know. Mr. Isshou must be sad...
+      Mr. Flask passed away, y'know. Mr. Isshou will
+      probably be sad, huh......
     es: ""
     fr: ""
     it: ""
@@ -664964,8 +664942,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      Wuz your siblin' an excellent guy who also helped
-      others?
+      Yer siblin' was an outstandin' person who even helped
+      others, yeah?
     es: ""
     fr: ""
     it: ""
@@ -664988,9 +664966,9 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      You're betraying my expectations by making me think
-      ya're junky.  You look exactly like someone!
-      Hey, are you the former Junkie #2?
+      Makin' me think they're junky, 'n' then subvertin' my
+      expectations---just like a certain someone, ain't they!
+      Eh, Former Junkie #2?
     es: ""
     fr: ""
     it: ""
@@ -665017,9 +664995,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      Mr. Flask had passed away, but his grandson,
-      Mr. Salmer, knew the story of that time, which was
-      helpful.
+      Mr. Flask had passed away, but his grandson, Salmer,
+      was aware of that time's story, which was helpful.
     es: ""
     fr: ""
     it: ""
@@ -665046,9 +665023,9 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      It was 60 years ago after all... I might be lucky if there
-      were other people who seemed to remember what happened
-      back then.
+      It was 60 years ago after all...... We would be lucky if
+      there were other people who seemed to remember
+      what happened back then.
     es: ""
     fr: ""
     it: ""
@@ -665075,7 +665052,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      To think they had the power to save that many people...
+      To think they had power to save that many people......
       Siblings that take after each other, y'know.
     es: ""
     fr: ""
@@ -665100,9 +665077,9 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_30_1_2:
     $comments: |-
       🟡
-      {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Listener":"COMPANION_MAIYU"}
+      {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Listener":"COMPANION_FUURA"}
     de: ""
-    en: A respectable, lovely, sibling, aren't they!
+    en: A respectable, lovely sibling, aren't they!
     es: ""
     fr: ""
     it: ""
@@ -665117,7 +665094,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      {pc}'s sibling was a skilled alchemist, huh...
+      {pc}'s sibling was a skilled alchemist, huh......
     es: ""
     fr: ""
     it: ""
@@ -665141,8 +665118,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       Since they alchemized the Kafrizz Fever cure, they
-      saved lots of people, right? Great people, aren't
-      they.
+      saved lots of people, right? Great people, huh.
     es: ""
     fr: ""
     it: ""
@@ -665194,8 +665170,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       It seems they were persistently chasing Lyriol and
-      them across the sea, so are those two still safe, I
-      wonder...
+      <kyodai> across the sea---so are those two still safe,
+      I wonder......
     es: ""
     fr: ""
     it: ""
@@ -665219,9 +665195,10 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_30_3_3:
     $comments: |-
       🟡
-      {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Listener":"COMPANION_FUURA"}
+      {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Listener":"COMPANION_HYUZA"}
     de: ""
-    en: I feel like, even now, they're alive and well.
+    en: |-
+      I feel like, even now, they're alive and well though.
     es: ""
     fr: ""
     it: ""
@@ -665244,8 +665221,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      Former Junkie #2's sibling was some hopeless, helpful
-      person!
+      Former Junkie #2's sibling wuz some hopeless, helpful
+      person, ain't they!
     es: ""
     fr: ""
     it: ""
@@ -665273,7 +665250,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       The impression I got when the old man told us 'bout
-      the trouble-money—I could've fallen in love!
+      the trouble-money---I could've fallen in love!
     es: ""
     fr: ""
     it: ""
@@ -665297,8 +665274,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       Could {pc}'s sibling and Lyriol ability to
-      alchemize the cure have come from their plant research,
-      do you think...?
+      alchemize a cure have come from their botany research,
+      do you think......?
     es: ""
     fr: ""
     it: ""
@@ -665325,9 +665302,9 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      The suspcious men that were following {pc}'s
-      sibling and Lyriol may not have been able to find
-      their whereabouts, you know.
+      The suspcious man that was following {pc}'s
+      sibling and Lyriol may not have been able to find their
+      whereabouts, you know.
     es: ""
     fr: ""
     it: ""
@@ -665378,8 +665355,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":30,"QuestCounter_End":39,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      No need to rush, let's try searching based on the
-      info we have so far.
+      No need to rush, let's try searching based on the info
+      we have so far.
     es: ""
     fr: ""
     it: ""
@@ -665427,7 +665404,7 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_40_1_2:
     $comments: |-
       🟡
-      {"QuestNo":468,"QuestCounter_Start":40,"QuestCounter_End":199,"Listener":"COMPANION_MAIYU"}
+      {"QuestNo":468,"QuestCounter_Start":40,"QuestCounter_End":199,"Listener":"COMPANION_RAGUAS"}
     de: ""
     en: |-
       Mr. Isshou and his daughter were able to have a
@@ -665458,7 +665435,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":40,"QuestCounter_End":199,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      She said that Old Man Isshou holds is "the key to the
+      She said that Old Man Isshou holds "the key to the
       Tens Flower", huh.
     es: ""
     fr: ""
@@ -665486,8 +665463,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":40,"QuestCounter_End":199,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      So that the old man doesn't forget about it, let's
-      hurry up and go get that key or whatever.
+      So that the old man doesn't forget about it, let's hurry
+      up and go get that key or whatever.
     es: ""
     fr: ""
     it: ""
@@ -665540,7 +665517,7 @@ STT_PT_Talk:
       🟡
       {"QuestNo":468,"QuestCounter_Start":40,"QuestCounter_End":199,"Speaker":"COMPANION_FUURA"}
     de: ""
-    en: I'm sure Mr. Isshou will be happy too...
+    en: I'm sure Mr. Isshou will be happy too......
     es: ""
     fr: ""
     it: ""
@@ -665601,7 +665578,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":40,"QuestCounter_End":199,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      That old Isshou guy is a bit junkie, ain't he...
+      That old Isshou guy is a bit junkie, ain't he......
       That's really good!
     es: ""
     fr: ""
@@ -665654,8 +665631,8 @@ STT_PT_Talk:
     de: ""
     en: |-
       If it is something that leads us to the Tens Flower,
-      it would be best to make haste and accept it, would
-      it not.
+      it would be best to make haste and accept it, would it
+      not.
     es: ""
     fr: ""
     it: ""
@@ -665738,8 +665715,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
-      ...No matter what happens, the bond between parent and
-      child cannot be broken...
+      ......No matter what happens, the bond between parent
+      and child cannot be broken......
     es: ""
     fr: ""
     it: ""
@@ -665761,7 +665738,8 @@ STT_PT_Talk:
       🟡
       {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: I'm sure my father's worried about me too, isn't he...
+    en: |-
+      I'm sure my father's worried about me too, isn't he......
     es: ""
     fr: ""
     it: ""
@@ -665784,8 +665762,8 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      Old Man Isshou was taking care of something after
-      all, huh.
+      Old Man Isshou was taking care of something after all,
+      huh.
     es: ""
     fr: ""
     it: ""
@@ -665805,11 +665783,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_468_200_2_2:
     $comments: |-
       🟡
-      {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Listener":"COMPANION_HYUZA"}
+      {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Listener":"COMPANION_FUURA"}
     de: ""
     en: |-
       I only pray that Mr. Isshou hasn't throw it away,
-      y'know...
+      y'know......
     es: ""
     fr: ""
     it: ""
@@ -665832,7 +665810,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      Mr. Isshou—after such a long time—hearing his
+      Mr. Isshou---after such a long time---hearing his
       daughter's story made him happy, didn't it.
     es: ""
     fr: ""
@@ -665856,9 +665834,9 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      Ta think that when he was thankin' us, that junkie
-      guy neglected the important letter; I've taken a
-      likin' ta that old man!
+      Ta think that when he was thankin' us, that junkie guy
+      neglected the important letter---I've taken a likin' ta
+      that old man!
     es: ""
     fr: ""
     it: ""
@@ -665937,7 +665915,7 @@ STT_PT_Talk:
       {"QuestNo":468,"QuestCounter_Start":200,"QuestCounter_End":200,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      This Ethene Island where you were living... I'd like
+      This Ethene Island where you were living...... I'd like
       you to tell me about it.
     es: ""
     fr: ""
@@ -665958,9 +665936,12 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_469_10_1_1:
     $comments: |-
       🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_010, STT_NpcInfo.NAME_NPC_00091, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
       {"QuestNo":469,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: What's a Wind Pearl; I've never heard of that, y'know...
+    en: |-
+      What's a Wind Pearl; I've never heard of that, y'know...
     es: ""
     fr: ""
     it: ""
@@ -665984,7 +665965,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       What's with that pig? She said she's looking for a
-      Wind Pearl...
+      Wind Pearl......
     es: ""
     fr: ""
     it: ""
@@ -666065,7 +666046,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       Mr. Isshou said that the letter entrusted to him had
-      a pearl-like object within it, did he not...
+      a pearl-like object within it, did he not......
     es: ""
     fr: ""
     it: ""
@@ -666092,7 +666073,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       Before long, he may discover the letter, therefore,
-      how do we attempt to confirm this?
+      how about we attempt to confirm this?
     es: ""
     fr: ""
     it: ""
@@ -666115,9 +666096,8 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":10,"QuestCounter_End":19,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      To think that there are talking pigs, you know! If
-      possible, I'd like to help her find what she's
-      looking for...
+      To think that there are talking pigs, y'know! If possible,
+      I'd like to help her find what she's looking for......
     es: ""
     fr: ""
     it: ""
@@ -666167,7 +666147,9 @@ STT_PT_Talk:
       🟡
       {"QuestNo":469,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: Does she know anything about the Tens Flower, I wonder.
+    en: |-
+      Does she know anything about the Tens Flower,
+      I wonder.
     es: ""
     fr: ""
     it: ""
@@ -666190,8 +666172,8 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":20,"QuestCounter_End":29,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      The Wind Pearl in this letter, is it the one that
-      pig from earlier was talking about?
+      The Wind Pearl in this letter, is it the one that pig from
+      earlier was talking about?
     es: ""
     fr: ""
     it: ""
@@ -666266,7 +666248,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       Ta think she seems ta wants this valuable-lookin'
-      pearl---that pig and I can't see eye-ta-eye!
+      pearl---that pig 'n' I can't see eye-ta-eye!
     es: ""
     fr: ""
     it: ""
@@ -666294,7 +666276,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       The Wind Pearl within the letter is the item that Hana
-      desired, is it not...
+      desired, is it not......
     es: ""
     fr: ""
     it: ""
@@ -666373,7 +666355,8 @@ STT_PT_Talk:
       🟡
       {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: Let's wait in front of Razea Wind Cave's stone door.
+    en: |-
+      Let's wait in front of Razea Wind Cave's stone door.
     es: ""
     fr: ""
     it: ""
@@ -666387,7 +666370,8 @@ STT_PT_Talk:
       🟡
       {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: I feel like we're finally gonna see the Tens flower...
+    en: |-
+      I feel like we're finally gonna see the Tens flower......
     es: ""
     fr: ""
     it: ""
@@ -666429,9 +666413,9 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_469_30_2_2:
     $comments: |-
       🟡
-      {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Listener":"COMPANION_HYUZA"}
+      {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Listener":"COMPANION_FUURA"}
     de: ""
-    en: She's a proper pig, y'know
+    en: She's a proper pig, isn't she.
     es: ""
     fr: ""
     it: ""
@@ -666446,8 +666430,8 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      Finally we'll get to see the Tens Flower that will
-      return the Galapagod into Pegasus, y'know!
+      Finally we'll get to see the Tens Flower that will return
+      the Galapagod into Pegasus, y'know!
     es: ""
     fr: ""
     it: ""
@@ -666527,7 +666511,7 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      Miss piggy should be flying to await us at Razea Wind
+      Miss piggy will be flying to await us at Razea Wind
       Cave, is she.
     es: ""
     fr: ""
@@ -666550,7 +666534,9 @@ STT_PT_Talk:
       🟡
       {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
-    en: '...Eh? Flying? Miss piggy is...?'
+    en: |-
+      ......Eh?
+      Miss piggy will be...... flying?
     es: ""
     fr: ""
     it: ""
@@ -666570,9 +666556,9 @@ STT_PT_Talk:
   PT_TALK_TXT_27_83_469_30_6_3:
     $comments: |-
       🟡
-      {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Listener":"COMPANION_ANLUCEA"}
+      {"QuestNo":469,"QuestCounter_Start":30,"QuestCounter_End":49,"Listener":"COMPANION_FUURA"}
     de: ""
-    en: How does a pig fly?
+    en: How's a pig supposed to fly?
     es: ""
     fr: ""
     it: ""
@@ -666588,7 +666574,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       {pc}'s sibling paved the way for the
-      Tens Flower with their own hands...
+      Tens Flower with their own hands, y'know......
     es: ""
     fr: ""
     it: ""
@@ -666615,9 +666601,9 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":50,"QuestCounter_End":50,"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      For the sake of
-      {pc}'s sibling who alchemized the Tens Flower,
-      the Great Demon King must be defeated.
+      For the sake of {pc}'s sibling who alchemized
+      the Tens Flower, the Great Demon King must be
+      defeated.
     es: ""
     fr: ""
     it: ""
@@ -666644,8 +666630,8 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":50,"QuestCounter_End":50,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      {pc}'s sibling has worked hard for
-      {pc}, y'know.
+      {pc}'s sibling worked hard for {pc},
+      y'know.
     es: ""
     fr: ""
     it: ""
@@ -666672,7 +666658,7 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":50,"QuestCounter_End":50,"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      I'm jealous of you for having such a kind brother...
+      I'm jealous of you for having such a kind sibling......
     es: ""
     fr: ""
     it: ""
@@ -666695,9 +666681,9 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":50,"QuestCounter_End":50,"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      I was lookin' fer what kind o' junk your sibling,
-      former Junkie #2, had, but it seems like they ain't
-      got anythin' good!
+      I was lookin' fer what kind o' junk your siblin' had,
+      Former Junkie #2, but it seems like they ain't got
+      anythin' good!
     es: ""
     fr: ""
     it: ""
@@ -666724,9 +666710,9 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":50,"QuestCounter_End":50,"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      A shining Tens Flower that they spent their life
-      alchemizing. We cannot let the fruit of that effort go
-      to waste.
+      A Shining Tens Flower that they spent their life
+      alchemizing. We cannot let the fruits of their labours
+      go to waste.
     es: ""
     fr: ""
     it: ""
@@ -666753,8 +666739,8 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":50,"QuestCounter_End":50,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      Even though {pc}'s siblings are apart, they
-      have always been thinking about you. The brightness
+      Even though {pc}'s siblings were separated,
+      they had always been thinking about you. The shining
       of the Tens Flower seems to represent that.
     es: ""
     fr: ""
@@ -666782,8 +666768,8 @@ STT_PT_Talk:
       {"QuestNo":469,"QuestCounter_Start":50,"QuestCounter_End":50,"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      In order to respond to those feelings, let us fulfill
-      our mission!
+      In order to answer those feelings, let's fulfill our
+      mission!
     es: ""
     fr: ""
     it: ""
@@ -666803,6 +666789,8 @@ STT_PT_Talk:
   PT_TALK_TXT_27_90_1_1:
     $comments: |-
       🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_200, STT_NpcInfo.NAME_NPC_00091]`
       {"Speaker":"COMPANION_MAIYU"}
     de: ""
     en: |-
@@ -666827,11 +666815,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_90_1_2:
     $comments: |-
       🟡
-      {"Listener":"COMPANION_MAIYU"}
+      {"Listener":"COMPANION_RAGUAS"}
     de: ""
     en: |-
-      The only thing left to do is to return the turtle to
-      his original Pegasus form.
+      The only thing that remains is to return Galapagod to
+      its original Pegasus form.
     es: ""
     fr: ""
     it: ""
@@ -666858,8 +666846,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_HYUZA"}
     de: ""
     en: |-
-      That Hana girl... Having finally finished her job,
-      she looked relieved.
+      That Hana pig...... Having finally finished her job,
+      she looked relieved, huh.
     es: ""
     fr: ""
     it: ""
@@ -666883,7 +666871,7 @@ STT_PT_Talk:
   PT_TALK_TXT_27_90_2_2:
     $comments: |-
       🟡
-      {"Listener":"COMPANION_HYUZA"}
+      {"Listener":"COMPANION_MAIYU"}
     de: ""
     en: |-
       She has been waiting for a long time for {pc}
@@ -666914,8 +666902,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_FUURA"}
     de: ""
     en: |-
-      I hope Hana can spend some time relaxing from now on,
-      y'know.
+      I hope Hana can spend some time relaxing from now
+      on, y'know.
     es: ""
     fr: ""
     it: ""
@@ -666938,8 +666926,9 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      I'm ain't interested in a pig who has completed her
-      task to the end! I can take a nap 'n' take it easy!
+      I'm ain't interested in pigs who've completed their
+      duties ta the end! But lazily takin' afternoon naps---that
+      I can get behind!
     es: ""
     fr: ""
     it: ""
@@ -666963,11 +666952,11 @@ STT_PT_Talk:
   PT_TALK_TXT_27_90_4_2:
     $comments: |-
       🟡
-      {"Listener":"COMPANION_DASUTON"}
+      {"Listener":"COMPANION_FUURA"}
     de: ""
     en: |-
-      Are you trying to take care of Hana in your own way,
-      Duston?
+      Duston, in your own way, are you trying to sympathize
+      with Little Hana?
     es: ""
     fr: ""
     it: ""
@@ -666989,7 +666978,7 @@ STT_PT_Talk:
       🟡
       {"Speaker":"COMPANION_RAGUASU"}
     de: ""
-    en: To be able to create a creature like Hana...
+    en: To be able to create a creature like Hana......
     es: ""
     fr: ""
     it: ""
@@ -667013,7 +667002,7 @@ STT_PT_Talk:
     de: ""
     en: |-
       As an alchemist, {pc}'s sibling's skills
-      were quite unparalleled.
+      were quite unparalleled, were they not.
     es: ""
     fr: ""
     it: ""
@@ -667036,8 +667025,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_ANLUCEA"}
     de: ""
     en: |-
-      The time has finally come for the turtle to regain his
-      Pegasus form.
+      The time has finally come for the Galapagod to regain
+      its Pegasus form.
     es: ""
     fr: ""
     it: ""
@@ -667085,9 +667074,14 @@ STT_PT_Talk:
   PT_TALK_TXT_27_110_1_1:
     $comments: |-
       🟡
+      (05/08) STT_EventPalceName.SYSTXT_PLACENAME_00029 { Main Story }
+      see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_SIN1_019]`
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_200, STT_NpcInfo.NAME_NPC_00091]`
       {"Speaker":"COMPANION_MAIYU"}
     de: ""
-    en: Wow... I've never seen such a beautiful white horse...
+    en: |-
+      Wow... I've never seen such a beautiful white horse...
     es: ""
     fr: ""
     it: ""
@@ -667111,7 +667105,7 @@ STT_PT_Talk:
   PT_TALK_TXT_27_110_1_2:
     $comments: |-
       🟡
-      {"Listener":"COMPANION_MAIYU"}
+      {"Listener":"COMPANION_RAGUAS"}
     de: ""
     en: A fitting figure for the Hero to ride, is it not.
     es: ""
@@ -667155,9 +667149,10 @@ STT_PT_Talk:
   PT_TALK_TXT_27_110_2_2:
     $comments: |-
       🟡
-      {"Listener":"COMPANION_HYUZA"}
+      {"Listener":"COMPANION_FUURA"}
     de: ""
-    en: I feel like the original Shini was kind, y'know.
+    en: |-
+      I feel like his original form, Shini, was kind, y'know.
     es: ""
     fr: ""
     it: ""
@@ -667208,9 +667203,9 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_DASUTON"}
     de: ""
     en: |-
-      I liked it when it was a motionless turtle, why'd it
-      turn inta a winged horse! I want it return ta its
-      original form!
+      I liked it when it was a motionless turtle, why'd it turn
+      inta a winged horse! I want it return ta its original
+      form!
     es: ""
     fr: ""
     it: ""
@@ -667234,7 +667229,7 @@ STT_PT_Talk:
   PT_TALK_TXT_27_110_4_2:
     $comments: |-
       🟡
-      {"Listener":"COMPANION_DASUTON"}
+      {"Listener":"COMPANION_FUURA"}
     de: ""
     en: Its current Pegasus form *is* its original form!
     es: ""
@@ -667259,8 +667254,8 @@ STT_PT_Talk:
       {"Speaker":"COMPANION_RAGUASU"}
     de: ""
     en: |-
-      Shini...? I cannot help but be curious about what he has
-      to do as Mr. Claws.
+      Shini......? I cannot help but be curious about what he
+      has to do as Mr. Claws.
     es: ""
     fr: ""
     it: ""
@@ -733686,11 +733681,14 @@ STT_QuestListDetail:
       從龍蛋中孵出的飛龍十分親人，於是便向萬德拉請教了駕馭飛龍的方法。
       向賢者露仙妲報告後，得到了報酬。
   SYSTEXT_QUESTLIST_NAME_MQ_025_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_000, STT_NpcInfo.NAME_NPC_01607]`
     de: ""
     en: |-
-      In a cabin on Surea Coast, outside Nalbia, an old man living there
-      seems to be looking for something.
+      In a cabin on Surea Coast outside Narubia, an old man living there seems
+      to be searching for someone.
     es: ""
     fr: ""
     it: ""
@@ -733708,13 +733706,16 @@ STT_QuestListDetail:
       住在從納爾維亞鎮可以到達的蘇勒亞海岸
       小屋的老人似乎在尋找著某人。
   SYSTEXT_QUESTLIST_NAME_MQ_025_1_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_005, STT_NpcInfo.NAME_NPC_01607, STT_BattleMonsterName.ID_MONSTER_NAME_12502, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: |-
-      In a cabin on Surea Coast, outside Nalbia, an old man living there,
-      Isshou, told me, "If ya're truly <kyodai>'s relative, then pay me for the trouble!!".
-      <%sEV_QUE_NAME0>s in Jyra Jungle drop Rainbow Augites, it seems that
-      if we get him one, the debt will be forgiven.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      told us, "If ya're truly <kyodai>'s relative, then pay me for the trouble!!".
+      <%sEV_QUE_NAME0> in Jyra Jungle drop Rainbow Augites, it seems that if we
+      get him one, the debt will be forgiven.
     es: ""
     fr: ""
     it: ""
@@ -733740,13 +733741,16 @@ STT_QuestListDetail:
       似乎可以用加伊拉密林等地的<%sEV_QUE_NAME0>
       會掉落的七彩輝石一筆勾銷。
   SYSTEXT_QUESTLIST_NAME_MQ_025_1_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_010, STT_NpcInfo.NAME_NPC_01607, STT_BattleMonsterName.ID_MONSTER_NAME_12502, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: |-
-      In a cabin on Surea Coast, outside Nalbia, an old man living there,
-      Isshou, told me, "If ya're truly <kyodai>'s relative, then pay me for the trouble!!".
-      <%sEV_QUE_NAME0> in Jyra Jungle drop Rainbow Augites, it seems that
-      if we get him one, the debt will be forgiven.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      told us, "If ya're truly <kyodai>'s relative, then pay me for the trouble!!".
+      <%sEV_QUE_NAME0> in Jyra Jungle drop Rainbow Augites, it seems that if we
+      get one to him, the debt will be forgiven.
     es: ""
     fr: ""
     it: ""
@@ -733772,11 +733776,14 @@ STT_QuestListDetail:
       似乎可以用加伊拉密林等地的<%sEV_QUE_NAME0>
       會掉落的七彩輝石一筆勾銷。
   SYSTEXT_QUESTLIST_NAME_MQ_025_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_020, STT_NpcInfo.NAME_NPC_01607, STT_BattleMonsterName.ID_MONSTER_NAME_12502, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: |-
-      In a cabin on Surea Coast, outside Nalbia, an old man living there,
-      Isshou, told me, "If ya're truly <kyodai>'s relative, then pay me for the trouble!!".
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      told us, "If ya're truly <kyodai>'s relative, then pay me for the trouble!!".
       Having obtained the Rainbow Augite, let's go deliver it to Isshou.
     es: ""
     fr: ""
@@ -733799,14 +733806,17 @@ STT_QuestListDetail:
       如果是<kyodai>的親人就要給他賠禮。
       由於已取得七彩輝石，送去給伊秀吧。
   SYSTEXT_QUESTLIST_NAME_MQ_025_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_200, STT_NpcInfo.NAME_NPC_01607, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: |-
-      In a cabin on Surea Coast, outside Nalbia, we gave the old man living
-      there, Isshou, the Rainbow Augite as payment for the trouble that
-      <kyodai> had caused. Isshou—recognizing <pc> as
-      <kyodai>'s relative—told us that 60 years ago, <kyodai> and
-      Lyriol crossed the sea.
+      As payment for the trouble that <kyodai> had caused an old man living
+      in a cabin on Surea Coast outside Narubia, Isshou, we gave the
+      Rainbow Augite to him. Isshou---recognizing <pc> as <kyodai>'s
+      relative---told us that 60 years ago, <kyodai> and Lyriol crossed
+      the sea.
     es: ""
     fr: ""
     it: ""
@@ -733832,9 +733842,14 @@ STT_QuestListDetail:
       伊秀認可<pc>是<kyodai>的親人，並告知了
       在大約６０年前，<kyodai>與莉莉奧渡海離開的事。
   SYSTEXT_QUESTLIST_NAME_MQ_025_2_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_000, STT_NpcInfo.NAME_NPC_01607]`
     de: ""
-    en: It seems that Isshou, an old man who lives in a hut on the Surea Coast, is looking for someone to ask a favor.
+    en: |-
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      seems to be searching for someone to ask a favor of.
     es: ""
     fr: ""
     it: ""
@@ -733852,13 +733867,15 @@ STT_QuestListDetail:
       住在蘇勒亞海岸小屋的老人伊秀
       似乎在尋找願意接下他請求的人。
   SYSTEXT_QUESTLIST_NAME_MQ_025_2_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_005, STT_NpcInfo.NAME_NPC_01607]`
     de: ""
     en: |-
-      Isshou, an old man living in a hut on the Surea Coast, please find
-      <kyodai> and the others!
-      It seems that there is something he wants to give to his daughter
-      Lilior.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      asked us to find <kyodai> and Lyriol! It seems that there is something he
+      wants to give to his daughter, Lyriol.
     es: ""
     fr: ""
     it: ""
@@ -733880,15 +733897,17 @@ STT_QuestListDetail:
       希望能尋找<kyodai>等人。
       他似乎有東西要交給女兒莉莉奧。
   SYSTEXT_QUESTLIST_NAME_MQ_025_2_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_010, STT_NpcInfo.NAME_NPC_01607]`
     de: ""
     en: |-
-      Look for <kyodai> and the others in Isshou, an old man who lives in a
-      hut on the Surea Coast. Deliver something to
-      's daughter Lilior! Approximately 60 years ago,
-      Lilior and the others apparently traveled to Gran Zedora, relying on
-      someone called Flask. First, let's interview him at a private house in
-      the castle town.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      asked us to find <kyodai> and Lyriol! It seems that there is something he
+      wants to give to his daughter, Lyriol. Around 60 years ago, Lyriol and
+      <kyodai> apparently traveled to Gran Zedora, relying on someone
+      called Flask. First, let's interview him at his house in castle town.
     es: ""
     fr: ""
     it: ""
@@ -733914,15 +733933,17 @@ STT_QuestListDetail:
       莉莉奧等人似乎到古蘭澤朵拉投奔一個
       名叫夫拉斯科的人。先去城鎮民宅打聽一下吧。
   SYSTEXT_QUESTLIST_NAME_MQ_025_2_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_020, STT_NpcInfo.NAME_NPC_01607]`
     de: ""
     en: |-
-      Look for <kyodai> and the others in Isshou, an old man who lives in a
-      hut on the Surea Coast. Deliver something to 's daughter Lilior!
-      Flask's grandson in the castle town of Gran Zedora told him if he
-      wanted to hear the details of her time,
-      he should visit her mother, Daira, who had moved to the town of
-      Narvia.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      asked us to find <kyodai> and Lyriol, to give something to give to his
+      daughter, Lyriol! Flask's grandson in Gran Zedora Castletown told us
+      if we wanted to hear the details of her time, we should visit his mother,
+      Daira, who had moved to Narubia.
     es: ""
     fr: ""
     it: ""
@@ -733948,15 +733969,17 @@ STT_QuestListDetail:
       夫拉斯科孫子表示，若想知道當時的詳情，就去找他
       已經移居到納爾維亞鎮的母親黛菈問問看。
   SYSTEXT_QUESTLIST_NAME_MQ_025_2_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_030, STT_NpcInfo.NAME_NPC_01607]`
     de: ""
     en: |-
-      Look for <kyodai> and the others in Isshou, an old man who lives in a
-      hut on the Surea Coast. Deliver something to 's daughter Lilior!
-      She visited Daira, the daughter of Flask, who lived in the town of
-      Narvia, but
-      Lirior and the others told her that she did not know where she had
-      gone.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      asked us to find <kyodai> and Lyriol, to give something to give to his
+      daughter, Lyriol! We visited Daira, the daughter of Flask, who lives in
+      Narubia, but she said that Lyriol and <kyodai> didn't tell her where
+      they had gone.
     es: ""
     fr: ""
     it: ""
@@ -733982,15 +734005,17 @@ STT_QuestListDetail:
       雖然造訪了夫拉斯科住在納爾維亞鎮的女兒黛菈，
       但黛菈表示她也不知道莉莉奧等人去了哪裡。
   SYSTEXT_QUESTLIST_NAME_MQ_025_2_040:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_040, STT_NpcInfo.NAME_NPC_01607, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO]`
     de: ""
     en: |-
-      Isshou, an old man who lives in a hut on the Surea Coast, asked me to
-      deliver
-      something to Lilior. When he gave the delivery to his girlfriend
-      Mother Lione on Made Island and
-      his girlfriend Lilior who had changed her name, Lilior revealed that
-      <kyodai> had entrusted her Isshou with the key to the flower. told me.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      asked us to find <kyodai> and Lyriol, to give something to give to his
+      daughter, Lyriol! When we gave the delivery to Mother Lione on Made
+      Island, she revealed that she was Lyriol and had changed her name, and
+      that <kyodai> had entrusted Isshou with the key to the flower.
     es: ""
     fr: ""
     it: ""
@@ -734016,15 +734041,18 @@ STT_QuestListDetail:
       已改名為修道院院長莉奧涅的莉莉奧後，
       得知<kyodai>已將取得花所需的鑰匙託付給伊秀。
   SYSTEXT_QUESTLIST_NAME_MQ_025_2_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_200, STT_NpcInfo.NAME_NPC_01607, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO]`
     de: ""
     en: |-
-      At the request of Isshou, an old man who lives in a hut on the Surea Coast, I gave a delivery to Lilior, who has changed her name to
-      Mother Lione, on Made Island. He heard from Lilior that
-      Isshou had entrusted him with the key to the flower that <kyodai> had
-      made, and
-      Isshou, who had completely forgotten about it, said he would look for
-      the pearl.
+      In a cabin on Surea Coast outside Narubia, an old man living there, Isshou,
+      asked us to find <kyodai> and Lyriol, to give something to give to his
+      daughter, Lyriol! When we gave the delivery to Mother Lione on Made
+      Island, she revealed that she was Lyriol and had changed her name, and
+      that <kyodai> had entrusted Isshou with the key to the flower. Isshou,
+      who had completely forgotten about it, said he would look for the pearl.
     es: ""
     fr: ""
     it: ""
@@ -734050,9 +734078,13 @@ STT_QuestListDetail:
       從莉莉奧口中得知，<kyodai>已將取得花所需的鑰匙
       託付給伊秀，完全忘了此事的伊秀表示要先去找珍珠。
   SYSTEXT_QUESTLIST_NAME_MQ_025_3_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_000, STT_NpcInfo.NAME_NPC_02191]`
     de: ""
-    en: In T. Ethene Village, Hana the piglet seems to be looking for something.
+    en: |-
+      In T. Ethene Village, the piglet, Hana, seems to be looking for something.
     es: ""
     fr: ""
     it: ""
@@ -734070,9 +734102,13 @@ STT_QuestListDetail:
       伊甸村的小豬花花
       似乎在尋找什麼東西。
   SYSTEXT_QUESTLIST_NAME_MQ_025_3_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_005, STT_NpcInfo.NAME_NPC_02191, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
     de: ""
-    en: In T. Ethene Village, Hana the piglet asked us to find the Wind Pearl!
+    en: |-
+      In T. Ethene Village, Hana the piglet asked us to find the Wind Pearl!
     es: ""
     fr: ""
     it: ""
@@ -734090,7 +734126,10 @@ STT_QuestListDetail:
       伊甸村的小豬花花委託，
       希望能去尋找風之珍珠。
   SYSTEXT_QUESTLIST_NAME_MQ_025_3_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_010, STT_NpcInfo.NAME_NPC_02191, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
     de: ""
     en: |-
       In T. Ethene Village, Hana the piglet asked us to find the Wind Pearl!
@@ -734116,7 +734155,10 @@ STT_QuestListDetail:
       希望能去尋找風之珍珠。
       似乎在花花所在的島上某人手中。
   SYSTEXT_QUESTLIST_NAME_MQ_025_3_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_020, STT_NpcInfo.NAME_NPC_02191, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
     de: ""
     en: |-
       In T. Ethene Village, Hana the piglet asked us to find the Wind Pearl!
@@ -734143,7 +734185,10 @@ STT_QuestListDetail:
       從伊秀那裡得到了<kyodai>囑咐過要交給<pc>的
       風之珍珠。送去給小豬花花吧。
   SYSTEXT_QUESTLIST_NAME_MQ_025_3_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_NpcInfo.NAME_NPC_02191, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
     de: ""
     en: |-
       In T. Ethene Village, we gave Hana the piglet the Wind Pearl that we
@@ -734175,13 +734220,16 @@ STT_QuestListDetail:
       拉澤亞風穴。前往拉澤亞風穴石門的
       另一邊吧。
   SYSTEXT_QUESTLIST_NAME_MQ_025_3_050:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211, STT_NpcInfo.NAME_NPC_02191, STT_DaijinamonoItem.[*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU,*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]]`
     de: ""
     en: |-
-      At the request of Hana the piglet in T. Ethene Village, we went through
-      the rock door in Razea Wind Cave. There, we defeated the Sorcerer
-      Bezeboo whom appeared, then we obtained the Shining Tens Flower—
-      alchemized by <kyodai>—and a letter from <kyodai_rel3>.
+      At the request of Hana the piglet in T. Ethene Village, we went through the
+      rock door in Razea Wind Cave. There, we defeated the Sorcerer Bezeboo
+      whom appeared, then we obtained the Shining Tens Flower---alchemized
+      by <kyodai>---and a letter from our <kyodai_rel3>.
       Let's return to Hana in Etene Village.
     es: ""
     fr: ""
@@ -734208,13 +734256,16 @@ STT_QuestListDetail:
       <kyodai>鍊成的光輝泰恩斯之花與<kyodai_rel3>的信。
       前往花花所在的伊甸村吧。
   SYSTEXT_QUESTLIST_NAME_MQ_025_3_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_200, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0211, STT_NpcInfo.NAME_NPC_02191, STT_DaijinamonoItem.[*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU,*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]]`
     de: ""
     en: |-
-      At the request of Hana the piglet in T. Ethene Village, we went through
-      the rock door in Razea Wind Cave. There, we defeated the Sorcerer
-      Bezeboo whom appeared, then we obtained the Shining Tens Flower—
-      alchemized by <kyodai>—and a letter from <kyodai_rel3>.
+      At the request of Hana the piglet in T. Ethene Village, we went through the
+      rock door in Razea Wind Cave. There, we defeated the Sorcerer Bezeboo
+      whom appeared, then we obtained the Shining Tens Flower---alchemized
+      by <kyodai>---and a letter from our <kyodai_rel3>.
       We received a reward from Hana, for fulfilling our duty.
     es: ""
     fr: ""
@@ -739823,7 +739874,7 @@ STT_QuestListName:
   SYSTEXT_QUESTLIST_NAME_MQ_025_1:
     $comments: |-
       🟡
-      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_NAME_MQ_025_1 ] { Main Story }
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
     de: ""
     en: Pay Me For The Trouble!
     es: ""
@@ -739836,30 +739887,30 @@ STT_QuestListName:
     zh-Hant: 繳交補償金！
   SYSTEXT_QUESTLIST_NAME_MQ_025_2:
     $comments: |-
-      🟡
-      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_NAME_MQ_025_2 ] { Main Story }
-    de: ""
+      🟢
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+    de: Finde Lyriol!
     en: Locate Lyriol!
-    es: ¡Localizar Lyriol!
-    fr: ""
-    it: ""
+    es: ¡Localiza a Lyriol!
+    fr: Localise Lyriol !
+    it: Localizza Lyriol!
     ja: リリオルを探せ！
     ko: 리리올을 찾아라!
-    pt-BR: ""
+    pt-BR: Localize Lyriol!
     zh-Hans: 寻找莉莉奥尔！
     zh-Hant: 尋找莉莉奧！
   SYSTEXT_QUESTLIST_NAME_MQ_025_3:
     $comments: |-
-      🟡
-      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_NAME_MQ_025_3 ] { Main Story }
-    de: Ein Geschenk von der Vergangenheit
+      🟢
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+    de: Ein Geschenk aus der Vergangenheit
     en: A Gift From The Past
     es: Un Regalo del Pasado
-    fr: ""
-    it: ""
+    fr: Un Présent du Passé
+    it: Un Regalo dal Passato
     ja: 過去からの贈り物
     ko: 과거에서 온 선물
-    pt-BR: ""
+    pt-BR: Um Presente do Passado
     zh-Hans: 来自过去的馈赠
     zh-Hant: 來自過去的禮物
   SYSTEXT_QUESTLIST_NAME_AQ_019_1:
@@ -740712,7 +740763,7 @@ STT_QuestListSeries:
     zh-Hant: 轉職與天職
   SYSTEXT_QUESTLIST_SERIES_MQ_025:
     $comments: |-
-      🔴
+      🟡
       (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
       (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
       (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
@@ -747973,7 +748024,11 @@ STT_Quest_AfterBattle:
     zh-Hans: ""
     zh-Hant: ""
   AFTER_BATTLE_MQ_025_1_A1:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_12502, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
+      unused?
     de: ""
     en: ""
     es: ""
@@ -756404,7 +756459,10 @@ STT_Quest_ItemGet:
       送到古蘭澤朵拉城的祕密會議室吧。<se_nots System Item>
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Comp_MQ_025_1_10:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_12502, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: |-
       The <%sEV_QUE_NAME0> dropped the Rainbow Augite.
@@ -857111,38 +857169,8 @@ STT_System_Book_Monster:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_03313_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      閃光弾やキャノン砲を装備した
-      色あざやかな身体をした昆虫。
-      怒りレーダーも搭載しており
-      反応した敵をロックオン。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_03313_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      派手な色づかいの容姿と
-      誇り高き その振る舞いから
-      虹色の皇帝と呼ばれ
-      恐れられているらしい。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  SYSTXT_BOOK_MONSTER_03313_01: *STT_Monster_Tips1_ver1.SYSTXT_MONSTER_TIPS1_MONSTER_NO_12502
+  SYSTXT_BOOK_MONSTER_03313_02: *STT_Monster_Tips2_ver1.SYSTXT_MONSTER_TIPS2_MONSTER_NO_12502
   SYSTXT_BOOK_MONSTER_03314_01:
     $comments: 🔴
     de: ""
@@ -915952,8 +915980,12 @@ STT_System_Location:
     pt-BR: ""
     zh-Hans: 奈落之门
     zh-Hant: 奈落之門
-  SYSTXT_LOCATION_COMMON_REN7_RAZE_FLDR:
-    $comments: 🔴
+  SYSTXT_LOCATION_COMMON_REN7_RAZE_FLDR: &STT_System_Location.SYSTXT_LOCATION_COMMON_REN7_RAZE_FLDR
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030, STT_System_Location.SYSTXT_LOCATION_COMMON_REN7_RAZE_FLDR]`
+      *STT_System_Location.SYSTXT_LOCATION_COMMON_REN7_RAZE_FLDR
     de: ""
     en: Razea Wind Cave
     es: ""
@@ -919179,15 +919211,15 @@ STT_System_Location:
     zh-Hans: 通往无名草原的路
     zh-Hant: 通往無名草原的路
   SYSTXT_LOCATION_COMMON_TO_REN6_ETEN_TOWN:
-    $comments: 🔴
-    de: ""
+    $comments: 🟢
+    de: Eterndorf - Eingang
     en: Ethene Village - Entry
-    es: ""
-    fr: ""
-    it: ""
+    es: Aldea de Etern - Entrada
+    fr: Village d'Etern - Entrée
+    it: Villagio d'Etern - Entrata
     ja: エテーネの村 入口
     ko: 에테네 마을 입구
-    pt-BR: ""
+    pt-BR: Aldeia de Etern - Entrada
     zh-Hans: 伊甸村 入口
     zh-Hant: 伊甸村 入口
   SYSTXT_LOCATION_COMMON_TO_REN6_GOLD_HOKO:
@@ -919215,15 +919247,17 @@ STT_System_Location:
     zh-Hans: 通往哺育众生的大地的路
     zh-Hant: 通往化育之大地的路
   SYSTXT_LOCATION_COMMON_TO_REN6_NARU_TOWNR:
-    $comments: 🔴
-    de: ""
-    en: Nalbia - Entry
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r1020]`
+    de: Narubia - Eingang
+    en: Narubia - Entry
+    es: Narubia - Entrada
+    fr: Narubia - Entrée
+    it: Narubia - Entrata
     ja: ナルビアの町 入口
     ko: 나르비아 마을 입구
-    pt-BR: ""
+    pt-BR: Narubia - Entrada
     zh-Hans: 纳鲁比亚镇 入口
     zh-Hant: 納爾維亞鎮 入口
   SYSTXT_LOCATION_COMMON_TO_STAGEID_WED3_VARS_FLD:
@@ -927364,31 +927398,40 @@ STT_System_Location:
     zh-Hans: 奈落之门 入口
     zh-Hant: 奈落之門 入口
   SYSTXT_LOCATION_R7010_TO_REN7_MADE_TWN2R:
-    $comments: 🔴
-    de: ""
-    en: Island Monastery - Entry
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢
+      Das,El,Le,Il,O
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r7011]`
+    de: Nonnenkloster der Einsamen Insel - Eingang
+    en: Solitary Island's Convent - Entry
+    es: Convento de la Isla Solitaria - Entrada
+    fr: Couvent de l'Île Solitaire - Entrée
+    it: Convento dell'Isola Solitaria - Entrata
     ja: 孤島の修道院 入口
     ko: 외딴섬 수도원 입구
-    pt-BR: ""
+    pt-BR: Convento da Ilha Solitária - Entrada
     zh-Hans: 孤岛修道院 入口
     zh-Hant: 孤島修道院 入口
   SYSTXT_LOCATION_R7011_TO_REN7_MADE_TOWNR:
-    $comments: 🔴
-    de: ""
-    en: Island Monastery - Exit
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢
+      Das,El,Le,Il,O
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r7011]`
+    de: Nonnenkloster der Einsamen Insel - Ausgang
+    en: Solitary Island's Convent - Exit
+    es: Convento de la Isla Solitaria - Salida
+    fr: Couvent de l'Île Solitaire - Sortie
+    it: Convento dell'Isola Solitaria - Uscita
     ja: 孤島の修道院 出口
     ko: 외딴섬 수도원 출구
-    pt-BR: ""
+    pt-BR: Convento da Ilha Solitária - Saída
     zh-Hans: 孤岛修道院 出口
     zh-Hant: 孤島修道院 出口
   SYSTXT_LOCATION_R7020_TO_REN7_RAZE_BOSSR:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030]`
     de: ""
     en: Windy Cave Lab - Entry
     es: ""
@@ -927400,7 +927443,10 @@ STT_System_Location:
     zh-Hans: 风穴的研究室 入口
     zh-Hant: 風穴研究室 入口
   SYSTXT_LOCATION_R7021_TO_REN7_RAZE_FLDR:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030]`
     de: ""
     en: Windy Cave Lab - Exit
     es: ""
@@ -928850,7 +928896,10 @@ STT_System_Location:
     zh-Hans: 塔台南区
     zh-Hant: 望樓南側區域
   SYSTXT_LOCATION_REN6_R6250_ISSHONOIE:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_000]`
     de: Isshous Haus
     en: Isshou's House
     es: Casa del Isshou
@@ -935008,15 +935057,17 @@ STT_System_Location:
     zh-Hans: 众神之室
     zh-Hant: 眾神之間
   SYSTXT_LOCATION_STAGE_Ren_r1020: &SYSTXT_LOCATION_STAGE_Ren_r1020
-    $comments: 🟢
-    de: Nalbia
-    en: Nalbia
-    es: Nalbia
-    fr: Nalbia
-    it: Nalbia
+    $comments: |-
+      🟢
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r1020]`
+    de: Narubia
+    en: Narubia
+    es: Narubia
+    fr: Narubia
+    it: Narubia
     ja: ナルビアの町
     ko: 나르비아 마을
-    pt-BR: Nalbia
+    pt-BR: Narubia
     zh-Hans: 纳鲁比亚镇
     zh-Hant: 納爾維亞鎮
   SYSTXT_LOCATION_STAGE_Ren_r1021: *SYSTXT_LOCATION_STAGE_Ren_r1020
@@ -936991,9 +937042,9 @@ STT_System_Location:
   SYSTXT_LOCATION_STAGE_Ren_r6020: *SYSTXT_LOCATION_STAGE_Ren_r1020
   SYSTXT_LOCATION_STAGE_Ren_r6024: *SYSTXT_LOCATION_R5101_00010
   SYSTXT_LOCATION_STAGE_Ren_r6100:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
-    en: True Ethene Village Galapagod's Hideout
+    en: T. Ethene Village - Galapagod's Hideout
     es: ""
     fr: ""
     it: ""
@@ -937003,15 +937054,15 @@ STT_System_Location:
     zh-Hans: 真伊甸村 乌龟大人隐居处
     zh-Hant: 真伊甸村 烏龜大人隱居處
   SYSTXT_LOCATION_STAGE_Ren_r6110:
-    $comments: 🔴
-    de: ""
-    en: True Ethene Village
-    es: ""
-    fr: ""
-    it: ""
+    $comments: 🟢
+    de: W. Eterndorf
+    en: T. Ethene Village
+    es: V. Aldea de Etern
+    fr: V. Village d'Etern
+    it: V. Villagio d'Etern
     ja: 真のエテーネの村
     ko: 진짜 에테네 마을
-    pt-BR: ""
+    pt-BR: V. Aldeia de Etern
     zh-Hans: 真伊甸村
     zh-Hant: 真伊甸村
   SYSTXT_LOCATION_STAGE_Ren_r6120:
@@ -937324,15 +937375,18 @@ STT_System_Location:
     zh-Hans: 马戴岛
     zh-Hant: 馬戴島
   SYSTXT_LOCATION_STAGE_Ren_r7011:
-    $comments: 🔴
-    de: ""
-    en: Island Monastery
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢
+      Das,El,Le,Il,O
+      see `[STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r7011]`
+    de: Nonnenkloster der Einsamen Insel
+    en: Solitary Island's Convent
+    es: Convento de la Isla Solitaria
+    fr: Couvent de l'Île Solitaire
+    it: Convento dell'Isola Solitaria
     ja: 孤島の修道院
     ko: 외딴섬 수도원
-    pt-BR: ""
+    pt-BR: Convento da Ilha Solitária
     zh-Hans: 孤岛修道院
     zh-Hant: 孤島修道院
   SYSTXT_LOCATION_STAGE_Ren_r7012:
@@ -937347,20 +937401,12 @@ STT_System_Location:
     pt-BR: ""
     zh-Hans: 马戴岛＆伊甸王宫
     zh-Hant: 馬戴島＆伊甸王宮
-  SYSTXT_LOCATION_STAGE_Ren_r7020:
-    $comments: 🔴
-    de: ""
-    en: Razea Wind Cave
-    es: ""
-    fr: ""
-    it: ""
-    ja: ラゼアの風穴
-    ko: 라제아 바람굴
-    pt-BR: ""
-    zh-Hans: 拉泽亚风穴
-    zh-Hant: 拉澤亞風穴
+  SYSTXT_LOCATION_STAGE_Ren_r7020: *STT_System_Location.SYSTXT_LOCATION_COMMON_REN7_RAZE_FLDR
   SYSTXT_LOCATION_STAGE_Ren_r7021:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_030]`
     de: ""
     en: Windy Cave Lab
     es: ""
@@ -960405,36 +960451,46 @@ STT_UIDouguSys:
       我的寶貝鑰匙。
       你可別弄丟了。
   ID_TEXT_DAIJINAMONO_ANEKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
+      see ["eventTextCsMq20253Client.win32.json"].29000389
+      *STT_UIDouguSys.ID_TEXT_DAIJINAMONO_ANEKARANOTEGAMI.en
     de: ""
-    en: |-
-      {Character_Head} read
-      the letter from his sister.
+    en: &STT_UIDouguSys.ID_TEXT_DAIJINAMONO_ANEKARANOTEGAMI.en |-
+      {Character_Head} read the letter from their
+      <kyodai_rel3>.
       <br><center>
-      Go to {Character_Head}.
-      Finally, I was able to alchemize the shining tenth flower!
-      Does your girlfriend need this?
+      Dear <pc_rel3>,
+      At last, I've alchemized the Shining Tens Flower!
+      <pc_rel3>, you'll be needing it, I assume?
       <br>
-      Ever since I broke up with you that day, she has been wondering
-      if it's okay for me to live alone...why did
-      come to this era? circle.
+      Ever since the day I got separated from you, <pc_rel3>,
+      I was worried about if it was okay that I was the
+      only one living...... and how I ended up in this age.
       <br>
-      But when her Abba-sama told her that she was alive,
-      she learned her mission, and
-      she understood why she came to this era. .
+      But, when Lady Abba let me know that you were alive,
+      <pc_rel3>, I understood the reason why I came to
+      this age was for my own mission.
       <br>
-      She has a much stronger power than a normal Tensu flower.
-      It takes years and decades to alchemize the Tensu flower. That was her mission.
+      To alchemize a Tens Flower with even more power
+      than an ordinary one, no matter how years or decades
+      it took. That, was my mission.
       <br>
-      She has always been a bit lazy, but thanks to the help of the people around her,
-      she was able to see it through to the end this time.
+      I've never been that good, but thanks to the people
+      around who helped me, this time I was finally able
+      to complete it.
       <br>
-      I hear you have a great mission for her.
-      I wonder if she would be happy if my alchemy helped her accomplish her mission, even if it was only a little.
+      <pc_rel3>, you have a dreadful duty, don't you.
+      If my alchemy---no matter how little---helped you carry
+      out this mission, I'd be happy.
       <br>
-      Actually, I wanted to give it to her myself, but she's sorry.
-      Looks like I don't have time. But she will tell you this.
-      ...I pray that you can accomplish your mission!
+      In truth, I would have given you it with my own hands,
+      but, I'm sorry, y'know. Looks like there wasn't time.
+      Still, I'll tell you just this:
+      <br>
+      ......<pc_rel3>, I pray that you accomplish your mission!
     es: ""
     fr: ""
     it: ""
@@ -960534,37 +960590,14 @@ STT_UIDouguSys:
       時間不夠了，不過有句話我要說。
       ……祈禱你能順利完成使命！
   ID_TEXT_DAIJINAMONO_ANIKARANOTEGAMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_*KARANOTEGAMI]`
+      see ["eventTextCsMq20253Client.win32.json"].29000389
+      *STT_UIDouguSys.ID_TEXT_DAIJINAMONO_ANEKARANOTEGAMI.en
     de: ""
-    en: |-
-      {Character_Head} read
-      the letter from his brother.
-      <br><center>
-      Go to {Character_Head}.
-      Finally, I was able to alchemize the shining tenth flower!
-      You need this, right?
-      <br>
-      Since I broke up with you that day, she has been wondering
-      Is it okay for me to live alone...
-      Why did she come to this era? It came out.
-      <br>
-      But when her Abba-sama told her that she was alive,
-      she learned her mission, and
-      she understood why she came to this era. .
-      <br>
-      She has a much stronger power than a normal Tensu flower.
-      It takes years and decades to alchemize the Tensu flower. That was her mission.
-      <br>
-      She was always a slob, but
-      thanks to the help of those around her,
-      she was able to see it through to the end this time.
-      <br>
-      You say she has an amazing mission.
-      She will be happy if my alchemy helps her accomplish her mission, even if only a little.
-      <br>
-      Actually, I wanted to give it to you myself, but that's too bad.
-      I don't have time. But she will tell you this.
-      ...I pray that you can fulfill your mission!
+    en: *STT_UIDouguSys.ID_TEXT_DAIJINAMONO_ANEKARANOTEGAMI.en
     es: ""
     fr: ""
     it: ""
@@ -964563,17 +964596,26 @@ STT_UIDouguSys:
       篝火之石似乎散發著
       神聖的靈氣。
   ID_TEXT_DAIJINAMONO_KAGAYAKUTENSUNOHANA:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_050, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAGAYAKUTENSUNOHANA]`
     de: ""
     en: |-
-      {Character_Head} took a close look at the shining tens flower.
+      {Character_Head} tried closely examining the
+      Shining Tens Flower.
       <br>
-      {Character_Head} shines in a
-      beautiful glow that she has never seen before.
+      It emits a shining radiances the likes of which
+      {Character_Head} has never seen before.
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　輝くテンスの花を\nじっくり　ながめてみた。\n<br>\n{Character_Head}が　かつて　見たこともないほどの\n美しい輝きを　放っている。"
+    ja: |-
+      {Character_Head}は　輝くテンスの花を
+      じっくり　ながめてみた。
+      <br>
+      {Character_Head}が　かつて　見たこともないほどの
+      美しい輝きを　放っている。
     ko: |-
       {Character_Head}|hpp(은,는) 빛나는 텐스 꽃을
       가만히 바라보았다.
@@ -965244,16 +965286,26 @@ STT_UIDouguSys:
       可以聽到令人愉悅的風
       輕拂而過的聲音。
   ID_TEXT_DAIJINAMONO_KAZENOSINJYU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (282) SYSTEXT_QUESTLIST_NAME_MQ_025_3 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KAZENOSINJYU]`
     de: ""
     en: |-
-      {Character_Head} took a close look at the Pearl of the Wind.
+      {Character_Head} tried closely examining the
+      Wind Pearl.
       <br>
-      It is a pearl of such high quality that it is hard to believe that it was made through alchemy.
+      It is a pearl of such high quality that it is hard to believe
+      that it was made through alchemy.
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　風の真珠を\nじっくり　ながめてみた。\n<br>\n錬金術で作られたとは　思えないほどの\nとても　上質な真珠だ。"
+    ja: |-
+      {Character_Head}は　風の真珠を
+      じっくり　ながめてみた。
+      <br>
+      錬金術で作られたとは　思えないほどの
+      とても　上質な真珠だ。
     ko: |-
       {Character_Head}|hpp(은,는) 바람의 진주를
       가만히 바라보았다.
@@ -968774,17 +968826,26 @@ STT_UIDouguSys:
       鑄塊散發著美麗的七彩光芒，
       看著就令人陶醉。
   ID_TEXT_DAIJINAMONO_NIZIIRONOKISEKI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (280) SYSTEXT_QUESTLIST_NAME_MQ_025_1 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_NIZIIRONOKISEKI]`
     de: ""
     en: |-
-      {Character_Head} took a close look at the rainbow-colored pyroxene.
+      {Character_Head} tried closely examining the
+      Rainbow Augite.
       <br>
-      While painting a gradation of seven colors,
-      emits a beautiful shine.
+      It reminds one of the 7 colors of a rainbow, while
+      it shines a pretty radiance.
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　虹色の輝石を\nじっくり　ながめてみた。\n<br>\n七色のグラデーションを描きながら\n美しい輝きを　放っている。"
+    ja: |-
+      {Character_Head}は　虹色の輝石を
+      じっくり　ながめてみた。
+      <br>
+      七色のグラデーションを描きながら
+      美しい輝きを　放っている。
     ko: |-
       {Character_Head}|hpp(은,는) 무지갯빛 휘석을
       가만히 바라보았다.
@@ -970364,18 +970425,24 @@ STT_UIDouguSys:
       沒了水分，乾巴巴的蘋果皮
       呈逆時針螺旋狀。
   ID_TEXT_DAIJINAMONO_RIRIORUHENOOKURIMONO:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (281) SYSTEXT_QUESTLIST_NAME_MQ_025_2 [ SYSTEXT_QUESTLIST_SERIES_MQ_025 ] { Main Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_MQ_025, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_025_2_010, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_RIRIORUHENOOKURIMONO]`
     de: ""
     en: |-
-      {Character_Head} tried gently shaking the
-      Gift for Lyriol.
+      {Character_Head} tried gently shaking the Gift for Lyriol.
       <br>
       From inside the small box, a rattling noise can be
       heard.
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　リリオルへの贈り物を\nそっと　ふってみた。\n<br>\n小箱の中から　カタカタと　音が聞こえる。"
+    ja: |-
+      {Character_Head}は　リリオルへの贈り物を
+      そっと　ふってみた。
+      <br>
+      小箱の中から　カタカタと　音が聞こえる。
     ko: |-
       {Character_Head}|hpp(은,는) 리리올을 위한 선물을
       살짝 흔들어 보았다.

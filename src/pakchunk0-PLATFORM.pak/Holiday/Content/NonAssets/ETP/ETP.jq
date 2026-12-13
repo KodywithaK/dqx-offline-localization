@@ -43,9 +43,9 @@
 									+ $main_file[$sub_file][$namespace]["$voice_O"]
 									# + $main_file[$sub_file][$namespace]["$suffixa"]
 									| $main_file[$sub_file][$namespace]["$conditional"]
-									+ ( . | sub( "\\{\\$conditional\\}"; $main_file[$sub_file][$namespace][$key][1] ) )
+									+ ( . | gsub( "\\{\\$conditional\\}"; $main_file[$sub_file][$namespace][$key][1] ) )
 									+ "<else>"
-									+ ( . | sub( "\\{\\$conditional\\}"; $main_file[$sub_file][$namespace][$key][2] ) )
+									+ ( . | gsub( "\\{\\$conditional\\}"; $main_file[$sub_file][$namespace][$key][2] ) )
 									+ "<endif>"
 								)
 								elif (

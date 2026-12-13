@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "WeaponTypeForBugFix",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/Localization/WeaponTypeForBugFix",
+    "StringTable": {
+      "TableNamespace": "WeaponTypeForBugFix",
+      "KeysToEntries": {
+        "SystemWeaponType000": "SystemWeaponType000",
+        "SystemWeaponType001": "SystemWeaponType001",
+        "SystemWeaponType002": "SystemWeaponType002",
+        "SystemWeaponType003": "SystemWeaponType003",
+        "SystemWeaponType004": "SystemWeaponType004",
+        "SystemWeaponType005": "SystemWeaponType005",
+        "SystemWeaponType006": "SystemWeaponType006",
+        "SystemWeaponType007": "SystemWeaponType007",
+        "SystemWeaponType008": "SystemWeaponType008",
+        "SystemWeaponType009": "SystemWeaponType009",
+        "SystemWeaponType010": "SystemWeaponType010",
+        "SystemWeaponType011": "SystemWeaponType011",
+        "SystemWeaponType012": "SystemWeaponType012",
+        "SystemWeaponType013": "SystemWeaponType013",
+        "SystemWeaponType014": "SystemWeaponType014",
+        "SystemWeaponType015": "SystemWeaponType015",
+        "SystemWeaponType016": "SystemWeaponType016",
+        "SystemWeaponType017": "SystemWeaponType017",
+        "SystemWeaponType018": "SystemWeaponType018",
+        "SystemWeaponType019": "SystemWeaponType019",
+        "SystemWeaponType020": "SystemWeaponType020",
+        "SystemWeaponType021": "SystemWeaponType021"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

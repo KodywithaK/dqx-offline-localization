@@ -1,0 +1,43 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ASIA_DLC",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/StringTables/Game/Localization/ASIA_DLC",
+    "StringTable": {
+      "TableNamespace": "ASIA_DLC",
+      "KeysToEntries": {
+        "DLC_ASIA_NAME001": "DLC_ASIA_NAME001",
+        "DLC_ASIA_NAME002": "DLC_ASIA_NAME002",
+        "DLC_ASIA_NAME003": "DLC_ASIA_NAME003",
+        "DLC_ASIA_NAME004": "DLC_ASIA_NAME004",
+        "DLC_ASIA_NAME005": "DLC_ASIA_NAME005",
+        "DLC_ASIA_NAME006": "DLC_ASIA_NAME006",
+        "DLC_ASIA_NAME007": "DLC_ASIA_NAME007",
+        "DLC_ASIA_NAME008": "DLC_ASIA_NAME008",
+        "DLC_ASIA_NAME009": "DLC_ASIA_NAME009",
+        "DLC_ASIA_NAME010": "DLC_ASIA_NAME010",
+        "DLC_ASIA_INFO001": "DLC_ASIA_INFO001",
+        "DLC_ASIA_INFO002": "DLC_ASIA_INFO002",
+        "DLC_ASIA_INFO003": "DLC_ASIA_INFO003",
+        "DLC_ASIA_INFO004": "DLC_ASIA_INFO004",
+        "DLC_ASIA_INFO005": "DLC_ASIA_INFO005",
+        "DLC_ASIA_INFO006": "DLC_ASIA_INFO006",
+        "DLC_ASIA_INFO007": "DLC_ASIA_INFO007",
+        "DLC_ASIA_INFO008": "DLC_ASIA_INFO008",
+        "DLC_ASIA_INFO009": "DLC_ASIA_INFO009",
+        "DLC_ASIA_ITEM001": "DLC_ASIA_ITEM001",
+        "DLC_ASIA_ITEM002": "DLC_ASIA_ITEM002",
+        "DLC_ASIA_ITEM003": "DLC_ASIA_ITEM003",
+        "DLC_ASIA_ITEM004": "DLC_ASIA_ITEM004",
+        "DLC_ASIA_ITEM005": "DLC_ASIA_ITEM005",
+        "DLC_ASIA_ITEM006": "DLC_ASIA_ITEM006",
+        "DLC_ASIA_ITEM007": "DLC_ASIA_ITEM007",
+        "DLC_ASIA_ITEM008": "DLC_ASIA_ITEM008",
+        "DLC_ASIA_ITEM009": "DLC_ASIA_ITEM009"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

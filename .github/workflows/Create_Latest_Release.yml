@@ -344,6 +344,8 @@ jobs:
 # gh release edit Latest --title
 # ```cmd
 # FOR /F "usebackq" %A IN (`gh release list --json name -q "sort | reverse | .[0].name"`) DO @ECHO gh release edit Latest --title "%A" --tag "%A"
+# REM ^^^ Hit the 30 most recent cap for gh release list ^^^
+# FOR /F "usebackq" %A IN (`gh release list --limit 1000000 --json "name,tagName,isLatest" --jq ".[] | select(.isLatest) | .name"`) DO @ECHO gh release edit Latest --title "%A" --tag "%A"
 # ```
 #
 ########################################################################################################################################################################################################
