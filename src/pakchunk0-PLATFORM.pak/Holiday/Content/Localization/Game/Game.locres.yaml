@@ -14244,10 +14244,12 @@ STT_ActionMsg_Log1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>舔了舔糖！
     zh-Hant: <%sB_ACTOR>舔了舔糖！
-  MESSAGE_NO_SKILL_NANIMOSINAI28:
-    $comments: 🔴
+  MESSAGE_NO_SKILL_NANIMOSINAI28: &STT_ActionMsg_Log1.MESSAGE_NO_SKILL_NANIMOSINAI28
+    $comments: |-
+      🟡
+      *STT_ActionMsg_Log1.MESSAGE_NO_SKILL_NANIMOSINAI28
     de: ""
-    en: ""
+    en: <%sB_ACTOR> made itself prickly!
     es: ""
     fr: ""
     it: ""
@@ -28595,18 +28597,7 @@ STT_ActionMsg_Simple1:
     pt-BR: ""
     zh-Hans: <%sB_ACTOR>舔了舔糖！
     zh-Hant: <%sB_ACTOR>舔了舔糖！
-  MESSAGE_NO_SKILL_NANIMOSINAI28:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: <%sB_ACTOR>は チクチクしている！
-    ko: '{%sB_ACTOR}|hpp(은,는) 가시를 세우고 있다!'
-    pt-BR: ""
-    zh-Hans: <%sB_ACTOR>正在用尖刺保护自己！
-    zh-Hant: <%sB_ACTOR>正在使用尖刺！
+  MESSAGE_NO_SKILL_NANIMOSINAI28: *STT_ActionMsg_Log1.MESSAGE_NO_SKILL_NANIMOSINAI28
   MESSAGE_NO_SKILL_NANIMOSINAI29:
     $comments: 🔴
     de: ""
@@ -60199,15 +60190,18 @@ STT_BattleMonsterName:
     zh-Hans: 巨目虫领主
     zh-Hant: 巨目蟲領主
   ID_MONSTER_NAME_03202:
-    $comments: 🟡
-    de: ""
-    en: Queen Lunatick
-    es: ""
-    fr: Zygoma-Tique
-    it: ""
+    $comments: |-
+      🟢
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_010, STT_BattleMonsterName.ID_MONSTER_NAME_03202]`
+    de: Königin Zänkische Zecke
+    en: Queen  Lunatick
+    es: Reina Selenita
+    fr: Reine Luna-Tique
+    it: Regina Solletinsetto
     ja: メーダクイン
     ko: 메다 퀸
-    pt-BR: ""
+    pt-BR: Rainha Selenita
     zh-Hans: 巨目虫女王
     zh-Hant: 巨目蟲女王
   ID_MONSTER_NAME_03203:
@@ -66531,7 +66525,8 @@ STT_BattleMonsterName:
   ID_MONSTER_NAME_14504: &STT_BattleMonsterName.ID_MONSTER_NAME_14504
     $comments: |-
       🟢
-      Quest 284, see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030, STT_BattleMonsterName.ID_MONSTER_NAME_14504]`
       *STT_BattleMonsterName.ID_MONSTER_NAME_14504
     de: Tomahawk
     en: Tomahawk
@@ -66954,7 +66949,9 @@ STT_BattleMonsterName:
     zh-Hant: 黑暗束縛者
   ID_MONSTER_NAME_15301:
     $comments: |-
-      🟡
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15301]`
       see `Steam\steamapps\common\DRAGON QUEST XI S\Game\Content\Paks\pakchunk0-WindowsNoEditor.pak\Game\Content\TripleData_Multi\language\{LANGUAGE}\db\Localize.db:TXT_ENEMY_NAME.TXT_ENEMY_NAME_277`
     de: Meuchelscheucher
     en: Hellbound Hunter
@@ -66963,7 +66960,7 @@ STT_BattleMonsterName:
     it: Cacciatore Infernale
     ja: アサシンブラッド
     ko: 어새신 블러드
-    pt-BR: ""
+    pt-BR: Assassino Sanguinário
     zh-Hans: 血腥暗杀者
     zh-Hant: 血腥暗殺者
   ID_MONSTER_NAME_15302:
@@ -67097,16 +67094,21 @@ STT_BattleMonsterName:
     pt-BR: ""
     zh-Hans: 巨大刺针玩偶
     zh-Hant: 巨大刺針人
-  ID_MONSTER_NAME_15406: &ID_MONSTER_NAME_15406
-    $comments: 🟡
-    de: ""
+  ID_MONSTER_NAME_15406: &STT_BattleMonsterName.ID_MONSTER_NAME_15406
+    $comments: |-
+      🟢
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15406]`
+      Die,La,La,La,A
+      *STT_BattleMonsterName.ID_MONSTER_NAME_15406
+    de: Menschenfressende Puppe
     en: Man-Eating Doll
-    es: ""
-    fr: ""
-    it: ""
+    es: Muñeca Comehombres
+    fr: Poupée Mangeuse d'Hommes
+    it: Bambola Mangiauomini
     ja: ひとくいドール
     ko: 식인 인형
-    pt-BR: ""
+    pt-BR: Boneca comedora de Homens
     zh-Hans: 食人布偶
     zh-Hant: 食人布偶
   ID_MONSTER_NAME_15408:
@@ -68757,6 +68759,7 @@ STT_BattleMonsterName:
       see `[STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0422, STT_EventMonsterName_2nd.MS_2_0_8, STT_NpcInfo.NAME_NPC_02167]`
       (272) SYSTEXT_QUESTLIST_NAME_MQ_019_1 [ The Woven Bonds of Courage ] { Main Story }
       see `[STT_QuestListName.SYSTEXT_QUESTLIST_NAME_MQ_019_1, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_MQ_019_1_030]`
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
       Die,La,L',L',A
       \*STT_NpcInfo.NAME_NPC_02167
     de: Dämonische Heldin Anlucia
@@ -68770,16 +68773,21 @@ STT_BattleMonsterName:
     zh-Hans: 魔勇者安露西雅
     zh-Hant: 魔勇者安露西亞
   ID_MONSTER_NAME_BOSS_0423: *STT_NpcInfo.NAME_NPC_02167
-  ID_MONSTER_NAME_BOSS_0424:
-    $comments: 🟡
-    de: ""
-    en: Evil Swordsman Tegram
-    es: ""
-    fr: ""
-    it: ""
+  ID_MONSTER_NAME_BOSS_0424: &STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0424
+    $comments: |-
+      🟢
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0424]`
+      *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0424
+      Der,El,L',Lo,O
+    de: Dämonische Schwertkämpfer Tegram
+    en: Demonic Swordsman Tegram
+    es: Espadachín Demoníaco Tegram
+    fr: Épéiste Démoniaque Tegram
+    it: Spadaccino Demoniaco Tegram
     ja: 魔剣士テグラム
     ko: 마검사 테그람
-    pt-BR: ""
+    pt-BR: Espadachim Demoníaco Tegram
     zh-Hans: 魔剑士提古拉姆
     zh-Hant: 魔劍士提古拉姆
   ID_MONSTER_NAME_BOSS_0430: &STT_NpcInfo.NAME_NPC_02040
@@ -70942,7 +70950,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_03202:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_010, STT_BattleMonsterName.ID_MONSTER_NAME_03202]`
     de: ""
     en: ""
     es: ""
@@ -76925,7 +76936,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_14504:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030,STT_BattleMonsterName.ID_MONSTER_NAME_14504]`
     de: ""
     en: ""
     es: ""
@@ -77309,7 +77323,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_15301:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15301]`
     de: ""
     en: ""
     es: ""
@@ -77447,7 +77464,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_15406:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15406]`
     de: ""
     en: ""
     es: ""
@@ -78755,7 +78775,10 @@ STT_BattleMonsterName:
     zh-Hans: Dummy
     zh-Hant: DUMMY
   RUBY_ID_MONSTER_NAME_BOSS_0424:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0424]`
     de: ""
     en: ""
     es: ""
@@ -211295,7 +211318,10 @@ STT_CommonItem:
     zh-Hans: DUMMY
     zh-Hant: DUMMY
   NAME_ID_ITEM_MATERIAL_ANKOKUNOJUMOKU:
-    $comments: 🟢
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_ANKOKUNOJUMOKU]`
     de: Finsterzweig
     en: Fatalistick
     es: Palitroque Letal
@@ -211307,12 +211333,15 @@ STT_CommonItem:
     zh-Hans: 暗黑树木
     zh-Hant: 暗黑樹木
   EXPLANATION_ID_ITEM_MATERIAL_ANKOKUNOJUMOKU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_ANKOKUNOJUMOKU]`
     de: ""
     en: |-
-      Sinister wood
-      scrap suffused
-      with evil auras.
+      Sinister wood scrap
+      suffused with evil
+      auras
     es: ""
     fr: ""
     it: ""
@@ -211330,7 +211359,10 @@ STT_CommonItem:
       寄宿著黑暗氣息的
       不尋常樹木
   RUBY_ID_ITEM_MATERIAL_ANKOKUNOJUMOKU:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_ANKOKUNOJUMOKU]`
     de: ""
     en: ""
     es: ""
@@ -212954,7 +212986,10 @@ STT_CommonItem:
     zh-Hans: DUMMY
     zh-Hant: DUMMY
   NAME_ID_ITEM_MATERIAL_HEBINONUKEGARA:
-    $comments: 🟡
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_HEBINONUKEGARA]`
     de: Schlangenhaut
     en: Snakeskin
     es: Piel de Serpiente
@@ -212962,16 +212997,18 @@ STT_CommonItem:
     it: Pelle di Serpente
     ja: へびのぬけがら
     ko: 뱀 껍질
-    pt-BR: ""
+    pt-BR: Pele de Serpente
     zh-Hans: 蛇蜕
     zh-Hant: 蛇蛻
   EXPLANATION_ID_ITEM_MATERIAL_HEBINONUKEGARA:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_HEBINONUKEGARA]`
     de: ""
     en: |-
-      Sloughed-off
-      skin of a
-      slithery snake.
+      The shedded-skin of
+      a snake
     es: ""
     fr: ""
     it: ""
@@ -212989,7 +213026,10 @@ STT_CommonItem:
       蛇脫皮後
       留下的外皮
   RUBY_ID_ITEM_MATERIAL_HEBINONUKEGARA:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_HEBINONUKEGARA]`
     de: ""
     en: ""
     es: ""
@@ -213379,7 +213419,10 @@ STT_CommonItem:
     zh-Hans: DUMMY
     zh-Hant: DUMMY
   NAME_ID_ITEM_MATERIAL_IKAZUTINOTAMA:
-    $comments: 🟡
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_IKAZUTINOTAMA]`
     de: Blitzbrocken
     en: Thunderball
     es: Bolatrueno
@@ -213387,16 +213430,19 @@ STT_CommonItem:
     it: Sfera del Tuono
     ja: いかずちのたま
     ko: 천둥의 구슬
-    pt-BR: ""
+    pt-BR: Bola de Trovão
     zh-Hans: 雷鸣珠
     zh-Hant: 雷鳴珠
   EXPLANATION_ID_ITEM_MATERIAL_IKAZUTINOTAMA:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_IKAZUTINOTAMA]`
     de: ""
     en: |-
-      Chunk of rock
-      charged with an
-      electric energy.
+      An orb crystallized
+      with the power of
+      lightning
     es: ""
     fr: ""
     it: ""
@@ -213414,7 +213460,10 @@ STT_CommonItem:
       雷之力量
       結晶而成的珠子
   RUBY_ID_ITEM_MATERIAL_IKAZUTINOTAMA:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_CommonItem.*_ID_ITEM_MATERIAL_IKAZUTINOTAMA]`
     de: ""
     en: ""
     es: ""
@@ -251278,24 +251327,31 @@ STT_DaijinamonoItem:
     zh-Hans: gegeda
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI:
-    $comments: 🔴
-    de: ""
+    $comments: |-
+      🟢
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
+      Das,El,L',L',O
+    de: Obsidianauge
     en: Obsidian Eye
-    es: ""
-    fr: ""
-    it: ""
+    es: Ojo de Obsidiana
+    fr: Œil d'Obsidienne
+    it: Occhio d'Ossidiana
     ja: 黒曜のひとみ
     ko: 흑요석 눈동자
-    pt-BR: ""
+    pt-BR: Olho de Obsidiana
     zh-Hans: 黑曜之瞳
     zh-Hant: 黑曜之眼
   EXPLANATION_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
     de: ""
     en: |-
-      Rare gem lit by
-      a ray of light
-      in the dark.
+      A rare gem seen when
+      lit by a blacklight's
+      beam
     es: ""
     fr: ""
     it: ""
@@ -251317,7 +251373,10 @@ STT_DaijinamonoItem:
       射出一道亮光的
       稀有寶石
   RUBY_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
     de: ""
     en: ""
     es: ""
@@ -253124,7 +253183,10 @@ STT_DaijinamonoItem:
     zh-Hans: malibudexin
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: Sorcery Soul
     es: ""
@@ -253136,12 +253198,15 @@ STT_DaijinamonoItem:
     zh-Hans: 魔力炼魂
     zh-Hant: 魔力煉魂
   EXPLANATION_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: |-
-      Magical jewel formed
+      A magical jewel formed
       from within the body
-      of a monster.
+      of a monster
     es: ""
     fr: ""
     it: ""
@@ -253163,7 +253228,10 @@ STT_DaijinamonoItem:
       反覆淬鍊而成的
       魔力之魂
   RUBY_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: ""
     es: ""
@@ -260158,24 +260226,31 @@ STT_DaijinamonoItem:
     zh-Hans: feitianxie
     zh-Hant: DUMMY
   NAME_ID_ITEM_DAIJINAMONO_SORUTOKWOTU:
-    $comments: 🟡
-    de: ""
-    en: Salt Quartz
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_040, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU]`
+      Das,La,Le,Il,O
+    de: Steinsalz
+    en: Rock Salt
+    es: Sal Gema
+    fr: Sel Gemme
+    it: Salgemma
     ja: ソルトクォーツ
     ko: 솔트 쿼츠
-    pt-BR: ""
+    pt-BR: Sal-Gema
     zh-Hans: 石英盐
     zh-Hant: 鹽水晶
   EXPLANATION_ID_ITEM_DAIJINAMONO_SORUTOKWOTU:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_040, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU]`
     de: ""
     en: |-
-      Lump of salt that
+      A lump of salt that
       shines beautifully
-      like a crystal.
+      like quartz
     es: ""
     fr: ""
     it: ""
@@ -260197,7 +260272,10 @@ STT_DaijinamonoItem:
       閃著光芒的
       美麗鹽塊
   RUBY_ID_ITEM_DAIJINAMONO_SORUTOKWOTU:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_040, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU]`
     de: ""
     en: ""
     es: ""
@@ -266056,15 +266134,18 @@ STT_Emote: &STT_Emote
     zh-Hans: 抽牌
     zh-Hant: 抽牌
   NAME_EMOTE_NO_CLAP:
-    $comments: 🔴
-    de: ""
-    en: Clap
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_030, STT_Emote.NAME_EMOTE_NO_CLAP]`
+    de: Applaudieren
+    en: Applaud
+    es: Aplaudir
+    fr: Applaudir
+    it: Applaudire
     ja: はくしゅ
     ko: 박수
-    pt-BR: ""
+    pt-BR: Aplaudir
     zh-Hans: 鼓掌
     zh-Hant: 鼓掌
   NAME_EMOTE_NO_COIN:
@@ -272128,30 +272209,21 @@ STT_EventMonsterName_2nd: #pakchunk2-{PLATFORM}.utoc/Game/Content/DLC/Ver2/Strin
   AQ_019_1:
     $comments: |-
       🟡
-      see `[STT_BattleMonsterName.ID_MONSTER_NAME_15406]`
-    de: ""
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15406]`
+      Die,Las,Les,Le,As
+    de: Menschenfressenden Puppen
     en: Man-Eating Dolls
-    es: ""
-    fr: ""
-    it: ""
+    es: Muñecas Comehombres
+    fr: Poupées Mangeuses d'Hommes
+    it: Bambole Mangiauomini
     ja: ひとくいドールたち
     ko: ""
-    pt-BR: ""
+    pt-BR: Bonecas comedoras de Homens
     zh-Hans: ""
     zh-Hant: ""
   AQ_019_2: *STT_BattleMonsterName.ID_MONSTER_NAME_14504
-  AQ_019_3:
-    $comments: 🟡
-    de: ""
-    en: Evil Swordsman Tegram
-    es: ""
-    fr: ""
-    it: ""
-    ja: 魔剣士テグラム
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  AQ_019_3: *STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0424
   KQ_111_1: *STT_BattleMonsterName.ID_MONSTER_NAME_13105
   KQ_111_2: *STT_BattleMonsterName.ID_MONSTER_NAME_16002
   KQ_111_3_1: *STT_BattleMonsterName.ID_MONSTER_NAME_11002
@@ -324691,13 +324763,14 @@ STT_LoadingTips:
       煩惱或思考事情時，都會到這座
       勇者聖壇祈禱，沉澱心靈。
   SYSTXT_TIPS_MESSAGE_YOUGOSYOKAI_00090:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
     en: |-
-      A secret stone that, when used by a hero, can transcend even dimensional walls and
-      travel to any location of your choice.
-      If you investigate the Stone Tower of Courage, you will be able to borrow the power of the hero and
-      travel back and forth between the true world and the false world.
+      A secret stone that, when used by a hero, can transcend
+      even dimensional walls and travel to any location of your
+      choice. If you investigate a Bravestone Tower, you will
+      be able to borrow the Hero's power and travel back and
+      forth between the True and False worlds.
     es: ""
     fr: ""
     it: ""
@@ -328523,12 +328596,11 @@ STT_LoadingTips:
     en: |-
       True Gran Zedora Kingdom's strong, kind, and cheerful
       princess. She was raised not knowing, she possessed the
-      Hero's power, and resolved as a child to become her
-      brother Toma's Guiding Ally. Just before her brother's
-      death, she was told the truth, but losing her brother
-      sent her into a deep depression, and until awakening as
-      the Hero, her memories were sealed and for a short
-      while she lead a life as 'Mishua'.
+      Hero's power, and resolved as a child to become her brother
+      Toma's Guiding Ally. Just before her brother's death, she was
+      told the truth, but losing her brother sent her into a deep
+      depression, and until awakening as the Hero, her memories
+      were sealed and for a short while she lead a life as 'Mishua'.
     es: ""
     fr: ""
     it: ""
@@ -328644,12 +328716,14 @@ STT_LoadingTips:
       身為偉大的國王並不好戰，極力追求
       以平穩之道解決問題，也會視形勢改變立場。
   SYSTXT_TIPS_MESSAGE_ZINBUTSUSYOKAI_00980:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
     en: |-
-      Wife of King Arios and mother of Thoma and Anlucia. As a mother, she is always worried about her child, who is fighting against demons. She
-      She made a royal cloak and
-      She planned to give it to Thomas, who was killed in battle.
+      Wife of King Arios and mother of Toma and Anlucia.
+      As a mother, she is always worried about her children,
+      who are fighting against the demons. She made a royal
+      cloak and planned to give it to Toma, whom was killed
+      in battle.
     es: ""
     fr: ""
     it: ""
@@ -338155,9 +338229,9 @@ STT_MasteryItems:
     zh-Hans: 盗贼时所受的伤害减少了！
     zh-Hant: 為盜賊時承受的傷害量減少了！
   PA_ODDSTATUS_NO_DMCUT_10_WAR:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
-    en: ""
+    en: "As a Warrior, damage taken is now reduced!"
     es: ""
     fr: ""
     it: ""
@@ -354501,12 +354575,16 @@ STT_Monster_Tips1_ver1:
       擅長讓對手觸電
       從而封印其行動。
   SYSTXT_MONSTER_TIPS1_MONSTER_NO_03202:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_010, STT_BattleMonsterName.ID_MONSTER_NAME_03202]`
     de: ""
     en: |-
-      The queen of the
-      Medha world who wears the power of thunder.
-      It glares with its big eyes and paralyzes those it meets.
+      A queen of the Lunatick world who
+      embodies the power of lightning. It
+      paralyzes those who meet the gaze
+      of its giant eyes.
     es: ""
     fr: ""
     it: ""
@@ -371072,11 +371150,16 @@ STT_Monster_Tips2_ver1:
       但據說在某個厲害的巨目蟲面前
       這傢伙也會抬不起頭……
   SYSTXT_MONSTER_TIPS2_MONSTER_NO_03202:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_010, STT_BattleMonsterName.ID_MONSTER_NAME_03202]`
     de: ""
     en: |-
-      A queen who protects her nest with many soldiers. She seems to be harsh on
-      Maeda Lord.
+      Her Majesty herself protects the
+      nest alongside her many soldiers.
+      She seems to keep a glaring eye on
+      the Lunatick Lord.
     es: ""
     fr: ""
     it: ""
@@ -387183,13 +387266,18 @@ STT_Monster_Tips1_ver2:
       身體顏色有如燃燒一般。
       會在吐出烈焰的同時，
       不時使出沉重一擊。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_14504:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_14504: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_14504
+    $comments: |-
+      🔴
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030,STT_BattleMonsterName.ID_MONSTER_NAME_14504]`
+      *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_14504
     de: ""
     en: |-
-      A monster that drifted into the Gharial Cave of the false world from somewhere.
-      Swings around with a giant ax
-      Mows down everything.
+      A monster that drifted into the
+      Garial Cave of the false world from
+      somewhere. Swings around with a
+      giant ax to mows down everything.
     es: ""
     fr: ""
     it: ""
@@ -388059,12 +388147,18 @@ STT_Monster_Tips1_ver2:
       陰沉傢伙。
       會使我方行動遲緩
       或是陷入睡眠狀態。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_15301:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_15301: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15301
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15301]`
+      *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15301
     de: ""
     en: |-
-      A bloody assassin fascinated by the power of darkness.
-      He is good at delivering a final blow to opponents who have been put to sleep.
+      A blood-stained assassin fascinated
+      by the power of darkness. Excels at
+      delivering final blows to sleeping
+      opponents.
     es: ""
     fr: ""
     it: ""
@@ -388353,12 +388447,17 @@ STT_Monster_Tips1_ver2:
       手上拿著巨大的刺針。
       會以刺客突襲
       奪取冒險者的性命。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_15406:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_15406: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15406
+    $comments: |-
+      🔴
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15406]`
+      *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15406
     de: ""
     en: |-
-      It lives in the depths of a dark cave and preys on creatures that pass by.
-      Even large creatures attack in groups.
+      It lives in the depths of dark caves
+      and preys on creatures that pass by.
+      Even attacks large creatures in groups.
       He kills them by sticking out their thorns.
     es: ""
     fr: ""
@@ -390018,13 +390117,18 @@ STT_Monster_Tips1_ver2:
       安露西亞公主。
       只要披上闇之衣，
       所有攻擊都對她無效。
-  SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0424:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0424: &STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0424
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0424]`
+      *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0424
     de: ""
     en: |-
-      Old Dime's grandson Tegram is controlled by
-      the spirit of the demon hero Anlucia and transformed.
-      Has abilities comparable to the Demon Hero.
+      Old Dyme's grandson controlled and
+      transformed by Demonic Heroine
+      Anlucia's spirit. Has abilities
+      comparable to her.
     es: ""
     fr: ""
     it: ""
@@ -393540,8 +393644,12 @@ STT_Monster_Tips2_Ver2:
       擅長使用斧頭，
       但實際上只是亂揮一把，
       名實不符的龍。
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_14504:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_14504: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_14504
+    $comments: |-
+      🔴
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030,STT_BattleMonsterName.ID_MONSTER_NAME_14504]`
+      *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_14504
     de: ""
     en: |-
       Tomahawk has used the same ax for
@@ -394428,13 +394536,17 @@ STT_Monster_Tips2_Ver2:
       奇特怪物。
       正在挑戰刻意將自己綁起來，
       並在這種狀態下生存。
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_15301:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_15301: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15301
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15301]`
+      *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15301
     de: ""
     en: |-
-      For some reason, I love
-      jumping from high places, so I go out on my days off and enjoy
-      bungee jumping.
+      For some reason, it loves jumping
+      from high places, so on holiday it
+      enjoys bungee jumping.
     es: ""
     fr: ""
     it: ""
@@ -394732,14 +394844,17 @@ STT_Monster_Tips2_Ver2:
       被刺中會痛１０００倍。
       若是被一千根針刺到，
       就會痛１００萬倍。
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_15406:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_15406: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15406
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15406]`
+      *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15406
     de: ""
     en: |-
-      Despite its scary name,
-      It does not eat humans.
-      It sticks out the thorns in its head and
-      sucks out its body fluids.
+      Despite its scary name, it does not
+      eat humans. It sticks out the thorns
+      in its head and sucks out one's blood.
     es: ""
     fr: ""
     it: ""
@@ -396404,12 +396519,18 @@ STT_Monster_Tips2_Ver2:
       唯有最後倖存下來的人
       才是真正的存在。
       我才是真正的勇者！
-  SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0424:
-    $comments: 🔴
+  SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0424: &STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0424
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_030, STT_BattleMonsterName.ID_MONSTER_NAME_BOSS_0424]`
+      *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0424
     de: ""
     en: |-
-      In order to reassure Old Dime,
-      Tegram decided to become Princess Anlucia's royal guard. His determination was betrayed by the princess in question.
+      In order to reassure Old Dyme,
+      Tegram decided to become Princess
+      Anlucia's royal guard. His faith was
+      betrayed by said Princess.
     es: ""
     fr: ""
     it: ""
@@ -422069,7 +422190,8 @@ STT_NpcInfo:
       (03/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_004, STT_NpcInfo.NAME_NPC_02030]`
       (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
-      see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_000`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Minister Rigez
     en: Minister Rigez
     es: Ministro Rigez
@@ -425270,32 +425392,32 @@ STT_NpcInfo:
     zh-Hant: 妮爾莎
   NAME_NPC_02280:
     $comments: |-
-      🟡, M
+      🟢, M
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02280]`
-    de: ""
+    de: Chitta
     en: Chitta
-    es: ""
-    fr: ""
-    it: ""
+    es: Chitta
+    fr: Chitta
+    it: Chitta
     ja: チッタ
     ko: 칫타
-    pt-BR: ""
+    pt-BR: Chitta
     zh-Hans: 奇塔
     zh-Hant: 奇塔
   NAME_NPC_02281:
     $comments: |-
-      🟡, M
+      🟢, M
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02281]`
-    de: ""
+    de: Godley
     en: Godley
-    es: ""
-    fr: ""
-    it: ""
+    es: Godley
+    fr: Godley
+    it: Godley
     ja: ゴドリー
     ko: 고드리
-    pt-BR: ""
+    pt-BR: Godley
     zh-Hans: 葛德利
     zh-Hant: 葛德利
   NAME_NPC_02282:
@@ -425330,17 +425452,17 @@ STT_NpcInfo:
     zh-Hant: 約南
   NAME_NPC_02284:
     $comments: |-
-      🟡, F
+      🟢, F
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02284]`
-    de: ""
-    en: Edny
-    es: ""
-    fr: ""
-    it: ""
+    de: Edony
+    en: Edony
+    es: Edony
+    fr: Edony
+    it: Edony
     ja: エドニィ
     ko: 에드니
-    pt-BR: ""
+    pt-BR: Edony
     zh-Hans: 爱德妮
     zh-Hant: 愛德妮
   NAME_NPC_02285:
@@ -425360,17 +425482,17 @@ STT_NpcInfo:
     zh-Hant: 愛露涅
   NAME_NPC_02286:
     $comments: |-
-      🟡, F
+      🟢, F
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02286]`
-    de: ""
+    de: Cherika
     en: Cherika
-    es: ""
-    fr: ""
-    it: ""
+    es: Cherika
+    fr: Cherika
+    it: Cherika
     ja: チェリカ
     ko: 체리카
-    pt-BR: ""
+    pt-BR: Cherika
     zh-Hans: 恰莉卡
     zh-Hant: 雀莉卡
   NAME_NPC_02287:
@@ -425450,6 +425572,7 @@ STT_NpcInfo:
       🟢, see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_010`, M
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02292]`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Tomac
     en: Tomac
     es: Tomac
@@ -425465,6 +425588,7 @@ STT_NpcInfo:
       🟢, see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_010`, F
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02293]`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Tize
     en: Tize
     es: Tize
@@ -425480,6 +425604,7 @@ STT_NpcInfo:
       🟢, see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_010`, F
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02294]`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Simone
     en: Simone
     es: Simone
@@ -425510,6 +425635,7 @@ STT_NpcInfo:
       🟢, M
       (01/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_001, STT_NpcInfo.NAME_NPC_02296]`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
       Der,El,Le,Il,O
     de: Bürgermeister Baffle
     en: Mayor Baffle
@@ -426496,6 +426622,7 @@ STT_NpcInfo:
       🟢, M
       (03/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_004, STT_NpcInfo.NAME_NPC_02374]`
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Bahar
     en: Bahar
     es: Bahar
@@ -426511,8 +426638,10 @@ STT_NpcInfo:
       🟢, M
       (03/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_004, STT_NpcInfo.NAME_NPC_02375]`
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
       (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
-      see `STT_NpcInfo.NAME_NPC_02375, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_020`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Cannock
     en: Cannock
     es: Cannock
@@ -426543,6 +426672,9 @@ STT_NpcInfo:
       🟢, M
       (05/29) Story of Gran Zedora [ 3 Butterflies - Anlucia's Memories ] { Main Story }
       see `[STT_CareerStoryVer2.SYSTXT_CAREER_STORY_NIS5_006, STT_NpcInfo.NAME_NPC_02377]`
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Kipper
     en: Kipper
     es: Kipper
@@ -433003,7 +433135,8 @@ STT_NpcInfo:
     $comments: |-
       🟢, M
       (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
-      see `STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_020`
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: Tegram
     en: Tegram
     es: Tegram
@@ -434822,7 +434955,7 @@ STT_NpcInfo:
     pt-BR: ""
     zh-Hans: 佩西
     zh-Hant: 佩西
-  NAME_NPC_03046: *ID_MONSTER_NAME_15406
+  NAME_NPC_03046: *STT_BattleMonsterName.ID_MONSTER_NAME_15406
   NAME_NPC_03047: *STT_BattleMonsterName.ID_MONSTER_NAME_14504
   NAME_NPC_03048:
     $comments: 🔴, F
@@ -493513,12 +493646,12 @@ STT_OddStatusExplanation:
       承受的傷害
       減輕１０點
   PA_ODDSTATUS_NO_DMCUT_10_WAR:
-    $comments: 🔴
+    $comments: 🟡
     de: ""
     en: |-
-      Reduce
-      damage received as a warrior by
-      10
+      As a Warrior, damage
+      taken is now reduced
+      by 10
     es: ""
     fr: ""
     it: ""
@@ -703169,11 +703302,14 @@ STT_QuestListDetail:
       偽艾拉哈奇羅的人們感謝賽拉菲，
       似乎決定今後將在賽拉菲的領導下治理國家。
   SYSTEXT_QUESTLIST_NAME_AQ_019_1_000:
-    $comments: 🟡, Quest 283
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_000, STT_NpcInfo.NAME_NPC_02029]`
     de: ""
     en: |-
-      In F. Gran Zedora Castle's throne room, Minister Riges seems to be
-      troubled about something.
+      In F. Gran Zedora Castle's throne room, Minister Rigez seems to be
+      troubled by something.
     es: ""
     fr: ""
     it: ""
@@ -703191,11 +703327,14 @@ STT_QuestListDetail:
       偽古蘭澤朵拉城王座之間的
       里格斯大臣似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_AQ_019_1_005:
-    $comments: 🟡, Quest 283
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_005, STT_NpcInfo.NAME_NPC_02029]`
     de: ""
     en: |-
-      In F. Gran Zedora Castle's throne room, Minister Riges asked that we
-      help him!
+      In F. Gran Zedora Castle's throne room, Minister Rigez asked that we act
+      as his assistant!
     es: ""
     fr: ""
     it: ""
@@ -703217,12 +703356,15 @@ STT_QuestListDetail:
       里格斯大臣委託，
       希望能幫他分攤工作。
   SYSTEXT_QUESTLIST_NAME_AQ_019_1_010:
-    $comments: 🟡, Quest 283
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_010, STT_NpcInfo.NAME_NPC_02029]`
     de: ""
     en: |-
-      In F. Gran Zedora Castle's throne room, Minister Riges asked that we
-      help him! Inside Reviewle Highway North's Sea Breeze Cave, someone is
-      reportedly collapsed there, so let's go rescue them.
+      In F. Gran Zedora Castle's throne room, Minister Rigez asked that we act
+      as his assistant! Inside Reviewle Highway North's Seabreeze Cave,
+      someone is reportedly collapsed there, so let's go rescue them.
     es: ""
     fr: ""
     it: ""
@@ -703247,11 +703389,14 @@ STT_QuestListDetail:
       接獲報告，發現有人倒臥在瑞比爾幹道北部
       海風洞窟的深處，前去救出吧。
   SYSTEXT_QUESTLIST_NAME_AQ_019_1_020:
-    $comments: 🟡, Quest 283
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_020, STT_NpcInfo.NAME_NPC_02029]`
     de: ""
     en: |-
-      At the request of Minister Riges in F. Gran Zedora Castle's throne
-      room, we went to Reviewle Highway North's Sea Breeze Cave to rescue the
+      At the request of Minister Rigez in F. Gran Zedora Castle's throne room,
+      we went to Reviewle Highway North's Seabreeze Cave to rescue the
       collapsed person. We defeated the monsters that were after the collapsed
       man, whom asked us to bring him Chef Cannock's food from Gran Zedora
       Castle!
@@ -703280,14 +703425,17 @@ STT_QuestListDetail:
       雖然打倒了想要襲擊倒臥男子的怪物，但無法起身的男子委託，
       希望能替他帶來古蘭澤朵拉城卡諾克做的料理。
   SYSTEXT_QUESTLIST_NAME_AQ_019_1_030:
-    $comments: 🟡, Quest 283
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_030, STT_NpcInfo.NAME_NPC_02029]`
     de: ""
     en: |-
-      At the request of Minister Riges in F. Gran Zedora Castle's throne
-      room, we went to Reviewle Highway North's Sea Breeze Cave and rescued
-      the collapsed person. He introduced himself as Tegram, then went to
-      the castle to tell his grandfather about his being safe. Let's report
-      back to Minister Riges.
+      At the request of Minister Rigez in F. Gran Zedora Castle's throne room,
+      we went to Reviewle Highway North's Seabreeze Cave and rescued the
+      collapsed person. He introduced himself as Tegram, then went to the castle
+      to tell his grandfather about his being safe. Let's report back to Minister
+      Rigez.
     es: ""
     fr: ""
     it: ""
@@ -703313,14 +703461,17 @@ STT_QuestListDetail:
       他自稱提古拉姆，為了告知祖父自己平安無事前往了城裡。
       回去向里格斯大臣報告吧。
   SYSTEXT_QUESTLIST_NAME_AQ_019_1_200:
-    $comments: 🟡, Quest 283
+    $comments: |-
+      🔴
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_200, STT_NpcInfo.NAME_NPC_02029]`
     de: ""
     en: |-
-      At the request of Minister Riges in F. Gran Zedora Castle's throne
-      room, we the chief attendant, Old Dyme's grandson, Tegram. Upon
-      Tegram's return to the castle, he learned of Old Dyme's death, and he
-      seems to be thinking about what can be done about the people of
-      kingdom's lost wills to live.
+      At the request of Minister Rigez in F. Gran Zedora Castle's throne room,
+      we the chief attendant, Old Dyme's grandson, Tegram. Upon Tegram's
+      return to the castle, he learned of Old Dyme's death, and he seems to be
+      thinking about what can be done about the people of kingdom's lost wills
+      to live.
     es: ""
     fr: ""
     it: ""
@@ -703346,11 +703497,14 @@ STT_QuestListDetail:
       返回城中的提古拉姆得知戴姆爺爺的死訊，但為了王國
       喪失生存動力的國人們，他似乎開始思考自己能做些什麼。
   SYSTEXT_QUESTLIST_NAME_AQ_019_2_000:
-    $comments: 🟡, Quest 284
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_000, STT_NpcInfo.NAME_NPC_02296]`
     de: ""
     en: |-
-      Mayor Baffle of the fake Gran Zedora castle town
-      seems to be troubled by something.
+      In F. Gran Zedora Castle Town, Mayor Baffle seems to be troubled by
+      something.
     es: ""
     fr: ""
     it: ""
@@ -703367,14 +703521,17 @@ STT_QuestListDetail:
     zh-Hant: |-
       偽古蘭澤朵拉城鎮的巴福爾鎮長
       似乎遇到什麼困擾。
-  SYSTEXT_QUESTLIST_NAME_AQ_019_2_005:
-    $comments: 🟡, Quest 284
+  SYSTEXT_QUESTLIST_NAME_AQ_019_2_005: &STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_005
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_005, STT_NpcInfo.NAME_NPC_02296]`
+      *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_005
     de: ""
     en: |-
-      To Mayor Baffle of the fake Gran Zedora castle town
-      I want to know the details of Tegram's reputation that has been
-      increasing in the castle town recently, so I asked about 3 residents
-      of a nearby private house about Tegram. I want you to come!
+      In F. Gran Zedora Castle Town, Mayor Baffle wants to know the full
+      details of Tegram's recent growing reputation in the castle town, and
+      asked us to go hear about Tegram from 3 nearby residents!
     es: ""
     fr: ""
     it: ""
@@ -703398,47 +703555,18 @@ STT_QuestListDetail:
       提古拉姆最近在市鎮的評價不斷高漲，為了瞭解詳情，
       希望能向附近民房３位左右的居民
       打聽一下提古拉姆的事。
-  SYSTEXT_QUESTLIST_NAME_AQ_019_2_010:
-    $comments: 🟡, Quest 284
-    de: ""
-    en: |-
-      To Mayor Baffle of the fake Gran Zedora castle town
-      I want to know the details of Tegram's reputation that has been
-      increasing in the castle town recently, so I asked about 3 residents
-      of a nearby private house about Tegram. I want you to come!
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      偽りのグランゼドーラ城下町の　バッフル町長に　
-      最近　城下で高まっている　テグラムの評判の
-      くわしい内容を知りたいので　近くの民家の住人　３人くらいに　
-      テグラムのことを　聞いてきてほしいのじゃ！　と頼まれた。
-    ko: |-
-      가짜 그랑제도라 시가지의 바플 촌장에게
-      최근 시가지를 들썩이게 한 테그람에 대해
-      자세한 평판을 알고 싶으니 3명 정도 근처 민가의 주민에게
-      테그람에 대해 물어봐 달라는 부탁을 받았다.
-    pt-BR: ""
-    zh-Hans: |-
-      受伪古兰泽朵拉城区的巴福尔镇长委托，
-      在附近的民居中寻找３个左右的居民，
-      打听一下最近名声很好的提古拉姆。
-    zh-Hant: |-
-      偽古蘭澤朵拉城鎮的巴福爾鎮長委託，
-      提古拉姆最近在市鎮的評價不斷高漲，為了瞭解詳情，
-      希望能向附近民房３位左右的居民
-      打聽一下提古拉姆的事。
+  SYSTEXT_QUESTLIST_NAME_AQ_019_2_010: *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_005
   SYSTEXT_QUESTLIST_NAME_AQ_019_2_015:
-    $comments: 🟡, Quest 284
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_015, STT_NpcInfo.NAME_NPC_02296]`
     de: ""
     en: |-
-      To Mayor Baffle of the false castle town of Gran Zedora, I would like
-      to know the details of
-      Tegram's reputation that has been increasing in the castle town
-      recently, so I would like you to ask about 3 residents of nearby
-      private houses about Tegram. I finished listening to
-      's story. Let's go back to Mayor Baffle and report.
+      In F. Gran Zedora Castle Town, Mayor Baffle wants to know the full
+      details of Tegram's recent growing reputation in the castle town, and
+      asked us to go hear about Tegram from 3 nearby residents! We finished
+      listening to everyone's story, so let's report back to Mayor Baffle.
     es: ""
     fr: ""
     it: ""
@@ -703464,12 +703592,15 @@ STT_QuestListDetail:
       打聽一下提古拉姆的事，因此到處打聽了一下。
       回去向巴福爾鎮長報告吧。
   SYSTEXT_QUESTLIST_NAME_AQ_019_2_016:
-    $comments: 🟡, Quest 284
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_016, STT_NpcInfo.NAME_NPC_02296]`
     de: ""
     en: |-
-      In False Gran Zedora Castle Town, Mayor Baffle, asked that we listen
-      to the man in question, Tegram, about why he is helping people!
-      Tegram seems to often appear in the castle's throne room.
+      In F. Gran Zedora Castle Town, Mayor Baffle asked us to go listen to
+      the man in question, Tegram, on why he is helping people! It seems that
+      Tegram often appears in the castle's throne room.
     es: ""
     fr: ""
     it: ""
@@ -703495,14 +703626,16 @@ STT_QuestListDetail:
       瞭解一下他為何要幫助他人。
       提古拉姆似乎很常出現在城中的王座之間。
   SYSTEXT_QUESTLIST_NAME_AQ_019_2_020:
-    $comments: 🟡, Quest 284
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_020, STT_NpcInfo.NAME_NPC_02296]`
     de: ""
     en: |-
-      At the request of Mayor Baffle in False Gran Zedora Castle Town,
-      we went to
-      Tegram to talk to him. Tegram said he was doing what he could for the
-      sake of the kingdom and headed off to exterminate the monsters.
-      Let's go back to report to Mayor Baffle.
+      In F. Gran Zedora Castle Town, Mayor Baffle asked us to go listen to
+      the man in question, Tegram, on why he is helping people! Tegram said
+      that he was doing what he could for the kingdom's sake, then headed off
+      to strike down monsters. Let's go back to report to Mayor Baffle.
     es: ""
     fr: ""
     it: ""
@@ -703527,15 +703660,18 @@ STT_QuestListDetail:
       找提古拉姆瞭解了一下狀況。提古拉姆表示，自己只是為了王國
       做些自己力所能及的事，隨後就去驅除怪物了。
       回去向巴福爾鎮長報告吧。
-  SYSTEXT_QUESTLIST_NAME_AQ_019_2_030:
-    $comments: 🟡, Quest 284
+  SYSTEXT_QUESTLIST_NAME_AQ_019_2_030: &STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030, STT_NpcInfo.NAME_NPC_02296]`
+      *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030
     de: ""
     en: |-
-      At the request of Mayor Baffle in False Gran Zedora Castle Town,
-      we listen to
-      Tegram's story, and I reported it. Mayor Baffle heard the report and
-      asked him to exterminate the monsters that appeared in Gharial Cave in
-      Gran Zedora territory on behalf of the busy Tegram! he asked.
+      At the request of Mayor Baffle in F. Gran Zedora Castle Town, we listened
+      to Tegram's story, and reported it. Mayor Baffle heard the report and asked
+      us to strike down the monsters that appeared in Gran Zedora Territory's
+      Garial Cave on behalf of the busy Tegram!
     es: ""
     fr: ""
     it: ""
@@ -703560,49 +703696,18 @@ STT_QuestListDetail:
       並回報了。巴福爾鎮長在聽了報告後委託，
       希望能代替忙碌的提古拉姆
       驅除出現在古蘭澤朵拉領土加利亞爾洞的怪物。
-  SYSTEXT_QUESTLIST_NAME_AQ_019_2_043:
-    $comments: 🟡, Quest 284
-    de: ""
-    en: |-
-      At the request of Mayor Baffle in False Gran Zedora Castle Town,
-      we listen to
-      Tegram's story, and I reported it. Mayor Baffle heard the report and
-      asked him to exterminate
-      the monsters that appeared in Gharial Cave in Gran Zedora territory on
-      behalf of the busy Tegram! he asked.
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      偽りのグランゼドーラ城下町の　バッフル町長に　テグラムの話を
-      聞いてくるよう頼まれ　報告した。報告を聞いたバッフル町長は　
-      忙しいテグラムに代わり　グランゼドーラ領のガリアル洞に
-      現れた魔物を　退治してほしい！　と頼んできた。
-    ko: |-
-      가짜 그랑제도라 시가지의 바플 촌장에게 테그람의 이야기를
-      듣고 오라는 부탁을 받고 보고했다. 보고를 들은 바플 촌장은
-      바쁜 테그람 대신 그랑제도라령 가리알 동굴에
-      나타난 마물을 퇴치해 달라고 부탁했다.
-    pt-BR: ""
-    zh-Hans: |-
-      受伪古兰泽朵拉城区的巴福尔镇长委托，
-      向提古拉姆询问了情况，并回来报告。
-      在巴福尔镇长听了报告之后，受他委托代替忙碌的提古拉姆
-      去打倒出现在古兰泽朵拉领土的加利亚尔洞的怪物。
-    zh-Hant: |-
-      受偽古蘭澤朵拉城鎮的巴福爾鎮長委託，找提古拉姆瞭解了一下狀況
-      並回報了。巴福爾鎮長在聽了報告後委託，
-      希望能代替忙碌的提古拉姆
-      驅除出現在古蘭澤朵拉領土加利亞爾洞的怪物。
+  SYSTEXT_QUESTLIST_NAME_AQ_019_2_043: *STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_030
   SYSTEXT_QUESTLIST_NAME_AQ_019_2_050:
-    $comments: 🟡, Quest 284
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_050, STT_NpcInfo.NAME_NPC_02296]`
     de: ""
     en: |-
-      At the request of Mayor Baffle in False Gran Zedora Castle Town,
-      we exterminated the monster that appeared in Garial Cave. Tegram
-      appeared there, cut down the revived monster in a single slice, then
-      declared that he would lead Gran Zedora Kingdom. Let's return to
-      Mayor Baffle.
+      At the request of Mayor Baffle in F. Gran Zedora Castle Town, we struck
+      down the monster that appeared in Garial Cave. Tegram appeared there,
+      cut down the revived monster in a single slice, then declared that he would
+      lead Gran Zedora Kingdom. Let's return to Mayor Baffle.
     es: ""
     fr: ""
     it: ""
@@ -703628,13 +703733,16 @@ STT_QuestListDetail:
       一刀砍倒站起來的怪物並闡明了自己的決心，
       說要領導古蘭澤朵拉王國。回去找巴福爾鎮長吧。
   SYSTEXT_QUESTLIST_NAME_AQ_019_2_200:
-    $comments: 🟡, Quest 284
+    $comments: |-
+      🟡
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_200, STT_NpcInfo.NAME_NPC_02296]`
     de: ""
     en: |-
-      At the request of Mayor Baffle in False Gran Zedora Castle Town,
-      we exterminated the monster that appeared in Garial Cave. Mayor Baffle
-      recognized Tegram—the man who saved his life—as the new leader.
-      From now on, he says he will do everything in his power for Tegram.
+      At the request of Mayor Baffle in F. Gran Zedora Castle Town, we struck
+      down the monster that appeared in Garial Cave. Mayor Baffle recognized
+      Tegram---the man who saved his life---as the new leader. From now on,
+      he says he will do everything in his power for Tegram.
     es: ""
     fr: ""
     it: ""
@@ -703660,12 +703768,14 @@ STT_QuestListDetail:
       巴福爾鎮長被提古拉姆救下一命，認同他為新的領導者，
       並表示今後要為他鞠躬盡瘁。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_000, STT_NpcInfo.NAME_NPC_02377]`
     de: ""
     en: |-
-      The
-      servant Kipper on the 3rd floor of the fake Gran Zedora Castle seems
-      to be troubled.
+      On the 3rd floor of Gran Zedora Castle, the servant, Kipper, seems to be
+      troubled.
     es: ""
     fr: ""
     it: ""
@@ -703683,11 +703793,14 @@ STT_QuestListDetail:
       偽古蘭澤朵拉城３樓的
       侍從齊帕似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_005, STT_NpcInfo.NAME_NPC_02377]`
     de: ""
     en: |-
-      False Gran Zedora Castle Servant Kipper would like you to
-      obtain the items requested by Tegram on our behalf!
+      On the 3rd floor of Gran Zedora Castle, the servant, Kipper, asked us to
+      go obtain an item that Tegram requested on behalf of the servants!
     es: ""
     fr: ""
     it: ""
@@ -703709,16 +703822,17 @@ STT_QuestListDetail:
       希望能代替他們取得提古拉姆
       委託的物品。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_010, STT_NpcInfo.NAME_NPC_02377, STT_BattleMonsterName.ID_MONSTER_NAME_03202, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
     de: ""
     en: |-
-      I would like you to obtain the jewel known as the Eye of Darkness,
-      which was entrusted to
-      procurement by Tegram from Kipper, the squire of the false Gran Zedora
-      Castle! It seems that if you defeat the <%sEV_QUE_NAME0> in the
-      waterway in the
-      basement of her Sunbeam Plaza in the Melsandy Granary Belt, Hitomi of
-      Kokuyou will often drop her.
+      On the 3rd floor of Gran Zedora Castle, the servant, Kipper, asked us to
+      go obtain a gem called the "Obsidian Eye" that Tegram requested, on
+      behalf of the servants! It seems that in Sunbeam Square's Underground
+      Reservoir of Melsandy Granary Belt, <%sEV_QUE_NAME0>s will often drop an
+      Obsidian Eye upon defeat.
     es: ""
     fr: ""
     it: ""
@@ -703744,14 +703858,16 @@ STT_QuestListDetail:
       前往梅爾桑蒂穀倉地帶的林隙日光廣場，
       打倒地下水渠中的<%sEV_QUE_NAME0>似乎就會很常掉落。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_020, STT_NpcInfo.NAME_NPC_02377, STT_BattleMonsterName.ID_MONSTER_NAME_03202, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
     de: ""
     en: |-
-      I would like you to obtain the
-      Black Eye, a jewel that Tegram was entrusted with procuring from
-      Kipper, the squire of the false Gran Zedora Castle!
-      I defeated <%sEV_QUE_NAME0> and obtained the Black Eye.
-      Let's go deliver it to Kipper.
+      On the 3rd floor of Gran Zedora Castle, the servant, Kipper, asked us to
+      go obtain a gem called the "Obsidian Eye" that Tegram requested, on
+      behalf of the servants! We defeated a <%sEV_QUE_NAME0>, and obtained the
+      Obsidian Eye. Let's go deliver it to Kipper.
     es: ""
     fr: ""
     it: ""
@@ -703777,15 +703893,17 @@ STT_QuestListDetail:
       由於已打倒<%sEV_QUE_NAME0>並取得了黑曜之眼，
       送去給齊帕吧。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_030, STT_NpcInfo.NAME_NPC_02377, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
     de: ""
     en: |-
-      I delivered the jewel
-      Black Eye, which was entrusted to Tegram to procure, to Kipper, the
-      squire of the fake Gran Zedora Castle. Kipper felt uneasy about the
-      creepiness of the Black Eye, so he asked him to go with Tegram to the
-      research room in the basement of the west tower of the castle from
-      the Hero Princess's room!
+      We delivered a gem called the "Obsidian Eye" that Tegram requested, on
+      behalf of the servant, Kipper, in Gran Zedora Castle. Feeling anxious about
+      the Obsidian Eye's ominousness, asked us to go with him to deliver it to
+      Tegram, whom is in the underground laboratory of the castle's western
+      tower, near the Hero Princess' room!
     es: ""
     fr: ""
     it: ""
@@ -703811,15 +703929,18 @@ STT_QuestListDetail:
       希望能陪他從勇者公主房間這邊，一起將物品送到
       提古拉姆所在的城內西塔地下研究室。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_043:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_043, STT_NpcInfo.NAME_NPC_02377]`
     de: ""
     en: |-
-      False Gran Zedora Castle Squire Kipper and I headed to
-      Tegram in the laboratory in the basement of the West Tower. The soul
-      of Anlucia, a demonic hero who plots to absorb the power of the
-      kingdom's people and revive it, has been implanted in Tegram.
-      Tegram's appearance changed to that of the magic swordsman Tegram, and
-      he approached.
+      In F. Gran Zedora Castle, we, together with the servant, Kipper, headed
+      towards Tegram's location in the underground laboratory of the western
+      tower. Therein, we witnessed Tegram absorbing the kingdom's subject's
+      power in a scheme to revive the Demonic Heroine Anlucia, whose soul
+      had been implanted into him. Tegram transformed into the Demonic
+      Swordsman Tegram, and he came to attack us.
     es: ""
     fr: ""
     it: ""
@@ -703845,14 +703966,16 @@ STT_QuestListDetail:
       復活的魔勇者安露西亞之靈魂。
       提古拉姆的外貌變成了魔劍士提古拉姆，襲擊而來。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_050:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_050, STT_NpcInfo.NAME_NPC_02377]`
     de: ""
     en: |-
-      When I defeated the Spirit Swordsman Tegram, who was transformed by
-      the soul of the demon hero Anlucia,
-      Tegram used his own power to break the curse of the demon hero's soul.
-      He returned to his normal form and told Tegram that he had something
-      to tell the people of the kingdom. He headed towards the castle town.
+      When we defeated Demonic Swordsman Tegram, whom was transformed
+      by Demonic Heroine Anlucia's soul, Tegram used his own power to break
+      her curse. Tegram returned to his normal form, and said that he had
+      something to tell the kingdom's people. He headed towards castle town.
     es: ""
     fr: ""
     it: ""
@@ -703878,14 +704001,16 @@ STT_QuestListDetail:
       恢復原貌的提古拉姆表示有事
       必須告知王國的民眾們，便前往城鎮了。
   SYSTEXT_QUESTLIST_NAME_AQ_019_3_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_200, STT_NpcInfo.NAME_NPC_02377]`
     de: ""
     en: |-
-      Tegram, who escaped from the curse of the demon hero's soul, preached
-      to the people of the castle town that they should aim for the future
-      according to their own will.
-      The people seemed to be moved by his Tegram speech.
-      The Kingdom of Gran Zedora has begun to walk towards a new future.
+      Tegram, who had escaped from the curse of the Demonic Heroine's soul,
+      preached to the people of castle town that they should aim for a future
+      according to their own wills. The people seemed to be moved by Tegram's
+      speech. Gran Zedora Kingdom has begun to walk towards a new future.
     es: ""
     fr: ""
     it: ""
@@ -705423,11 +705548,14 @@ STT_QuestListDetail:
       對其美味相當感動，似乎打算將三皮治
       推廣給王國吃膩肉的人們。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_000:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_000, STT_NpcInfo.NAME_NPC_02375]`
     de: ""
     en: |-
-      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock
-      seems to be troubled.
+      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock seems
+      to be troubled.
     es: ""
     fr: ""
     it: ""
@@ -705445,12 +705573,15 @@ STT_QuestListDetail:
       <ituwari>古蘭澤朵拉城２樓廚房的
       廚師長卡諾克似乎遇到什麼困擾。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_005:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_005, STT_NpcInfo.NAME_NPC_02375]`
     de: ""
     en: |-
-      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock
-      asked me to obtain ingredients for a special lunch that will have
-      everyone bursting with energy!
+      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock asked us
+      to obtain ingredients for a special lunch that will have everyone bursting
+      with energy!
     es: ""
     fr: ""
     it: ""
@@ -705472,13 +705603,16 @@ STT_QuestListDetail:
       希望能協助取得食材以製作
       讓大家提振精神的特製午餐。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_010:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_NpcInfo.NAME_NPC_02375, STT_BattleMonsterName.ID_MONSTER_NAME_15301, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: |-
-      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock
-      asked me to obtain ingredients for a special lunch that will have
-      everyone bursting with energy! <%nEV_QUE_T_NUM0> Sorcery Souls, often dropped by
-      <%sEV_QUE_NAME0>s in <ituwari> Defel Desert, are needed.
+      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock asked us
+      to obtain ingredients for a special lunch that will have everyone bursting
+      with energy! <%nEV_QUE_T_NUM0> Sorcery Souls, often dropped by <%sEV_QUE_NAME0>s in
+      <ituwari> Defel Desert, are needed.
       Collected <%nEV_QUE_N_NUM0> Sorcery Soul(s) so far.
     es: ""
     fr: ""
@@ -705505,14 +705639,16 @@ STT_QuestListDetail:
       據說需要<ituwari>德菲爾荒野的<%sEV_QUE_NAME0>掉落的魔力煉魂<%nEV_QUE_T_NUM0>個。
       目前已收集了<%nEV_QUE_N_NUM0>個。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_020:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_020, STT_NpcInfo.NAME_NPC_02375, STT_BattleMonsterName.ID_MONSTER_NAME_15301, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: |-
       In <ituwari> Gran Zedora Castle's Kitchen (2F), at Master Chef Cannock's
-      request, I obtained ingredients for a special lunch that will have
-      everyone bursting with energy--<%nEV_QUE_T_NUM0> Sorcery Souls, often dropped by
-      <%sEV_QUE_NAME0>s in <ituwari> Defel Desert.
-      Let's report back to Cannock.
+      request, we obtained ingredients for a special lunch that will have everyone
+      bursting with energy---<%nEV_QUE_T_NUM0> Sorcery Souls, often dropped by
+      <%sEV_QUE_NAME0>s in <ituwari> Defel Desert. Let's report back to Cannock.
     es: ""
     fr: ""
     it: ""
@@ -705538,14 +705674,16 @@ STT_QuestListDetail:
       因此打倒<%sEV_QUE_NAME0>並取得了含有<%nEV_QUE_T_NUM0>個的
       魔力煉魂的合成物。送去給卡諾克吧。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_030:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_030, STT_NpcInfo.NAME_NPC_02375, STT_Emote.NAME_EMOTE_NO_CLAP, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU]`
     de: ""
     en: |-
-      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock
-      asked me to obtain ingredients for a special lunch that will have
-      everyone bursting with energy! In <ituwari> Rovos Highlands' Salt
-      Quartz Cave, it seems I can perform the 'Clap' emote to obtain the
-      Salt Quartz.
+      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock asked us
+      to obtain ingredients for a special lunch that will have everyone bursting
+      with energy! In <ituwari> Rovos Highlands' Salt Quartz Cave, it seems we can
+      perform the "Applaud" emote to obtain some Rock Salt.
     es: ""
     fr: ""
     it: ""
@@ -705571,14 +705709,16 @@ STT_QuestListDetail:
       似乎只要在<ituwari>羅沃斯高地的鹽水晶洞窟中
       使用肢體動作「鼓掌」取得鹽水晶即可。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_040:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_040, STT_NpcInfo.NAME_NPC_02375, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU]`
     de: ""
     en: |-
       In <ituwari> Gran Zedora Castle's Kitchen (2F), at Master Chef Cannock's
-      request, I obtained ingredients for a special lunch that will have
-      everyone bursting with energy--a Salt Quartz from Salt Quartz Cave
-      in <ituwari> Rovos Highlands.
-      Let's report back to Cannock.
+      request, we obtained ingredients for a special lunch that will have everyone
+      bursting with energy---some Rock Salt from Salt Quartz Cave in <ituwari>
+      Rovos Highlands. Let's report back to Cannock.
     es: ""
     fr: ""
     it: ""
@@ -705604,13 +705744,16 @@ STT_QuestListDetail:
       因此在<ituwari>羅沃斯高地的鹽水晶洞窟採集到了鹽水晶。
       送去給卡諾克吧。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_050:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_050, STT_NpcInfo.NAME_NPC_02375, STT_CommonItem.[*_ID_ITEM_MATERIAL_ANKOKUNOJUMOKU,*_ID_ITEM_MATERIAL_HEBINONUKEGARA,*_ID_ITEM_MATERIAL_IKAZUTINOTAMA]]`
     de: ""
     en: |-
-      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock
-      asked me to obtain ingredients for a special lunch that will have
-      everyone bursting with energy! It seems like all I have to do is
-      deliver him 3 items: a Fatalistick, Thunderball, and a Snakeskin.
+      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock asked us
+      to obtain ingredients for a special lunch that will have everyone bursting
+      with energy! It seems that all we have to do is deliver him 3 items:
+      a Fatalistick, Thunderball, and a Snakeskin.
     es: ""
     fr: ""
     it: ""
@@ -705636,14 +705779,17 @@ STT_QuestListDetail:
       似乎只要收齊暗黑樹木、雷鳴珠與蛇蛻
       這３種材料再送過去即可。
   SYSTEXT_QUESTLIST_NAME_FQ_104_1_200:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_200, STT_NpcInfo.NAME_NPC_02375]`
     de: ""
     en: |-
-      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock
-      asked me to obtain ingredients for a special lunch that will have
-      everyone bursting with energy! I delivered a variety of ingredients,
-      and he completed the special lunch. It seems that Cannock intends to
-      make a lot this dish and serve it to the depressed people.
+      In <ituwari> Gran Zedora Castle's Kitchen (2F), Master Chef Cannock asked us
+      to obtain ingredients for a special lunch that will have everyone bursting
+      with energy! We delivered the variety of ingredients, and he completed
+      the special lunch. It seems that Cannock intends to make a lot of this dish
+      to serve to the depressed people.
     es: ""
     fr: ""
     it: ""
@@ -734230,7 +734376,7 @@ STT_QuestListDetail:
       rock door in Razea Wind Cave. There, we defeated the Sorcerer Bezeboo
       whom appeared, then we obtained the Shining Tens Flower---alchemized
       by <kyodai>---and a letter from our <kyodai_rel3>.
-      Let's return to Hana in Etene Village.
+      Let's return to Hana in Ethene Village.
     es: ""
     fr: ""
     it: ""
@@ -738960,9 +739106,9 @@ STT_QuestListName:
   SYSTEXT_QUESTLIST_NAME_FQ_104_1:
     $comments: |-
       🟡
-      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 { Sub Story }
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: ""
-    en: Eat My Cuisine
+    en: You Should Eat My Cuisine
     es: ""
     fr: ""
     it: ""
@@ -739946,7 +740092,7 @@ STT_QuestListName:
       🟡
       (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
     de: ""
-    en: The Man Who Realized Truth
+    en: The Man Who Came Back to Reality
     es: ""
     fr: ""
     it: ""
@@ -740259,6 +740405,7 @@ STT_QuestListSeries:
   SYSTEXT_QUESTLIST_SERIES_AQ_019:
     $comments: |-
       🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
       (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
       (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
       (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
@@ -741335,7 +741482,11 @@ STT_Quest_AfterBattle:
     zh-Hans: ""
     zh-Hant: ""
   AFTER_BATTLE_AQ_019_3_A1:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_010, STT_BattleMonsterName.ID_MONSTER_NAME_03202, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
+      unused?
     de: ""
     en: ""
     es: ""
@@ -742501,7 +742652,11 @@ STT_Quest_AfterBattle:
     zh-Hans: ""
     zh-Hant: ""
   AFTER_BATTLE_FQ_104_1_A1:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15301, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
+      unused?
     de: ""
     en: ""
     es: ""
@@ -742513,7 +742668,11 @@ STT_Quest_AfterBattle:
     zh-Hans: ""
     zh-Hant: ""
   AFTER_BATTLE_FQ_104_1_B1:
-    $comments: 🔴
+    $comments: |-
+      🟢
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15301, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
+      unused?
     de: ""
     en: ""
     es: ""
@@ -752941,15 +753100,16 @@ STT_Quest_ItemGet:
       具象靈灰（重要物品）！<se_nots System Item>
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Comp_AQ_019_3_10:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_010, STT_BattleMonsterName.ID_MONSTER_NAME_03202, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
     de: ""
     en: |-
-      <%sEV_QUE_NAME0> dropped
-      Kokuyo no Hitomi.
-      <auto_br=5000>
-      {pc} obtained the
-      Kokuyou no Hitomi (Key Item)! <se_nots System Item>
-      <auto_bw=5000><close>
+      The <%sEV_QUE_NAME0> dropped the Obsidian Eye.
+      <br>
+      {pc} obtained the <color_yellow>Obsidian Eye<color_white> (Key Item)! <se_nots System Item>
+      <bw><close>
     es: ""
     fr: ""
     it: ""
@@ -753130,15 +753290,17 @@ STT_Quest_ItemGet:
       裝著雛鳥的帽子（重要物品）！<se_nots System Item>
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Comp_FQ_104_1_10:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_BattleMonsterName.ID_MONSTER_NAME_15301, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: |-
       The <%sEV_QUE_NAME0> dropped a Sorcery Soul!
       Finished collecting all <%nEV_QUE_T_NUM0> Sorcery Souls!
       <br>
-      {pc} obtained the
-      Sorcery Soul (Key Item)! <se_nots System Item>
-      <auto_bw=5000><close>
+      {pc} obtained the <color_yellow>Sorcery Soul<color_white> (Key Item)! <se_nots System Item>
+      <bw><close>
     es: ""
     fr: ""
     it: ""
@@ -757026,16 +757188,22 @@ STT_Quest_ItemGet:
       還差{SucceedNum_remain}個
       <auto_bw=5000><close>
   SYSTEXT_GetItemText_Mid_FQ_104_1_10:
-    $comments: 🟡
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_010, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: |-
       Obtained {SucceedNum_Now} Sorcery Souls!
-      {SucceedNum_remain} remain
-      <auto_bw=5000><close>
+      {SucceedNum_remain} remaining
+      <bw><close>
     es: ""
     fr: ""
     it: ""
-    ja: "まりょくの練魂を {SucceedNum_Now}個 手に入れた！ \n残り{SucceedNum_remain}個\n<auto_bw=5000><close>"
+    ja: |-
+      まりょくの練魂を {SucceedNum_Now}個 手に入れた！
+      残り{SucceedNum_remain}個
+      <auto_bw=5000><close>
     ko: |-
       마력의 덩어리 {SucceedNum_Now}개를 손에 넣었다!
       앞으로 {SucceedNum_remain}개
@@ -808108,9 +808276,10 @@ STT_Syougou:
   NAME_SYOUGOU_QUEST_STORY_19:
     $comments: |-
       🟡
-      (285)
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_200]`
     de: ""
-    en: Those Who Severed the Root of Evil
+    en: Those Who Struck at the Root of Evil
     es: ""
     fr: ""
     it: ""
@@ -808122,7 +808291,8 @@ STT_Syougou:
   EXPLANATION_SYOUGOU_QUEST_STORY_19:
     $comments: |-
       🟡
-      (285)
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_200]`
     de: ""
     en: |-
       Title bestowed upon those who solved the incident
@@ -808150,7 +808320,8 @@ STT_Syougou:
   RUBY_SYOUGOU_QUEST_STORY_19:
     $comments: |-
       🟢
-      (285)
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_200]`
     de: ""
     en: ""
     es: ""
@@ -854955,38 +855126,8 @@ STT_System_Book_Monster:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_03025_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      闇のチカラに魅入られし
-      血塗られた暗殺者。
-      眠らせた相手にさみだれうちで
-      とどめを刺すのが得意。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_03025_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      なぜか高い所から
-      飛び降りるのが大好きで
-      休日には遠出して
-      バンジージャンプを楽しむ。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  SYSTXT_BOOK_MONSTER_03025_01: *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15301
+  SYSTXT_BOOK_MONSTER_03025_02: *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15301
   SYSTXT_BOOK_MONSTER_03030_01:
     $comments: 🔴
     de: ""
@@ -876421,102 +876562,12 @@ STT_System_Book_Monster:
     pt-BR: ""
     zh-Hans: ""
     zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06650_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      暗い洞くつの奥に住みつき
-      通りがかった生き物を狙う。
-      大きなエモノでも集団で襲い
-      トゲを突き立てて しとめる。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06650_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      おそろしい名前がついているが
-      人間を食べるわけではない。
-      アタマのトゲを突き立てて
-      体液をチューチュー吸うのだ。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06651_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      偽りの世界のガリアル洞に
-      どこからか流れついた魔物。
-      巨大なオノを振り回し
-      あらゆるものをなぎ倒す。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06651_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      トマホーガーはひとつのオノを
-      先祖代々 使い続けてきた。
-      そのオノを失うことは許されず
-      寝る時も決して手放さない。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06652_01:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      ダイム老の孫のテグラムが
-      魔勇者アンルシアの魂に
-      あやつられ 変身した姿。
-      魔勇者に匹敵する能力を持つ。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
-  SYSTXT_BOOK_MONSTER_06652_02:
-    $comments: 🔴
-    de: ""
-    en: ""
-    es: ""
-    fr: ""
-    it: ""
-    ja: |-
-      ダイム老を安心させるべく
-      アンルシア姫の近衛兵になると
-      決めたテグラム。その決意は
-      当の姫に裏切られてしまった。
-    ko: ""
-    pt-BR: ""
-    zh-Hans: ""
-    zh-Hant: ""
+  SYSTXT_BOOK_MONSTER_06650_01: *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_15406
+  SYSTXT_BOOK_MONSTER_06650_02: *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_15406
+  SYSTXT_BOOK_MONSTER_06651_01: *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_14504
+  SYSTXT_BOOK_MONSTER_06651_02: *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_14504
+  SYSTXT_BOOK_MONSTER_06652_01: *STT_Monster_Tips1_ver2.SYSTXT_MONSTER_TIPS1_MONSTER_NO_BOSS_0424
+  SYSTXT_BOOK_MONSTER_06652_02: *STT_Monster_Tips2_Ver2.SYSTXT_MONSTER_TIPS2_MONSTER_NO_BOSS_0424
   SYSTXT_BOOK_MONSTER_06653_01:
     $comments: 🔴
     de: ""
@@ -913990,15 +914041,21 @@ STT_System_Location:
     zh-Hans: 东塔
     zh-Hant: 東塔
   SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF:
-    $comments: 🔴
-    de: ""
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
+      Die,La,La,La,A
+    de: Meeresbrisenhöhle
     en: Seabreeze Cave
-    es: ""
-    fr: ""
-    it: ""
+    es: Cueva de la Brisa Marina
+    fr: Grotte de la Brise Marine
+    it: Grotta della Brezza Marina
     ja: 海風の洞くつ
     ko: 해풍의 동굴
-    pt-BR: ""
+    pt-BR: Caverna da Brisa do Mar
     zh-Hans: 海风洞窟
     zh-Hant: 海風洞窟
   SYSTXT_LOCATION_COMMON_REN2_KOUEN:
@@ -918944,7 +919001,12 @@ STT_System_Location:
     zh-Hans: 三门关卡 入口
     zh-Hant: 三門關卡 入口
   SYSTXT_LOCATION_COMMON_TO_REN2_UMI_EXIT:
-    $comments: 🔴
+    $comments: |-
+      🔴
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
     de: ""
     en: Exit to Seabreeze Cave
     es: ""
@@ -926196,15 +926258,21 @@ STT_System_Location:
     zh-Hans: 通往蒙赛罗温泉峡谷的路
     zh-Hant: 通往蒙賽羅溫泉峽谷的路
   SYSTXT_LOCATION_R2220_TO_REN2_HIMI_DUNG:
-    $comments: 🔴
-    de: ""
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
+      Die,La,La,La,A
+    de: Meeresbrisenhöhle - Eingang
     en: Seabreeze Cave - Entry
-    es: ""
-    fr: ""
-    it: ""
+    es: Cueva de la Brisa Marina - Entrada
+    fr: Grotte de la Brise Marine - Entrée
+    it: Grotta della Brezza Marina - Entrata
     ja: 海風の洞くつ 入口
     ko: 해풍의 동굴 입구
-    pt-BR: ""
+    pt-BR: Caverna da Brisa do Mar - Entrada
     zh-Hans: 海风洞窟 入口
     zh-Hant: 海風洞窟 入口
   SYSTXT_LOCATION_R2220_TO_REN2_OUKE_HAKA:
@@ -926220,15 +926288,21 @@ STT_System_Location:
     zh-Hans: 王家陵墓 入口
     zh-Hant: 王家之墓 入口
   SYSTXT_LOCATION_R2230_TO_REN2_GARI_DUNG:
-    $comments: 🔴
-    de: ""
+    $comments: |-
+      🔴
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_???
+      , STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r2621]`
+      Die,La,La,La,A
+    de: Garial-Höhle - Eingang
     en: Garial Cave - Entry
-    es: ""
-    fr: ""
-    it: ""
+    es: Cueva de Garial - Entrada
+    fr: Grotte de Garial - Entrée
+    it: Grotta di Garial - Entrata
     ja: ガリアル洞 入口
     ko: 가리알 동굴 입구
-    pt-BR: ""
+    pt-BR: Caverna de Garial - Entrada
     zh-Hans: 加利亚尔洞 入口
     zh-Hant: 加利亞爾洞 入口
   SYSTXT_LOCATION_R2240_TO_REN2_DRAC_FLD:
@@ -926404,7 +926478,12 @@ STT_System_Location:
     zh-Hans: 吊唁之室 出口
     zh-Hant: 弔唁之間 出口
   SYSTXT_LOCATION_R2621_TO_FOR2_GARI_EXIT:
-    $comments: 🔴
+    $comments: |-
+      🔴
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_???
+      , STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r2621]`
     de: ""
     en: Old Garial Cave - Exit
     es: ""
@@ -926416,15 +926495,21 @@ STT_System_Location:
     zh-Hans: 古代加利亚尔洞 出口
     zh-Hant: 古代加利亞爾洞 出口
   SYSTXT_LOCATION_R2621_TO_REN2_GARI_EXIT:
-    $comments: 🔴
-    de: ""
+    $comments: |-
+      🔴
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_???
+      , STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r2621]`
+      Die,La,La,La,A
+    de: Garial-Höhle - Ausgang
     en: Garial Cave - Exit
-    es: ""
-    fr: ""
-    it: ""
+    es: Cueva de Garial - Salida
+    fr: Grotte de Garial - Sortie
+    it: Grotta di Garial - Uscita
     ja: ガリアル洞 出口
     ko: 가리알 동굴 출구
-    pt-BR: ""
+    pt-BR: Caverna de Garial - Saída
     zh-Hans: 加利亚尔洞 出口
     zh-Hant: 加利亞爾洞 出口
   SYSTXT_LOCATION_R2711_TO_REN2_OUKE_EXIT:
@@ -927958,9 +928043,12 @@ STT_System_Location:
     zh-Hans: 净化洞窟
     zh-Hant: 淨化洞窟
   SYSTXT_LOCATION_REN2_R2240_SUISYOU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_040]`
     de: ""
-    en: Salt Crystal Cave
+    en: Salt Quartz Cave
     es: ""
     fr: ""
     it: ""
@@ -929667,27 +929755,39 @@ STT_System_Location:
     zh-Hans: 伪柯尼威亚平原·温泉峡谷前
     zh-Hant: 偽柯尼威亞平原‧溫泉峽谷前
   SYSTXT_LOCATION_RURA_R2220_TO_REN2_HIMI_DUNG:
-    $comments: 🔴
-    de: ""
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
+      Die,La,La,La,A
+    de: Meeresbrisenhöhle
     en: Seabreeze Cave
-    es: ""
-    fr: ""
-    it: ""
+    es: Cueva de la Brisa Marina
+    fr: Grotte de la Brise Marine
+    it: Grotta della Brezza Marina
     ja: 海風の洞くつ前
     ko: 해풍의 동굴 앞
-    pt-BR: ""
+    pt-BR: Caverna da Brisa do Mar
     zh-Hans: 海风洞窟前
     zh-Hant: 海風洞窟前
   SYSTXT_LOCATION_RURA_R2220_TO_REN2_HIMI_DUNGF:
-    $comments: 🔴
-    de: ""
-    en: False Seabreeze Cave
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
+      Die,La,La,La,A
+    de: F. Meeresbrisenhöhle
+    en: F. Seabreeze Cave
+    es: F. Cueva de la Brisa Marina
+    fr: F. Grotte de la Brise Marine
+    it: F. Grotta della Brezza Marina
     ja: 偽りの海風の洞くつ前
     ko: 가짜 해풍의 동굴 앞
-    pt-BR: ""
+    pt-BR: F. Caverna da Brisa do Mar
     zh-Hans: 伪海风洞窟前
     zh-Hant: 偽海風洞窟前
   SYSTXT_LOCATION_RURA_R2240_TO_REN2_DRAC_FLD:
@@ -929771,21 +929871,27 @@ STT_System_Location:
     zh-Hans: 真柯尼威亚平原·温泉峡前
     zh-Hant: 真柯尼威亞平原‧溫泉峽谷前
   SYSTXT_LOCATION_RURA_R2320_TO_REN2_HIMI_DUNGR:
-    $comments: 🔴
-    de: ""
-    en: True Seabreeze Cave
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
+      Die,La,La,La,A
+    de: W. Meeresbrisenhöhle
+    en: T. Seabreeze Cave
+    es: V. Cueva de la Brisa Marina
+    fr: V. Grotte de la Brise Marine
+    it: V. Grotta della Brezza Marina
     ja: 真の海風の洞くつ前
     ko: 진짜 해풍의 동굴 앞
-    pt-BR: ""
+    pt-BR: V. Caverna da Brisa do Mar
     zh-Hans: 真海风洞窟前
     zh-Hant: 真海風洞窟前
   SYSTXT_LOCATION_RURA_R2340_TO_REN2_DRAC_FLDR:
     $comments: 🔴
     de: ""
-    en: True Rovos Highlands - Mountains
+    en: T. Rovos Highlands - Mountains
     es: ""
     fr: ""
     it: ""
@@ -929797,7 +929903,7 @@ STT_System_Location:
   SYSTXT_LOCATION_RURA_R2340_TO_REN2_ZEDR_DUNGR:
     $comments: 🔴
     de: ""
-    en: True Zedra Cave
+    en: T. Zedra Cave
     es: ""
     fr: ""
     it: ""
@@ -929809,7 +929915,7 @@ STT_System_Location:
   SYSTXT_LOCATION_RURA_R3200_CAMP:
     $comments: 🔴
     de: ""
-    en: False Lake Retreat
+    en: F. Lake Retreat
     es: ""
     fr: ""
     it: ""
@@ -935659,7 +935765,7 @@ STT_System_Location:
   SYSTXT_LOCATION_STAGE_Ren_r2600:
     $comments: 🔴
     de: ""
-    en: False Zedra Cave
+    en: F. Zedra Cave
     es: ""
     fr: ""
     it: ""
@@ -935671,7 +935777,7 @@ STT_System_Location:
   SYSTXT_LOCATION_STAGE_Ren_r2601:
     $comments: 🔴
     de: ""
-    en: False Dragon Nest
+    en: F. Dragon Nest
     es: ""
     fr: ""
     it: ""
@@ -935681,15 +935787,21 @@ STT_System_Location:
     zh-Hans: 伪巨龙之巢
     zh-Hant: 偽巨龍之巢
   SYSTXT_LOCATION_STAGE_Ren_r2610:
-    $comments: 🔴
-    de: ""
-    en: False Seabreeze Cave
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
+      Die,La,La,La,A
+    de: F. Meeresbrisenhöhle
+    en: F. Seabreeze Cave
+    es: F. Cueva de la Brisa Marina
+    fr: F. Grotte de la Brise Marine
+    it: F. Grotta della Brezza Marina
     ja: 偽りの海風の洞くつ
     ko: 가짜 해풍의 동굴
-    pt-BR: ""
+    pt-BR: F. Caverna da Brisa do Mar
     zh-Hans: 伪海风洞窟
     zh-Hant: 偽海風洞窟
   SYSTXT_LOCATION_STAGE_Ren_r2611:
@@ -935708,33 +935820,45 @@ STT_System_Location:
     zh-Hans: 吊唁之室
     zh-Hant: 弔唁之間
   SYSTXT_LOCATION_STAGE_Ren_r2621:
-    $comments: 🔴
-    de: ""
+    $comments: |-
+      🔴
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_???
+      , STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r2621]`
+      Die,La,La,La,A
+    de: Garial-Höhle
     en: Garial Cave
-    es: ""
-    fr: ""
-    it: ""
+    es: Cueva de Garial
+    fr: Grotte de Garial
+    it: Grotta di Garial
     ja: ガリアル洞
     ko: 가리알 동굴
-    pt-BR: ""
+    pt-BR: Caverna de Garial
     zh-Hans: 加利亚尔洞
     zh-Hant: 加利亞爾洞
   SYSTXT_LOCATION_STAGE_Ren_r2621_02:
-    $comments: 🔴
-    de: ""
-    en: False Garial Cave
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🔴
+      (284) SYSTEXT_QUESTLIST_NAME_AQ_019_2 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_2_???
+      , STT_System_Location.SYSTXT_LOCATION_STAGE_Ren_r2621]`
+      Die,La,La,La,A
+    de: F. Garial-Höhle
+    en: F. Garial Cave
+    es: F. Cueva de Garial
+    fr: F. Grotte de Garial
+    it: F. Grotta di Garial
     ja: 偽りのガリアル洞
     ko: 가짜 가리알 동굴
-    pt-BR: ""
+    pt-BR: F. Caverna de Garial
     zh-Hans: 伪加利亚尔洞
     zh-Hant: 偽加利亞爾洞
   SYSTXT_LOCATION_STAGE_Ren_r2700:
     $comments: 🔴
     de: ""
-    en: True Zedra Cave
+    en: T. Zedra Cave
     es: ""
     fr: ""
     it: ""
@@ -935746,7 +935870,7 @@ STT_System_Location:
   SYSTXT_LOCATION_STAGE_Ren_r2701:
     $comments: 🔴
     de: ""
-    en: True Dragon Nest
+    en: T. Dragon Nest
     es: ""
     fr: ""
     it: ""
@@ -935756,15 +935880,21 @@ STT_System_Location:
     zh-Hans: 真巨龙之巢
     zh-Hant: 真巨龍之巢
   SYSTXT_LOCATION_STAGE_Ren_r2710:
-    $comments: 🔴
-    de: ""
-    en: True Seabreeze Cave
-    es: ""
-    fr: ""
-    it: ""
+    $comments: |-
+      🟡
+      (283) SYSTEXT_QUESTLIST_NAME_AQ_019_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019
+      , STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_1_???
+      , STT_System_Location.SYSTXT_LOCATION_COMMON_REN2_HIMI_DUNGF]`
+      Die,La,La,La,A
+    de: W. Meeresbrisenhöhle
+    en: T. Seabreeze Cave
+    es: V. Cueva de la Brisa Marina
+    fr: V. Grotte de la Brise Marine
+    it: V. Grotta della Brezza Marina
     ja: 真の海風の洞くつ
     ko: 진짜 해풍의 동굴
-    pt-BR: ""
+    pt-BR: V. Caverna da Brisa do Mar
     zh-Hans: 真海风洞窟
     zh-Hant: 真海風洞窟
   SYSTXT_LOCATION_STAGE_Ren_r2711:
@@ -960460,18 +960590,18 @@ STT_UIDouguSys:
     de: ""
     en: &STT_UIDouguSys.ID_TEXT_DAIJINAMONO_ANEKARANOTEGAMI.en |-
       {Character_Head} read the letter from their
-      <kyodai_rel3>.
+      {kyodai_rel3}.
       <br><center>
-      Dear <pc_rel3>,
+      Dear {pc_rel3},
       At last, I've alchemized the Shining Tens Flower!
-      <pc_rel3>, you'll be needing it, I assume?
+      {pc_rel3}, you'll be needing it, I assume?
       <br>
-      Ever since the day I got separated from you, <pc_rel3>,
+      Ever since the day I got separated from you, {pc_rel3},
       I was worried about if it was okay that I was the
       only one living...... and how I ended up in this age.
       <br>
       But, when Lady Abba let me know that you were alive,
-      <pc_rel3>, I understood the reason why I came to
+      {pc_rel3}, I understood the reason why I came to
       this age was for my own mission.
       <br>
       To alchemize a Tens Flower with even more power
@@ -960482,7 +960612,7 @@ STT_UIDouguSys:
       around who helped me, this time I was finally able
       to complete it.
       <br>
-      <pc_rel3>, you have a dreadful duty, don't you.
+      {pc_rel3}, you have a dreadful duty, don't you.
       If my alchemy---no matter how little---helped you carry
       out this mission, I'd be happy.
       <br>
@@ -960490,7 +960620,7 @@ STT_UIDouguSys:
       but, I'm sorry, y'know. Looks like there wasn't time.
       Still, I'll tell you just this:
       <br>
-      ......<pc_rel3>, I pray that you accomplish your mission!
+      ......{pc_rel3}, I pray that you accomplish your mission!
     es: ""
     fr: ""
     it: ""
@@ -966249,18 +966379,26 @@ STT_UIDouguSys:
       咕咕好聽的聲音
       響徹遠方。
   ID_TEXT_DAIJINAMONO_KOKUYOUNOHITOMI:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (285) SYSTEXT_QUESTLIST_NAME_AQ_019_3 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_SERIES_AQ_019, STT_QuestListDetail.SYSTEXT_QUESTLIST_NAME_AQ_019_3_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_KOKUYOUNOHITOMI]`
     de: ""
     en: |-
-      {Character_Head} took a
-      look at Kokuyou's eyes.
+      {Character_Head} tried closely examining the
+      Obsidian Eye.
       <br>
-      Maybe it's just my imagination
-      I feel someone's eyes on me...
+      Maybe it's just their imagination, but it feels as though
+      somewhere someone's gaze is upon them......
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　黒曜のひとみを\nじっくり　ながめてみた。\n<br>\n気のせいだろうか\nどこからか　視線を感じる……。"
+    ja: |-
+      {Character_Head}は　黒曜のひとみを
+      じっくり　ながめてみた。
+      <br>
+      気のせいだろうか
+      どこからか　視線を感じる……。
     ko: |-
       {Character_Head}|hpp(은,는) 흑요석 눈동자를
       가만히 바라보았다.
@@ -967372,18 +967510,25 @@ STT_UIDouguSys:
       上面的字跡潦草，
       似乎寫著「木隆大人」。
   ID_TEXT_DAIJINAMONO_MARYOKUNORENKON:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_020, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON]`
     de: ""
     en: |-
       {Character_Head} tried closely examining the
       Sorcery Soul.
       <br>
-      It's squishy and super dense. It doesn't look very
-      edible.
+      It's squishy and super dense. It doesn't look very edible.
     es: ""
     fr: ""
     it: ""
-    ja: "{Character_Head}は　まりょくの練魂を\nじっくり　ながめてみた。\n<br>\nブヨブヨしていて　ズッシリと重い。\nとても　食べられるものには　見えなかった。"
+    ja: |-
+      {Character_Head}は　まりょくの練魂を
+      じっくり　ながめてみた。
+      <br>
+      ブヨブヨしていて　ズッシリと重い。
+      とても　食べられるものには　見えなかった。
     ko: |-
       {Character_Head}|hpp(은,는) 마력의 덩어리를
       가만히 바라보았다.
@@ -972127,14 +972272,17 @@ STT_UIDouguSys:
       <br>
       但是尺寸太大了……
   ID_TEXT_DAIJINAMONO_SORUTOKWOTU:
-    $comments: 🔴
+    $comments: |-
+      🟡
+      (219) SYSTEXT_QUESTLIST_NAME_FQ_104_1 [ SYSTEXT_QUESTLIST_SERIES_AQ_019 ] { Sub Story }
+      see `[STT_QuestListSeries.SYSTEXT_QUESTLIST_NAME_FQ_104_1_040, STT_DaijinamonoItem.*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU]`
     de: ""
     en: |-
       {Character_Head} tried sneaking a taste of the
-      Salt Quartz.
+      Rock Salt.
       <br>
-      It's surprisingly salty! {Character_Head}'s
-      tongue went numb!
+      It's surprisingly salty! {Character_Head}'s tongue went
+      numb!
     es: ""
     fr: ""
     it: ""
